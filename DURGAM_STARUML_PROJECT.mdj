@@ -1,0 +1,2637 @@
+{
+  "_type": "Project",
+  "_id": "AAAAAAFF+h6SjaM2Hec=",
+  "name": "PROJECT_DURGAM_SIH_2026_MASTER",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAAFF+qBWK6M3Z8Y=",
+      "_parent": {
+        "$ref": "AAAAAAFF+h6SjaM2Hec="
+      },
+      "name": "DURGAM_Master_Model",
+      "ownedElements": [
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAA9155961b4449487b8c",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "CitizenComplaint",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAa1471f4638714a9881",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "complaintId",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAe593cd497c3e4f3a8c",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "incidentTimestamp",
+              "visibility": "public",
+              "type": "DateTime"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA0492b917db9247efa7",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "crimeCategory",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA1df8eae18a294022bf",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "debitedAmountINR",
+              "visibility": "public",
+              "type": "Double"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA2cdba48978674258b8",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "victimState",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA31157b635cda4cefa6",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "victimDistrict",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA97e6fe81ca124d2d80",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "initialMuleAccountMask",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA00e478abaa6841f1af",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "status",
+              "visibility": "public",
+              "type": "ComplaintStatus"
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAAb5db6f77e0cf46d194",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "ingestComplaint",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA7e5b89c39eac4b9881",
+                  "name": "payload",
+                  "type": "JSON"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA1c81f1cc946d434c95",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "Boolean"
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAAd4aba4707d674e4897",
+              "_parent": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "name": "sanitizePII",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA5412e21542f64148a3",
+                  "name": "rawAadhaar",
+                  "type": "String"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAAe34a01956fc84311bd",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "String"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAA96fef2e2ca90432cae",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "TransactionHop",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA577b36f3f77941509c",
+              "_parent": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "name": "transactionId",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA7686a0fcdaed414b98",
+              "_parent": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "name": "fromAccountHash",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA6024591822f2469896",
+              "_parent": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "name": "toAccountHash",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA3c1644ada2304b238b",
+              "_parent": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "name": "amountINR",
+              "visibility": "public",
+              "type": "Double"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA3e418bcf0ffb4f16a5",
+              "_parent": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "name": "transferTimestamp",
+              "visibility": "public",
+              "type": "DateTime"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA85d51e307a6347ecbb",
+              "_parent": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "name": "hopLevel",
+              "visibility": "public",
+              "type": "Int"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAf435f6f509f349f188",
+              "_parent": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "name": "timeDeltaMinutes",
+              "visibility": "public",
+              "type": "Double"
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA62a9d3f36b204caeb6",
+              "_parent": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "name": "computeHopVelocity",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA07d144a972a04a20b0",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "Double"
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA35ff607e99d84a6abe",
+              "_parent": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "name": "isCircularLaundering",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAAadbbea7d495b4a3eb4",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "Boolean"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAA351d7aa7449b4fa285",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "MuleAccount",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA4b23b4726f144cf88b",
+              "_parent": {
+                "$ref": "AAAAAA351d7aa7449b4fa285"
+              },
+              "name": "accountHash",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA7904c57e73744ec38f",
+              "_parent": {
+                "$ref": "AAAAAA351d7aa7449b4fa285"
+              },
+              "name": "bankIFSC",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA2f28af7b98e142bd88",
+              "_parent": {
+                "$ref": "AAAAAA351d7aa7449b4fa285"
+              },
+              "name": "branchCity",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA615efffe84f24784aa",
+              "_parent": {
+                "$ref": "AAAAAA351d7aa7449b4fa285"
+              },
+              "name": "isBlacklisted",
+              "visibility": "public",
+              "type": "Boolean"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA6e00b30008ea4d1782",
+              "_parent": {
+                "$ref": "AAAAAA351d7aa7449b4fa285"
+              },
+              "name": "riskScore",
+              "visibility": "public",
+              "type": "Double"
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAAf87d725536824e31a5",
+              "_parent": {
+                "$ref": "AAAAAA351d7aa7449b4fa285"
+              },
+              "name": "verifyZkHash",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA2ee69a35872349589a",
+                  "name": "salt",
+                  "type": "String"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA23815c932ef8444885",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "Boolean"
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA4d6bb126ae524eaa96",
+              "_parent": {
+                "$ref": "AAAAAA351d7aa7449b4fa285"
+              },
+              "name": "applyMicroHold",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAAf30edac2076f45039b",
+                  "name": "durationMinutes",
+                  "type": "Int"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAAd023097db4cc474390",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "Boolean"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAAb244d01910654cee86",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "SpatiotemporalPrediction",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAea229f293327404584",
+              "_parent": {
+                "$ref": "AAAAAAb244d01910654cee86"
+              },
+              "name": "predictionId",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA98d8a06892e9415eb2",
+              "_parent": {
+                "$ref": "AAAAAAb244d01910654cee86"
+              },
+              "name": "complaintId",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA77426b770b684a5cb4",
+              "_parent": {
+                "$ref": "AAAAAAb244d01910654cee86"
+              },
+              "name": "topAtmId",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAc6541dae9c3242a1a0",
+              "_parent": {
+                "$ref": "AAAAAAb244d01910654cee86"
+              },
+              "name": "confidenceScore",
+              "visibility": "public",
+              "type": "Double"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA366d292dd43c44e494",
+              "_parent": {
+                "$ref": "AAAAAAb244d01910654cee86"
+              },
+              "name": "estimatedMinutesToCashout",
+              "visibility": "public",
+              "type": "Int"
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA38a6dfb042f74d0181",
+              "_parent": {
+                "$ref": "AAAAAAb244d01910654cee86"
+              },
+              "name": "generateIsochroneBuffer",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAAad443b8896164de68d",
+                  "name": "minutes",
+                  "type": "Int"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA539a059575de45deb0",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "PolygonGeometry"
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA02456c02bafb4dbe8f",
+              "_parent": {
+                "$ref": "AAAAAAb244d01910654cee86"
+              },
+              "name": "evaluateRiskHotspots",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA50bede4b7c114a99b7",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "List<AtmNode>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAA24281bffdb9540a5a1",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "AtmNode",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA34a3bb92c0f84ac7a5",
+              "_parent": {
+                "$ref": "AAAAAA24281bffdb9540a5a1"
+              },
+              "name": "atmId",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA4eefb7c2f67b41bf89",
+              "_parent": {
+                "$ref": "AAAAAA24281bffdb9540a5a1"
+              },
+              "name": "bankName",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAf887f2ad755c440990",
+              "_parent": {
+                "$ref": "AAAAAA24281bffdb9540a5a1"
+              },
+              "name": "latitude",
+              "visibility": "public",
+              "type": "Double"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA0679150b8194485b87",
+              "_parent": {
+                "$ref": "AAAAAA24281bffdb9540a5a1"
+              },
+              "name": "longitude",
+              "visibility": "public",
+              "type": "Double"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAd809238aed2a46c7a2",
+              "_parent": {
+                "$ref": "AAAAAA24281bffdb9540a5a1"
+              },
+              "name": "locationAddress",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAdd34e06f471a46638d",
+              "_parent": {
+                "$ref": "AAAAAA24281bffdb9540a5a1"
+              },
+              "name": "historicalCashoutCount",
+              "visibility": "public",
+              "type": "Int"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA2288a508ab9c453fa2",
+              "_parent": {
+                "$ref": "AAAAAA24281bffdb9540a5a1"
+              },
+              "name": "isOperational",
+              "visibility": "public",
+              "type": "Boolean"
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA5ae842347faa4c05b4",
+              "_parent": {
+                "$ref": "AAAAAA24281bffdb9540a5a1"
+              },
+              "name": "calculateDistance",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA544ce39a63cf4a019b",
+                  "name": "lat",
+                  "type": "Double"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA920dd9be541944a887",
+                  "name": "lon",
+                  "type": "Double"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAAbac0e369a0f845eba2",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "Double"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAAe8021d4acc7646c0a0",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "BlockchainEvidenceRecord",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA7ed44624d15b4e58be",
+              "_parent": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "name": "complaintId",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA830a5f655b7f4ee49a",
+              "_parent": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "name": "evidenceSha256",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAaa20d456003c4045a7",
+              "_parent": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "name": "blockTimestamp",
+              "visibility": "public",
+              "type": "BigInt"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA7552e8efce124d90a2",
+              "_parent": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "name": "predictedAtmId",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA602027b0918349dca8",
+              "_parent": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "name": "confidenceBps",
+              "visibility": "public",
+              "type": "Int"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA571900e200bc4d278b",
+              "_parent": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "name": "registeringOfficer",
+              "visibility": "public",
+              "type": "Address"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAfc14bfbaa89146e5a4",
+              "_parent": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "name": "isInterceptionSuccessful",
+              "visibility": "public",
+              "type": "Boolean"
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA48acc99dc53642bcb1",
+              "_parent": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "name": "sealOnChain",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAAa49a5eca38ec4a8ba9",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "String"
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA47312964109c4e70ac",
+              "_parent": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "name": "verifyEvidenceIntegrity",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAAe3b02375b02f438381",
+                  "name": "fileSha256",
+                  "type": "String"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA815e05b995d34d829a",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "Boolean"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAAc82c301df8e84b3b80",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "PatrolUnit",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAe9cfa3d2af7c413bab",
+              "_parent": {
+                "$ref": "AAAAAAc82c301df8e84b3b80"
+              },
+              "name": "unitId",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA3dd9f2ccde2c461cbc",
+              "_parent": {
+                "$ref": "AAAAAAc82c301df8e84b3b80"
+              },
+              "name": "vehicleNumber",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA1dc05b20d4c84331a6",
+              "_parent": {
+                "$ref": "AAAAAAc82c301df8e84b3b80"
+              },
+              "name": "currentLat",
+              "visibility": "public",
+              "type": "Double"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAe9a608d727864dca82",
+              "_parent": {
+                "$ref": "AAAAAAc82c301df8e84b3b80"
+              },
+              "name": "currentLon",
+              "visibility": "public",
+              "type": "Double"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA9a0703cf2f134cc486",
+              "_parent": {
+                "$ref": "AAAAAAc82c301df8e84b3b80"
+              },
+              "name": "officerPhone",
+              "visibility": "public",
+              "type": "String"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA272c1309294346dd9e",
+              "_parent": {
+                "$ref": "AAAAAAc82c301df8e84b3b80"
+              },
+              "name": "status",
+              "visibility": "public",
+              "type": "PatrolStatus"
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA463e7a0534634db5ab",
+              "_parent": {
+                "$ref": "AAAAAAc82c301df8e84b3b80"
+              },
+              "name": "dispatchToTarget",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA987bccfe7d144a28a5",
+                  "name": "targetAtm",
+                  "type": "AtmNode"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAAae6ea62ae6fa409d88",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "Boolean"
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAAfab580f5471f410ca8",
+              "_parent": {
+                "$ref": "AAAAAAc82c301df8e84b3b80"
+              },
+              "name": "updateFieldStatus",
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA8e32f60e69d4469fa3",
+                  "name": "newStatus",
+                  "type": "String"
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "AAAAAA877e20a999864fe9a6",
+                  "name": "return",
+                  "direction": "return",
+                  "type": "Boolean"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "AAAAAA1851fb066870456da8",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "IngestionGateway_Service"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "AAAAAA882d9b48bbbd4c4faa",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "GNN_MuleGraph_Service"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "AAAAAA176b0f7569a04260a9",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Spatiotemporal_KDE_Service"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "AAAAAA13e653b9b7bd44e4ae",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "PostGIS_SpatialDatabase"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "AAAAAA6d497be1975743b9b7",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Blockchain_Trust_Service"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "AAAAAA5fb73d42238840b9b3",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Tactical_Dispatch_Service"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "AAAAAA07f92838ab5b43cb80",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "National_Command_WarRoom_UI"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "AAAAAA4197062da6dc4ce9b6",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "BeatPatrol_Field_PWA"
+        },
+        {
+          "_type": "UMLComponent",
+          "_id": "AAAAAAb986b1a2490b4128b7",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Bank_Nodal_MicroHold_Portal"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAA83f77b5805264f3bbc",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Citizen_Victim"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAA8b7f7a9ff9c948d39c",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "NCRP_1930_Operator"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAA11c9e23898114bd699",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Cyber_Police_Commander"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAAcb251c431b7143718f",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Beat_Patrol_Officer"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAAf9929667070a437e98",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Bank_Nodal_Officer"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAA7f238e9523f3442cb4",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Trial_Court_Judge"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAA74e54f33ba71438b8d",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Report Cyber Fraud Grievance"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAdc61faeffd4748bdb3",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Ingest & Sanitize PII Payload"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAbc5e3414d5384b64b2",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Extract Multi-Hop Laundering Motifs"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAA3000c0740a5e4f0abb",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Predict Top 3 ATM Cash-Out Hotspots"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAace66afc5b3940839a",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Dispatch Turn-by-Turn GPS to Patrol"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAeafc56c5adec45b2af",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Execute 30-Min Bank Micro-Hold"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAc5f71a573e4d42f481",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Seal SHA-256 Ledger (BSA Sec 63)"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAA407df8baf083413691",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "Verify Immutable Evidence on Polygon"
+        },
+        {
+          "_type": "UMLInteraction",
+          "_id": "AAAAAA475607875b844800b8",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "DURGAM_Interception_Interaction",
+          "participants": [
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAAcd710b89c58b44acb5",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "VictimCitizen"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAA87980df32fd249268d",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "NCRP1930Gateway"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAAa4ba1bda5ac346f9b7",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "FastAPIIngestionEngine"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAA69932ccdbca142bcb7",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "GNNMuleGraphEngine"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAA4463442dbe274d55ba",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "SpatiotemporalKDEAI"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAA4256a0ac0b094f1982",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "PostGISSpatialDB"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAA04d09618179e4bc88a",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "PolygonSmartContract"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAAcb27ca83633a4b2999",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "NPCIBankMicroHold"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "AAAAAA471a41ad5ac84fa2ab",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "PolicePCRVanCAD"
+            }
+          ],
+          "messages": [
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAA047e7e5c1aaf426090",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "1. Report \u20b915L Fraud Grievance (Call/Portal)",
+              "source": {
+                "$ref": "AAAAAAcd710b89c58b44acb5"
+              },
+              "target": {
+                "$ref": "AAAAAA87980df32fd249268d"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAA31ff979b99e04f83a3",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "2. POST /api/v1/complaints/ingest",
+              "source": {
+                "$ref": "AAAAAA87980df32fd249268d"
+              },
+              "target": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAA2f985301187f472793",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "3. Store Masked Complaint (AES-256)",
+              "source": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              },
+              "target": {
+                "$ref": "AAAAAA4256a0ac0b094f1982"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAAaee0c5bb83bd49e889",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "4. Trigger Multi-Hop Graph Traversal",
+              "source": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              },
+              "target": {
+                "$ref": "AAAAAA69932ccdbca142bcb7"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAA51007e55c1da4eaa83",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "5. Query Layering Transaction Hops",
+              "source": {
+                "$ref": "AAAAAA69932ccdbca142bcb7"
+              },
+              "target": {
+                "$ref": "AAAAAA4256a0ac0b094f1982"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAA01e9efba88614469b5",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "6. Yield Terminal Mule Node & Velocity (V_mule)",
+              "source": {
+                "$ref": "AAAAAA69932ccdbca142bcb7"
+              },
+              "target": {
+                "$ref": "AAAAAA4463442dbe274d55ba"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAA28887f035a494ba59a",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "7. Query Candidate ATMs in Spatial Bandwidth",
+              "source": {
+                "$ref": "AAAAAA4463442dbe274d55ba"
+              },
+              "target": {
+                "$ref": "AAAAAA4256a0ac0b094f1982"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAAe0fa92c0f6d340cbb3",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "8. Output Top 3 ATMs (Risk > 88%)",
+              "source": {
+                "$ref": "AAAAAA4463442dbe274d55ba"
+              },
+              "target": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAA4c1d6c00126b483ab0",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "9. registerEvidence(SHA256, TopATM, BPS)",
+              "source": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              },
+              "target": {
+                "$ref": "AAAAAA04d09618179e4bc88a"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAA98d6a78e7e5f46e8b3",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "10. Trigger 30-Min Automated Hold",
+              "source": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              },
+              "target": {
+                "$ref": "AAAAAAcb27ca83633a4b2999"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAAd8e4cff2dbf841f597",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "11. Geo-Fenced Alert & Navigation Deep-Link",
+              "source": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              },
+              "target": {
+                "$ref": "AAAAAA471a41ad5ac84fa2ab"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAAe4fbe7e3ce234b88a2",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "12. POST /api/v1/interceptions/update (SECURED)",
+              "source": {
+                "$ref": "AAAAAA471a41ad5ac84fa2ab"
+              },
+              "target": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              }
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "AAAAAAe0c2564b92d94872aa",
+              "_parent": {
+                "$ref": "AAAAAA475607875b844800b8"
+              },
+              "name": "13. updateInterceptionStatus(SUCCESS)",
+              "source": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              },
+              "target": {
+                "$ref": "AAAAAA04d09618179e4bc88a"
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLStateMachine",
+          "_id": "AAAAAA850e5890536b4ff0b9",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "DURGAM_Incident_Lifecycle_StateMachine",
+          "regions": [
+            {
+              "_type": "UMLRegion",
+              "_id": "AAAAAA6fdd1278b0304beda6",
+              "_parent": {
+                "$ref": "AAAAAA850e5890536b4ff0b9"
+              },
+              "name": "MainRegion",
+              "vertices": [
+                {
+                  "_type": "UMLPseudostate",
+                  "_id": "AAAAAA281ab36aeea6479aa0",
+                  "_parent": {
+                    "$ref": "AAAAAA850e5890536b4ff0b9"
+                  },
+                  "name": "Initial_State"
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "AAAAAA58417c0af3324479bf",
+                  "_parent": {
+                    "$ref": "AAAAAA850e5890536b4ff0b9"
+                  },
+                  "name": "Complaint_Ingested"
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "AAAAAA37c29db7aa2b48cf9a",
+                  "_parent": {
+                    "$ref": "AAAAAA850e5890536b4ff0b9"
+                  },
+                  "name": "Mule_Layering_Analyzed"
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "AAAAAAa6b7569495d6468281",
+                  "_parent": {
+                    "$ref": "AAAAAA850e5890536b4ff0b9"
+                  },
+                  "name": "ATM_Hotspots_Predicted"
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "AAAAAA8db66ccbda7c4e8681",
+                  "_parent": {
+                    "$ref": "AAAAAA850e5890536b4ff0b9"
+                  },
+                  "name": "MicroHold_Active"
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "AAAAAA1e01859bc5c349daa6",
+                  "_parent": {
+                    "$ref": "AAAAAA850e5890536b4ff0b9"
+                  },
+                  "name": "Patrol_Dispatched"
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "AAAAAA92a02d38373f45669f",
+                  "_parent": {
+                    "$ref": "AAAAAA850e5890536b4ff0b9"
+                  },
+                  "name": "Interception_Secured"
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "AAAAAA9bc3e9b436f741f1a6",
+                  "_parent": {
+                    "$ref": "AAAAAA850e5890536b4ff0b9"
+                  },
+                  "name": "Evidence_Sealed_BSA63"
+                },
+                {
+                  "_type": "UMLFinalState",
+                  "_id": "AAAAAA97bb63d9de5745cd88",
+                  "_parent": {
+                    "$ref": "AAAAAA850e5890536b4ff0b9"
+                  },
+                  "name": "Final_Closed_State"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLClassDiagram",
+          "_id": "AAAAAA3115c140af3f49cea6",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "1_DURGAM_Domain_Class_Diagram",
+          "ownedViews": [
+            {
+              "_type": "UMLClassView",
+              "_id": "AAAAAA398cee92755f4ba599",
+              "_parent": {
+                "$ref": "AAAAAA3115c140af3f49cea6"
+              },
+              "model": {
+                "$ref": "AAAAAA9155961b4449487b8c"
+              },
+              "font": "Arial;13;0",
+              "left": 40,
+              "top": 40,
+              "width": 250,
+              "height": 240,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA8027f20acef04f5bbd",
+                "model": {
+                  "$ref": "AAAAAA9155961b4449487b8c"
+                },
+                "font": "Arial;13;1",
+                "left": 40,
+                "top": 40,
+                "width": 250,
+                "height": 25,
+                "text": "CitizenComplaint"
+              },
+              "attributeCompartment": {
+                "_type": "UMLAttributeCompartmentView",
+                "_id": "AAAAAAed16dfa2da424ee9bb",
+                "model": {
+                  "$ref": "AAAAAA9155961b4449487b8c"
+                },
+                "font": "Arial;12;0",
+                "left": 40,
+                "top": 65,
+                "width": 250,
+                "height": 138
+              },
+              "operationCompartment": {
+                "_type": "UMLOperationCompartmentView",
+                "_id": "AAAAAA77424fa18fa84d889e",
+                "model": {
+                  "$ref": "AAAAAA9155961b4449487b8c"
+                },
+                "font": "Arial;12;0",
+                "left": 40,
+                "top": 203,
+                "width": 250,
+                "height": 42
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "AAAAAA93be45c9ad0a4ad09a",
+              "_parent": {
+                "$ref": "AAAAAA3115c140af3f49cea6"
+              },
+              "model": {
+                "$ref": "AAAAAA96fef2e2ca90432cae"
+              },
+              "font": "Arial;13;0",
+              "left": 380,
+              "top": 40,
+              "width": 250,
+              "height": 220,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA747081927d0e4d478c",
+                "model": {
+                  "$ref": "AAAAAA96fef2e2ca90432cae"
+                },
+                "font": "Arial;13;1",
+                "left": 380,
+                "top": 40,
+                "width": 250,
+                "height": 25,
+                "text": "TransactionHop"
+              },
+              "attributeCompartment": {
+                "_type": "UMLAttributeCompartmentView",
+                "_id": "AAAAAAda98f52c635f4ef3a4",
+                "model": {
+                  "$ref": "AAAAAA96fef2e2ca90432cae"
+                },
+                "font": "Arial;12;0",
+                "left": 380,
+                "top": 65,
+                "width": 250,
+                "height": 122
+              },
+              "operationCompartment": {
+                "_type": "UMLOperationCompartmentView",
+                "_id": "AAAAAA02b3b90a9cc445e690",
+                "model": {
+                  "$ref": "AAAAAA96fef2e2ca90432cae"
+                },
+                "font": "Arial;12;0",
+                "left": 380,
+                "top": 187,
+                "width": 250,
+                "height": 42
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "AAAAAA7b9018a0736c4b48ad",
+              "_parent": {
+                "$ref": "AAAAAA3115c140af3f49cea6"
+              },
+              "model": {
+                "$ref": "AAAAAA351d7aa7449b4fa285"
+              },
+              "font": "Arial;13;0",
+              "left": 720,
+              "top": 40,
+              "width": 250,
+              "height": 210,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAfb0e84c2197b44e8bd",
+                "model": {
+                  "$ref": "AAAAAA351d7aa7449b4fa285"
+                },
+                "font": "Arial;13;1",
+                "left": 720,
+                "top": 40,
+                "width": 250,
+                "height": 25,
+                "text": "MuleAccount"
+              },
+              "attributeCompartment": {
+                "_type": "UMLAttributeCompartmentView",
+                "_id": "AAAAAAafae9ddfc86347bf97",
+                "model": {
+                  "$ref": "AAAAAA351d7aa7449b4fa285"
+                },
+                "font": "Arial;12;0",
+                "left": 720,
+                "top": 65,
+                "width": 250,
+                "height": 90
+              },
+              "operationCompartment": {
+                "_type": "UMLOperationCompartmentView",
+                "_id": "AAAAAAd6f8341685bf4f3da5",
+                "model": {
+                  "$ref": "AAAAAA351d7aa7449b4fa285"
+                },
+                "font": "Arial;12;0",
+                "left": 720,
+                "top": 155,
+                "width": 250,
+                "height": 42
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "AAAAAAf302f5979e20425e8f",
+              "_parent": {
+                "$ref": "AAAAAA3115c140af3f49cea6"
+              },
+              "model": {
+                "$ref": "AAAAAAb244d01910654cee86"
+              },
+              "font": "Arial;13;0",
+              "left": 380,
+              "top": 360,
+              "width": 270,
+              "height": 200,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA3c04f12f77324483b1",
+                "model": {
+                  "$ref": "AAAAAAb244d01910654cee86"
+                },
+                "font": "Arial;13;1",
+                "left": 380,
+                "top": 360,
+                "width": 270,
+                "height": 25,
+                "text": "SpatiotemporalPrediction"
+              },
+              "attributeCompartment": {
+                "_type": "UMLAttributeCompartmentView",
+                "_id": "AAAAAA0fd26a56061d4f74ac",
+                "model": {
+                  "$ref": "AAAAAAb244d01910654cee86"
+                },
+                "font": "Arial;12;0",
+                "left": 380,
+                "top": 385,
+                "width": 270,
+                "height": 90
+              },
+              "operationCompartment": {
+                "_type": "UMLOperationCompartmentView",
+                "_id": "AAAAAA9abc136a36584deda2",
+                "model": {
+                  "$ref": "AAAAAAb244d01910654cee86"
+                },
+                "font": "Arial;12;0",
+                "left": 380,
+                "top": 475,
+                "width": 270,
+                "height": 42
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "AAAAAAbce5cdf8183948fa92",
+              "_parent": {
+                "$ref": "AAAAAA3115c140af3f49cea6"
+              },
+              "model": {
+                "$ref": "AAAAAA24281bffdb9540a5a1"
+              },
+              "font": "Arial;13;0",
+              "left": 740,
+              "top": 360,
+              "width": 250,
+              "height": 220,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA896466fb12944f77a4",
+                "model": {
+                  "$ref": "AAAAAA24281bffdb9540a5a1"
+                },
+                "font": "Arial;13;1",
+                "left": 740,
+                "top": 360,
+                "width": 250,
+                "height": 25,
+                "text": "AtmNode"
+              },
+              "attributeCompartment": {
+                "_type": "UMLAttributeCompartmentView",
+                "_id": "AAAAAA16dce69e0b0e4e84aa",
+                "model": {
+                  "$ref": "AAAAAA24281bffdb9540a5a1"
+                },
+                "font": "Arial;12;0",
+                "left": 740,
+                "top": 385,
+                "width": 250,
+                "height": 122
+              },
+              "operationCompartment": {
+                "_type": "UMLOperationCompartmentView",
+                "_id": "AAAAAA15db900053f2448bb3",
+                "model": {
+                  "$ref": "AAAAAA24281bffdb9540a5a1"
+                },
+                "font": "Arial;12;0",
+                "left": 740,
+                "top": 507,
+                "width": 250,
+                "height": 26
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "AAAAAAe0aa2b01a0c94c7faf",
+              "_parent": {
+                "$ref": "AAAAAA3115c140af3f49cea6"
+              },
+              "model": {
+                "$ref": "AAAAAAe8021d4acc7646c0a0"
+              },
+              "font": "Arial;13;0",
+              "left": 40,
+              "top": 360,
+              "width": 270,
+              "height": 230,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA2019cc49f1dc42e2a5",
+                "model": {
+                  "$ref": "AAAAAAe8021d4acc7646c0a0"
+                },
+                "font": "Arial;13;1",
+                "left": 40,
+                "top": 360,
+                "width": 270,
+                "height": 25,
+                "text": "BlockchainEvidenceRecord"
+              },
+              "attributeCompartment": {
+                "_type": "UMLAttributeCompartmentView",
+                "_id": "AAAAAA3914bfd745cc4e7f82",
+                "model": {
+                  "$ref": "AAAAAAe8021d4acc7646c0a0"
+                },
+                "font": "Arial;12;0",
+                "left": 40,
+                "top": 385,
+                "width": 270,
+                "height": 122
+              },
+              "operationCompartment": {
+                "_type": "UMLOperationCompartmentView",
+                "_id": "AAAAAA8cb25721397442fabd",
+                "model": {
+                  "$ref": "AAAAAAe8021d4acc7646c0a0"
+                },
+                "font": "Arial;12;0",
+                "left": 40,
+                "top": 507,
+                "width": 270,
+                "height": 42
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "AAAAAAb2cd6b969d654de795",
+              "_parent": {
+                "$ref": "AAAAAA3115c140af3f49cea6"
+              },
+              "model": {
+                "$ref": "AAAAAAc82c301df8e84b3b80"
+              },
+              "font": "Arial;13;0",
+              "left": 380,
+              "top": 640,
+              "width": 270,
+              "height": 210,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA4de195ec66c44d52ae",
+                "model": {
+                  "$ref": "AAAAAAc82c301df8e84b3b80"
+                },
+                "font": "Arial;13;1",
+                "left": 380,
+                "top": 640,
+                "width": 270,
+                "height": 25,
+                "text": "PatrolUnit"
+              },
+              "attributeCompartment": {
+                "_type": "UMLAttributeCompartmentView",
+                "_id": "AAAAAAe71972fc24cb44f788",
+                "model": {
+                  "$ref": "AAAAAAc82c301df8e84b3b80"
+                },
+                "font": "Arial;12;0",
+                "left": 380,
+                "top": 665,
+                "width": 270,
+                "height": 106
+              },
+              "operationCompartment": {
+                "_type": "UMLOperationCompartmentView",
+                "_id": "AAAAAA9b0a709d8e174b6798",
+                "model": {
+                  "$ref": "AAAAAAc82c301df8e84b3b80"
+                },
+                "font": "Arial;12;0",
+                "left": 380,
+                "top": 771,
+                "width": 270,
+                "height": 42
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLSequenceDiagram",
+          "_id": "AAAAAA8ca0d8a48fd3484db5",
+          "_parent": {
+            "$ref": "AAAAAA475607875b844800b8"
+          },
+          "name": "2_DURGAM_RealTime_Sequence_Diagram",
+          "ownedViews": [
+            {
+              "_type": "UMLLifelineView",
+              "_id": "AAAAAA9b14b8236107462b96",
+              "_parent": {
+                "$ref": "AAAAAA8ca0d8a48fd3484db5"
+              },
+              "model": {
+                "$ref": "AAAAAAcd710b89c58b44acb5"
+              },
+              "font": "Arial;13;0",
+              "left": 60,
+              "top": 50,
+              "width": 130,
+              "height": 620,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAc9755ebff01345178a",
+                "model": {
+                  "$ref": "AAAAAAcd710b89c58b44acb5"
+                },
+                "font": "Arial;13;1",
+                "left": 60,
+                "top": 50,
+                "width": 130,
+                "height": 25,
+                "text": "VictimCitizen"
+              }
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "AAAAAA09a709361a654f048b",
+              "_parent": {
+                "$ref": "AAAAAA8ca0d8a48fd3484db5"
+              },
+              "model": {
+                "$ref": "AAAAAA87980df32fd249268d"
+              },
+              "font": "Arial;13;0",
+              "left": 220,
+              "top": 50,
+              "width": 130,
+              "height": 620,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA00eef496e7f9405cb4",
+                "model": {
+                  "$ref": "AAAAAA87980df32fd249268d"
+                },
+                "font": "Arial;13;1",
+                "left": 220,
+                "top": 50,
+                "width": 130,
+                "height": 25,
+                "text": "NCRP1930Gateway"
+              }
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "AAAAAAd9b7e312c1b4479082",
+              "_parent": {
+                "$ref": "AAAAAA8ca0d8a48fd3484db5"
+              },
+              "model": {
+                "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+              },
+              "font": "Arial;13;0",
+              "left": 380,
+              "top": 50,
+              "width": 130,
+              "height": 620,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAd0596c7a1c1d4c8c92",
+                "model": {
+                  "$ref": "AAAAAAa4ba1bda5ac346f9b7"
+                },
+                "font": "Arial;13;1",
+                "left": 380,
+                "top": 50,
+                "width": 130,
+                "height": 25,
+                "text": "FastAPIIngestionEngine"
+              }
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "AAAAAA52c8e8e94184463981",
+              "_parent": {
+                "$ref": "AAAAAA8ca0d8a48fd3484db5"
+              },
+              "model": {
+                "$ref": "AAAAAA69932ccdbca142bcb7"
+              },
+              "font": "Arial;13;0",
+              "left": 540,
+              "top": 50,
+              "width": 130,
+              "height": 620,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA21b144963dc046b4a2",
+                "model": {
+                  "$ref": "AAAAAA69932ccdbca142bcb7"
+                },
+                "font": "Arial;13;1",
+                "left": 540,
+                "top": 50,
+                "width": 130,
+                "height": 25,
+                "text": "GNNMuleGraphEngine"
+              }
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "AAAAAA43a7234f254f43e8ac",
+              "_parent": {
+                "$ref": "AAAAAA8ca0d8a48fd3484db5"
+              },
+              "model": {
+                "$ref": "AAAAAA4463442dbe274d55ba"
+              },
+              "font": "Arial;13;0",
+              "left": 700,
+              "top": 50,
+              "width": 130,
+              "height": 620,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA1ff5e5cef26b499d9e",
+                "model": {
+                  "$ref": "AAAAAA4463442dbe274d55ba"
+                },
+                "font": "Arial;13;1",
+                "left": 700,
+                "top": 50,
+                "width": 130,
+                "height": 25,
+                "text": "SpatiotemporalKDEAI"
+              }
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "AAAAAA83e17701306a4d63b8",
+              "_parent": {
+                "$ref": "AAAAAA8ca0d8a48fd3484db5"
+              },
+              "model": {
+                "$ref": "AAAAAA4256a0ac0b094f1982"
+              },
+              "font": "Arial;13;0",
+              "left": 860,
+              "top": 50,
+              "width": 130,
+              "height": 620,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA2a76389b083245c283",
+                "model": {
+                  "$ref": "AAAAAA4256a0ac0b094f1982"
+                },
+                "font": "Arial;13;1",
+                "left": 860,
+                "top": 50,
+                "width": 130,
+                "height": 25,
+                "text": "PostGISSpatialDB"
+              }
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "AAAAAA4167315b31f845a9bf",
+              "_parent": {
+                "$ref": "AAAAAA8ca0d8a48fd3484db5"
+              },
+              "model": {
+                "$ref": "AAAAAA04d09618179e4bc88a"
+              },
+              "font": "Arial;13;0",
+              "left": 1020,
+              "top": 50,
+              "width": 130,
+              "height": 620,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAedb4783bcfba465296",
+                "model": {
+                  "$ref": "AAAAAA04d09618179e4bc88a"
+                },
+                "font": "Arial;13;1",
+                "left": 1020,
+                "top": 50,
+                "width": 130,
+                "height": 25,
+                "text": "PolygonSmartContract"
+              }
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "AAAAAA0502664fa04d42c8a3",
+              "_parent": {
+                "$ref": "AAAAAA8ca0d8a48fd3484db5"
+              },
+              "model": {
+                "$ref": "AAAAAAcb27ca83633a4b2999"
+              },
+              "font": "Arial;13;0",
+              "left": 1180,
+              "top": 50,
+              "width": 130,
+              "height": 620,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAf040dc098eca4e229f",
+                "model": {
+                  "$ref": "AAAAAAcb27ca83633a4b2999"
+                },
+                "font": "Arial;13;1",
+                "left": 1180,
+                "top": 50,
+                "width": 130,
+                "height": 25,
+                "text": "NPCIBankMicroHold"
+              }
+            },
+            {
+              "_type": "UMLLifelineView",
+              "_id": "AAAAAAc3ba148565234a3cbb",
+              "_parent": {
+                "$ref": "AAAAAA8ca0d8a48fd3484db5"
+              },
+              "model": {
+                "$ref": "AAAAAA471a41ad5ac84fa2ab"
+              },
+              "font": "Arial;13;0",
+              "left": 1340,
+              "top": 50,
+              "width": 130,
+              "height": 620,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAa376634887b147fca8",
+                "model": {
+                  "$ref": "AAAAAA471a41ad5ac84fa2ab"
+                },
+                "font": "Arial;13;1",
+                "left": 1340,
+                "top": 50,
+                "width": 130,
+                "height": 25,
+                "text": "PolicePCRVanCAD"
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLComponentDiagram",
+          "_id": "AAAAAAdd9bce9efb754a6ba8",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "3_DURGAM_Component_Architecture_Diagram",
+          "ownedViews": [
+            {
+              "_type": "UMLComponentView",
+              "_id": "AAAAAA46a50e947e1d458d9a",
+              "_parent": {
+                "$ref": "AAAAAAdd9bce9efb754a6ba8"
+              },
+              "model": {
+                "$ref": "AAAAAA1851fb066870456da8"
+              },
+              "font": "Arial;13;0",
+              "left": 40,
+              "top": 60,
+              "width": 240,
+              "height": 120,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAd86a1858c99041c685",
+                "model": {
+                  "$ref": "AAAAAA1851fb066870456da8"
+                },
+                "font": "Arial;13;1",
+                "left": 40,
+                "top": 60,
+                "width": 240,
+                "height": 25,
+                "text": "IngestionGateway_Service"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "AAAAAAf45c9fc34de341f094",
+              "_parent": {
+                "$ref": "AAAAAAdd9bce9efb754a6ba8"
+              },
+              "model": {
+                "$ref": "AAAAAA882d9b48bbbd4c4faa"
+              },
+              "font": "Arial;13;0",
+              "left": 360,
+              "top": 60,
+              "width": 240,
+              "height": 120,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAb62c9007f24243a2a4",
+                "model": {
+                  "$ref": "AAAAAA882d9b48bbbd4c4faa"
+                },
+                "font": "Arial;13;1",
+                "left": 360,
+                "top": 60,
+                "width": 240,
+                "height": 25,
+                "text": "GNN_MuleGraph_Service"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "AAAAAAe62cb3136c96487cb4",
+              "_parent": {
+                "$ref": "AAAAAAdd9bce9efb754a6ba8"
+              },
+              "model": {
+                "$ref": "AAAAAA176b0f7569a04260a9"
+              },
+              "font": "Arial;13;0",
+              "left": 680,
+              "top": 60,
+              "width": 240,
+              "height": 120,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA5e932e02ac1b400387",
+                "model": {
+                  "$ref": "AAAAAA176b0f7569a04260a9"
+                },
+                "font": "Arial;13;1",
+                "left": 680,
+                "top": 60,
+                "width": 240,
+                "height": 25,
+                "text": "Spatiotemporal_KDE_Service"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "AAAAAAafb2bc0905974ca4b2",
+              "_parent": {
+                "$ref": "AAAAAAdd9bce9efb754a6ba8"
+              },
+              "model": {
+                "$ref": "AAAAAA13e653b9b7bd44e4ae"
+              },
+              "font": "Arial;13;0",
+              "left": 360,
+              "top": 240,
+              "width": 240,
+              "height": 120,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAd24ff8479bb64e1f86",
+                "model": {
+                  "$ref": "AAAAAA13e653b9b7bd44e4ae"
+                },
+                "font": "Arial;13;1",
+                "left": 360,
+                "top": 240,
+                "width": 240,
+                "height": 25,
+                "text": "PostGIS_SpatialDatabase"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "AAAAAAf98c9de7960c4100a0",
+              "_parent": {
+                "$ref": "AAAAAAdd9bce9efb754a6ba8"
+              },
+              "model": {
+                "$ref": "AAAAAA6d497be1975743b9b7"
+              },
+              "font": "Arial;13;0",
+              "left": 40,
+              "top": 240,
+              "width": 240,
+              "height": 120,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA1278fc1d21dc4fa58d",
+                "model": {
+                  "$ref": "AAAAAA6d497be1975743b9b7"
+                },
+                "font": "Arial;13;1",
+                "left": 40,
+                "top": 240,
+                "width": 240,
+                "height": 25,
+                "text": "Blockchain_Trust_Service"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "AAAAAA4ef72c47cd4d468eac",
+              "_parent": {
+                "$ref": "AAAAAAdd9bce9efb754a6ba8"
+              },
+              "model": {
+                "$ref": "AAAAAA5fb73d42238840b9b3"
+              },
+              "font": "Arial;13;0",
+              "left": 680,
+              "top": 240,
+              "width": 240,
+              "height": 120,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAAc16243a57e944e1a9a",
+                "model": {
+                  "$ref": "AAAAAA5fb73d42238840b9b3"
+                },
+                "font": "Arial;13;1",
+                "left": 680,
+                "top": 240,
+                "width": 240,
+                "height": 25,
+                "text": "Tactical_Dispatch_Service"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "AAAAAA9953b69178c24ac4ad",
+              "_parent": {
+                "$ref": "AAAAAAdd9bce9efb754a6ba8"
+              },
+              "model": {
+                "$ref": "AAAAAA07f92838ab5b43cb80"
+              },
+              "font": "Arial;13;0",
+              "left": 40,
+              "top": 420,
+              "width": 260,
+              "height": 120,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA03947d6f811a47b692",
+                "model": {
+                  "$ref": "AAAAAA07f92838ab5b43cb80"
+                },
+                "font": "Arial;13;1",
+                "left": 40,
+                "top": 420,
+                "width": 260,
+                "height": 25,
+                "text": "National_Command_WarRoom_UI"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "AAAAAAab233a378ae84ad986",
+              "_parent": {
+                "$ref": "AAAAAAdd9bce9efb754a6ba8"
+              },
+              "model": {
+                "$ref": "AAAAAA4197062da6dc4ce9b6"
+              },
+              "font": "Arial;13;0",
+              "left": 360,
+              "top": 420,
+              "width": 240,
+              "height": 120,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA9b817d70a98545c1bd",
+                "model": {
+                  "$ref": "AAAAAA4197062da6dc4ce9b6"
+                },
+                "font": "Arial;13;1",
+                "left": 360,
+                "top": 420,
+                "width": 240,
+                "height": 25,
+                "text": "BeatPatrol_Field_PWA"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "AAAAAA4900bcfda40645cfb2",
+              "_parent": {
+                "$ref": "AAAAAAdd9bce9efb754a6ba8"
+              },
+              "model": {
+                "$ref": "AAAAAAb986b1a2490b4128b7"
+              },
+              "font": "Arial;13;0",
+              "left": 680,
+              "top": 420,
+              "width": 240,
+              "height": 120,
+              "nameCompartment": {
+                "_type": "UMLNameCompartmentView",
+                "_id": "AAAAAA35c20b4a03924e5793",
+                "model": {
+                  "$ref": "AAAAAAb986b1a2490b4128b7"
+                },
+                "font": "Arial;13;1",
+                "left": 680,
+                "top": 420,
+                "width": 240,
+                "height": 25,
+                "text": "Bank_Nodal_MicroHold_Portal"
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLUseCaseDiagram",
+          "_id": "AAAAAA3a74cb9641ba40e3b9",
+          "_parent": {
+            "$ref": "AAAAAAFF+qBWK6M3Z8Y="
+          },
+          "name": "4_DURGAM_UseCase_Diagram",
+          "ownedViews": [
+            {
+              "_type": "UMLActorView",
+              "_id": "AAAAAAfe7be5288e4e4090ab",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAA83f77b5805264f3bbc"
+              },
+              "font": "Arial;13;0",
+              "left": 50,
+              "top": 60,
+              "width": 60,
+              "height": 85
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "AAAAAA3ca13659502d4e8e98",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAA8b7f7a9ff9c948d39c"
+              },
+              "font": "Arial;13;0",
+              "left": 50,
+              "top": 200,
+              "width": 60,
+              "height": 85
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "AAAAAAa667fb07c86847629c",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAA11c9e23898114bd699"
+              },
+              "font": "Arial;13;0",
+              "left": 50,
+              "top": 340,
+              "width": 60,
+              "height": 85
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "AAAAAA9a9ad4d453c84042ba",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAAcb251c431b7143718f"
+              },
+              "font": "Arial;13;0",
+              "left": 780,
+              "top": 80,
+              "width": 60,
+              "height": 85
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "AAAAAA37241876a56f4cc483",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAAf9929667070a437e98"
+              },
+              "font": "Arial;13;0",
+              "left": 780,
+              "top": 240,
+              "width": 60,
+              "height": 85
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "AAAAAA7daf3948498d4a648e",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAA7f238e9523f3442cb4"
+              },
+              "font": "Arial;13;0",
+              "left": 780,
+              "top": 400,
+              "width": 60,
+              "height": 85
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAA8e31f7e0cd2f4e9597",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAA74e54f33ba71438b8d"
+              },
+              "font": "Arial;13;0",
+              "left": 280,
+              "top": 40,
+              "width": 240,
+              "height": 50
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAAba10a6f892d04011ba",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAAdc61faeffd4748bdb3"
+              },
+              "font": "Arial;13;0",
+              "left": 280,
+              "top": 110,
+              "width": 240,
+              "height": 50
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAAa35d7c82357c41a6a5",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAAbc5e3414d5384b64b2"
+              },
+              "font": "Arial;13;0",
+              "left": 280,
+              "top": 180,
+              "width": 240,
+              "height": 50
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAA10a5ea20fdf24662be",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAA3000c0740a5e4f0abb"
+              },
+              "font": "Arial;13;0",
+              "left": 280,
+              "top": 250,
+              "width": 240,
+              "height": 50
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAAbd3befa9adaa4a8095",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAAace66afc5b3940839a"
+              },
+              "font": "Arial;13;0",
+              "left": 280,
+              "top": 320,
+              "width": 240,
+              "height": 50
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAA39fa0b98a77343d3b7",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAAeafc56c5adec45b2af"
+              },
+              "font": "Arial;13;0",
+              "left": 280,
+              "top": 390,
+              "width": 240,
+              "height": 50
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAAc861af44df2d4940a7",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAAc5f71a573e4d42f481"
+              },
+              "font": "Arial;13;0",
+              "left": 280,
+              "top": 460,
+              "width": 240,
+              "height": 50
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAAfa1d3537bd1a407ebe",
+              "_parent": {
+                "$ref": "AAAAAA3a74cb9641ba40e3b9"
+              },
+              "model": {
+                "$ref": "AAAAAA407df8baf083413691"
+              },
+              "font": "Arial;13;0",
+              "left": 280,
+              "top": 530,
+              "width": 240,
+              "height": 50
+            }
+          ]
+        },
+        {
+          "_type": "UMLStatechartDiagram",
+          "_id": "AAAAAA2a49c9e7c9274794ac",
+          "_parent": {
+            "$ref": "AAAAAA850e5890536b4ff0b9"
+          },
+          "name": "5_DURGAM_Incident_Lifecycle_State_Diagram",
+          "ownedViews": [
+            {
+              "_type": "UMLPseudostateView",
+              "_id": "AAAAAA1e7233cd0f0a48ff98",
+              "_parent": {
+                "$ref": "AAAAAA2a49c9e7c9274794ac"
+              },
+              "model": {
+                "$ref": "AAAAAA281ab36aeea6479aa0"
+              },
+              "font": "Arial;13;0",
+              "left": 60,
+              "top": 60,
+              "width": 25,
+              "height": 25
+            },
+            {
+              "_type": "UMLStateView",
+              "_id": "AAAAAA8adc58451eac4091b1",
+              "_parent": {
+                "$ref": "AAAAAA2a49c9e7c9274794ac"
+              },
+              "model": {
+                "$ref": "AAAAAA58417c0af3324479bf"
+              },
+              "font": "Arial;13;0",
+              "left": 140,
+              "top": 50,
+              "width": 180,
+              "height": 50
+            },
+            {
+              "_type": "UMLStateView",
+              "_id": "AAAAAA54431b33bf66496a9c",
+              "_parent": {
+                "$ref": "AAAAAA2a49c9e7c9274794ac"
+              },
+              "model": {
+                "$ref": "AAAAAA37c29db7aa2b48cf9a"
+              },
+              "font": "Arial;13;0",
+              "left": 380,
+              "top": 50,
+              "width": 200,
+              "height": 50
+            },
+            {
+              "_type": "UMLStateView",
+              "_id": "AAAAAAc4a1afd6a234444982",
+              "_parent": {
+                "$ref": "AAAAAA2a49c9e7c9274794ac"
+              },
+              "model": {
+                "$ref": "AAAAAAa6b7569495d6468281"
+              },
+              "font": "Arial;13;0",
+              "left": 640,
+              "top": 50,
+              "width": 200,
+              "height": 50
+            },
+            {
+              "_type": "UMLStateView",
+              "_id": "AAAAAAc19e5bdff8764061ab",
+              "_parent": {
+                "$ref": "AAAAAA2a49c9e7c9274794ac"
+              },
+              "model": {
+                "$ref": "AAAAAA8db66ccbda7c4e8681"
+              },
+              "font": "Arial;13;0",
+              "left": 640,
+              "top": 160,
+              "width": 200,
+              "height": 50
+            },
+            {
+              "_type": "UMLStateView",
+              "_id": "AAAAAA1d12ac902f7e4157bd",
+              "_parent": {
+                "$ref": "AAAAAA2a49c9e7c9274794ac"
+              },
+              "model": {
+                "$ref": "AAAAAA1e01859bc5c349daa6"
+              },
+              "font": "Arial;13;0",
+              "left": 380,
+              "top": 160,
+              "width": 200,
+              "height": 50
+            },
+            {
+              "_type": "UMLStateView",
+              "_id": "AAAAAA7665d62e417c4d01bf",
+              "_parent": {
+                "$ref": "AAAAAA2a49c9e7c9274794ac"
+              },
+              "model": {
+                "$ref": "AAAAAA92a02d38373f45669f"
+              },
+              "font": "Arial;13;0",
+              "left": 140,
+              "top": 160,
+              "width": 180,
+              "height": 50
+            },
+            {
+              "_type": "UMLStateView",
+              "_id": "AAAAAAec209b127d274dca88",
+              "_parent": {
+                "$ref": "AAAAAA2a49c9e7c9274794ac"
+              },
+              "model": {
+                "$ref": "AAAAAA9bc3e9b436f741f1a6"
+              },
+              "font": "Arial;13;0",
+              "left": 140,
+              "top": 270,
+              "width": 200,
+              "height": 50
+            },
+            {
+              "_type": "UMLFinalStateView",
+              "_id": "AAAAAA78d6cb093481465799",
+              "_parent": {
+                "$ref": "AAAAAA2a49c9e7c9274794ac"
+              },
+              "model": {
+                "$ref": "AAAAAA97bb63d9de5745cd88"
+              },
+              "font": "Arial;13;0",
+              "left": 420,
+              "top": 280,
+              "width": 26,
+              "height": 26
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1766 @@
+[
+  {
+    "atm_id": "ATM_249132375",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4400152,
+    "lon": 77.102391,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_266376686",
+    "bank_name": "HSBC Bank",
+    "lat": 28.4740435,
+    "lon": 77.0474903,
+    "city": "Gurugram",
+    "operator": "HSBC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_266376703",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4740963,
+    "lon": 77.0475761,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_266376782",
+    "bank_name": "Standard Chartered Bank",
+    "lat": 28.4730702,
+    "lon": 77.0481254,
+    "city": "Gurugram",
+    "operator": "Standard Chartered Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_266437720",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4758053,
+    "lon": 77.0448914,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_266437737",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4760015,
+    "lon": 77.0450545,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_266587260",
+    "bank_name": "Citi Bank",
+    "lat": 28.4767072,
+    "lon": 77.0633541,
+    "city": "Gurugram",
+    "operator": "Citibank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_266734429",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4109126,
+    "lon": 77.043077,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_267120725",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.4717609,
+    "lon": 77.1019571,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_267127244",
+    "bank_name": "HSBC",
+    "lat": 28.4810092,
+    "lon": 77.0851086,
+    "city": "Gurugram",
+    "operator": "HSBC",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_271336389",
+    "bank_name": "Lord Krishna Bank",
+    "lat": 28.4795112,
+    "lon": 77.0831985,
+    "city": "Gurugram",
+    "operator": "Lord Krishna Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_271336428",
+    "bank_name": "Kotak Mahindra Bank;india",
+    "lat": 28.4808629,
+    "lon": 77.0848883,
+    "city": "Gurugram",
+    "operator": "Kotak Mahindra Bank;india",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_271336441",
+    "bank_name": "State Bank of India",
+    "lat": 28.4741534,
+    "lon": 77.047729,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_271336448",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4557573,
+    "lon": 77.0384039,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_271336454",
+    "bank_name": "State Bank of India",
+    "lat": 28.4560738,
+    "lon": 77.0382109,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_277793690",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.4748625,
+    "lon": 77.0706974,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_297255247",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4590293,
+    "lon": 77.076436,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_297255248",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4590161,
+    "lon": 77.0763889,
+    "city": "Gurugram",
+    "operator": "HDFC Bank Limited",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_412744824",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4529381,
+    "lon": 77.0507109,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_477905030",
+    "bank_name": "State Bank of India",
+    "lat": 28.3916847,
+    "lon": 77.0486793,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_477905077",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.3895183,
+    "lon": 77.0503769,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_477905082",
+    "bank_name": "Union Bank of India",
+    "lat": 28.3935986,
+    "lon": 77.0467381,
+    "city": "Gurugram",
+    "operator": "Union Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_477905114",
+    "bank_name": "Punjab National Bank",
+    "lat": 28.4633607,
+    "lon": 77.0328074,
+    "city": "Gurugram",
+    "operator": "Punjab National Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_482663982",
+    "bank_name": "Standard Chartered",
+    "lat": 28.4930082,
+    "lon": 77.0921113,
+    "city": "Gurugram",
+    "operator": "Standard Chartered",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_482663990",
+    "bank_name": "ABN Amro Bank",
+    "lat": 28.4941065,
+    "lon": 77.093327,
+    "city": "Gurugram",
+    "operator": "ABN Amro Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_482663991",
+    "bank_name": "Citibank",
+    "lat": 28.4937082,
+    "lon": 77.0930212,
+    "city": "Gurugram",
+    "operator": "Citibank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_482663996",
+    "bank_name": "Kotak Mahindra Bank",
+    "lat": 28.493598,
+    "lon": 77.0929044,
+    "city": "Gurugram",
+    "operator": "Kotak Mahindra Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_482849107",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4717376,
+    "lon": 77.1024943,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_484198838",
+    "bank_name": "ICICI Bank",
+    "lat": 28.49498,
+    "lon": 77.1033552,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_484198839",
+    "bank_name": "State Bank of India",
+    "lat": 28.4948344,
+    "lon": 77.1035209,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_537979936",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4795667,
+    "lon": 77.0837751,
+    "city": "Gurugram",
+    "operator": "HDFC",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_537979940",
+    "bank_name": "IndusInd Bank",
+    "lat": 28.4793231,
+    "lon": 77.0828744,
+    "city": "Gurugram",
+    "operator": "IndusInd Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_537979943",
+    "bank_name": "ABN Amro",
+    "lat": 28.4794447,
+    "lon": 77.0828708,
+    "city": "Gurugram",
+    "operator": "ABN Amro",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_537979957",
+    "bank_name": "Axis Bank",
+    "lat": 28.4796183,
+    "lon": 77.0866532,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_537979966",
+    "bank_name": "Axis Bank",
+    "lat": 28.4801441,
+    "lon": 77.0895234,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_541319208",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.3657726,
+    "lon": 76.9345149,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_565507015",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.4387396,
+    "lon": 77.0052866,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_581891474",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.4616667,
+    "lon": 77.024146,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_765413625",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4219471,
+    "lon": 77.0910155,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1358147112",
+    "bank_name": "Standard Chartered",
+    "lat": 28.4516306,
+    "lon": 77.0749768,
+    "city": "Gurugram",
+    "operator": "Standard Chartered",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1358147152",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4516536,
+    "lon": 77.0749759,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1363223153",
+    "bank_name": "Central Bank of India",
+    "lat": 28.3949963,
+    "lon": 77.0462656,
+    "city": "Gurugram",
+    "operator": "Central Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1371226150",
+    "bank_name": "Axis Bank",
+    "lat": 28.4672361,
+    "lon": 77.0812383,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1371226161",
+    "bank_name": "Standard Chartered",
+    "lat": 28.4675617,
+    "lon": 77.0815273,
+    "city": "Gurugram",
+    "operator": "Standard Chartered",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1372597046",
+    "bank_name": "RBL Bank",
+    "lat": 28.4625378,
+    "lon": 77.0869209,
+    "city": "Gurugram",
+    "operator": "RBL Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1389058661",
+    "bank_name": "Punjab National Bank",
+    "lat": 28.477754,
+    "lon": 77.0726,
+    "city": "Gurugram",
+    "operator": "Punjab National Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1389062000",
+    "bank_name": "HDFC Bank",
+    "lat": 28.417248,
+    "lon": 77.050616,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1389062584",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.417564,
+    "lon": 77.0564,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1390057661",
+    "bank_name": "HDFC",
+    "lat": 28.4572283,
+    "lon": 77.063349,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1390058506",
+    "bank_name": "ICICI",
+    "lat": 28.4568866,
+    "lon": 77.0633617,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1390059649",
+    "bank_name": "Axis Bank",
+    "lat": 28.4571018,
+    "lon": 77.0633534,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1390062512",
+    "bank_name": "Citi Bank",
+    "lat": 28.4569906,
+    "lon": 77.0633723,
+    "city": "Gurugram",
+    "operator": "Citibank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1463412595",
+    "bank_name": "Axis Bank",
+    "lat": 28.4350802,
+    "lon": 77.1047634,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1556459151",
+    "bank_name": "Citibank",
+    "lat": 28.5045702,
+    "lon": 77.0971354,
+    "city": "Gurugram",
+    "operator": "Citibank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1562504506",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.4526131,
+    "lon": 77.0505014,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_1668936691",
+    "bank_name": "Standard Chartered",
+    "lat": 28.4172356,
+    "lon": 77.0505943,
+    "city": "Gurugram",
+    "operator": "Standard Chartered",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_2009753174",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.529322,
+    "lon": 77.0867293,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_2036039195",
+    "bank_name": "Punjab National Bank",
+    "lat": 28.4775402,
+    "lon": 77.1294958,
+    "city": "Gurugram",
+    "operator": "Punjab National Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_2399657393",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4249884,
+    "lon": 77.0992852,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_2399657399",
+    "bank_name": "State Bank of India",
+    "lat": 28.4252244,
+    "lon": 77.0992377,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_2450211342",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4745865,
+    "lon": 77.070711,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_2882969075",
+    "bank_name": "Oriental Bank of Commerce",
+    "lat": 28.4773727,
+    "lon": 77.0464895,
+    "city": "Gurugram",
+    "operator": "Oriental Bank of Commerce",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_2906771276",
+    "bank_name": "state bank of india SBI",
+    "lat": 28.4648055,
+    "lon": 77.0377421,
+    "city": "Gurugram",
+    "operator": "state bank of india SBI",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4047437859",
+    "bank_name": "SBI",
+    "lat": 28.5423944,
+    "lon": 77.1468543,
+    "city": "Gurugram",
+    "operator": "SBI",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4047437967",
+    "bank_name": "Kotak",
+    "lat": 28.5366824,
+    "lon": 77.1480219,
+    "city": "Gurugram",
+    "operator": "Kotak",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4068249294",
+    "bank_name": "Oriental Bank of Commerce",
+    "lat": 28.5020612,
+    "lon": 77.0629964,
+    "city": "Gurugram",
+    "operator": "Oriental Bank of Commerce",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4078505380",
+    "bank_name": "Kotak Bank",
+    "lat": 28.473737,
+    "lon": 77.0092034,
+    "city": "Gurugram",
+    "operator": "Kotak Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4078505381",
+    "bank_name": "Indian Bank",
+    "lat": 28.4739634,
+    "lon": 77.0090961,
+    "city": "Gurugram",
+    "operator": "Indian Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4078505382",
+    "bank_name": "state bank",
+    "lat": 28.4746801,
+    "lon": 77.009418,
+    "city": "Gurugram",
+    "operator": "state bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4078505901",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4736238,
+    "lon": 77.0092678,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4101251295",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.4013635,
+    "lon": 77.0485867,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4101264092",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.4013948,
+    "lon": 77.0486618,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4101264093",
+    "bank_name": "IndusInd Bank",
+    "lat": 28.40141,
+    "lon": 77.0486745,
+    "city": "Gurugram",
+    "operator": "IndusInd Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4101294192",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4020622,
+    "lon": 77.050289,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4212577536",
+    "bank_name": "Axis Bank",
+    "lat": 28.5118779,
+    "lon": 77.0391796,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4212600962",
+    "bank_name": "Punjab National Bank",
+    "lat": 28.5045742,
+    "lon": 77.0531667,
+    "city": "Gurugram",
+    "operator": "Punjab National Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4357793821",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4490382,
+    "lon": 77.0566548,
+    "city": "Gurugram",
+    "operator": "HDFC",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4357795875",
+    "bank_name": "Axis Bank",
+    "lat": 28.4489464,
+    "lon": 77.0570273,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4357795876",
+    "bank_name": "State Bank of India",
+    "lat": 28.449216,
+    "lon": 77.0566378,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4419897291",
+    "bank_name": "Home",
+    "lat": 28.5385875,
+    "lon": 77.1242522,
+    "city": "Gurugram",
+    "operator": "my self",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4496525913",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4942205,
+    "lon": 77.0927011,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4496534357",
+    "bank_name": "Deutsche Bank",
+    "lat": 28.4949474,
+    "lon": 77.0930222,
+    "city": "Gurugram",
+    "operator": "Deutsche Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4692007665",
+    "bank_name": "Oriental Bank of Commerce",
+    "lat": 28.5432647,
+    "lon": 77.1285737,
+    "city": "Gurugram",
+    "operator": "Oriental Bank of Commerce",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4692007666",
+    "bank_name": "Axis Bank",
+    "lat": 28.5441966,
+    "lon": 77.128262,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4847265402",
+    "bank_name": "State Bank of India",
+    "lat": 28.4671681,
+    "lon": 77.018953,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_4969981421",
+    "bank_name": "HDFC Bank",
+    "lat": 28.451323,
+    "lon": 77.0817663,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "HDFC Bank"
+  },
+  {
+    "atm_id": "ATM_5115687022",
+    "bank_name": "ATM",
+    "lat": 28.54712,
+    "lon": 77.1285872,
+    "city": "Gurugram",
+    "operator": "ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_5220810365",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4346767,
+    "lon": 77.1064101,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_5220810368",
+    "bank_name": "State Bank of India",
+    "lat": 28.433569,
+    "lon": 77.1055815,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_5220810369",
+    "bank_name": "IndusInd Bank",
+    "lat": 28.4338166,
+    "lon": 77.1053884,
+    "city": "Gurugram",
+    "operator": "IndusInd Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_5220810370",
+    "bank_name": "Kotak Mahindra Bank",
+    "lat": 28.433819,
+    "lon": 77.1052328,
+    "city": "Gurugram",
+    "operator": "Kotak Mahindra Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_5221320059",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4346987,
+    "lon": 77.1063815,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_5228001162",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4346631,
+    "lon": 77.1064383,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_5248190626",
+    "bank_name": "Citibank",
+    "lat": 28.4347984,
+    "lon": 77.1063656,
+    "city": "Gurugram",
+    "operator": "Citibank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_5248190627",
+    "bank_name": "IndusInd Bank",
+    "lat": 28.4359234,
+    "lon": 77.1116254,
+    "city": "Gurugram",
+    "operator": "IndusInd Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_5412580321",
+    "bank_name": "Axis Bank",
+    "lat": 28.4637038,
+    "lon": 77.0649977,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "Axis Bank"
+  },
+  {
+    "atm_id": "ATM_5604863764",
+    "bank_name": "Indian Bank",
+    "lat": 28.533963,
+    "lon": 77.0899037,
+    "city": "Gurugram",
+    "operator": "Indian Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6093120974",
+    "bank_name": "IDBI Bank",
+    "lat": 28.545136,
+    "lon": 77.1277371,
+    "city": "Gurugram",
+    "operator": "IDBI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6093122260",
+    "bank_name": "ICICI Bank",
+    "lat": 28.5429566,
+    "lon": 77.1286516,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6093122281",
+    "bank_name": "IDBI Bank",
+    "lat": 28.5450651,
+    "lon": 77.1277894,
+    "city": "Gurugram",
+    "operator": "IDBI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6093122421",
+    "bank_name": "Kotak Mahindra Bank",
+    "lat": 28.5440893,
+    "lon": 77.1283049,
+    "city": "Gurugram",
+    "operator": "Kotak Mahindra Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6205074486",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4195525,
+    "lon": 77.0385972,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6221553773",
+    "bank_name": "Bank of Baroda",
+    "lat": 28.4392741,
+    "lon": 77.0342351,
+    "city": "Gurugram",
+    "operator": "Bank of Baroda",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6309157280",
+    "bank_name": "State Bank of India",
+    "lat": 28.5464606,
+    "lon": 77.124875,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6435602485",
+    "bank_name": "Central Bank of India",
+    "lat": 28.4919048,
+    "lon": 77.0937804,
+    "city": "Gurugram",
+    "operator": "Central Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6469103562",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4129417,
+    "lon": 77.078525,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6636605185",
+    "bank_name": "ICICI Bank",
+    "lat": 28.5072489,
+    "lon": 77.0865124,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_6901787017",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4154589,
+    "lon": 77.0416737,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_7131288729",
+    "bank_name": "IndusInd Bank",
+    "lat": 28.465544,
+    "lon": 77.0323667,
+    "city": "Gurugram",
+    "operator": "IndusInd Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_7131328036",
+    "bank_name": "Axis Bank",
+    "lat": 28.4650221,
+    "lon": 77.0336048,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_7131331964",
+    "bank_name": "Canara Bank",
+    "lat": 28.4755021,
+    "lon": 77.0605712,
+    "city": "Gurugram",
+    "operator": "Canara Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_7131357055",
+    "bank_name": "Karnataka Bank",
+    "lat": 28.4648997,
+    "lon": 77.0336164,
+    "city": "Gurugram",
+    "operator": "Karnataka Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_7131374816",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4765489,
+    "lon": 77.0629523,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_8900408957",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.4252805,
+    "lon": 77.1453328,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_9244806450",
+    "bank_name": "Catholic Syrian Bank",
+    "lat": 28.4783191,
+    "lon": 77.0469548,
+    "city": "Gurugram",
+    "operator": "Catholic Syrian Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_9244849729",
+    "bank_name": "Karur Vysay Bank",
+    "lat": 28.4782422,
+    "lon": 77.0468748,
+    "city": "Gurugram",
+    "operator": "Karur Vysay Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_9871055743",
+    "bank_name": "HDFC Bank",
+    "lat": 28.5122658,
+    "lon": 77.0261506,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_9879040022",
+    "bank_name": "Axis Bank",
+    "lat": 28.472767,
+    "lon": 77.0869019,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_9879136273",
+    "bank_name": "Axis Bank",
+    "lat": 28.4724757,
+    "lon": 77.0893604,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_9948372686",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4685492,
+    "lon": 77.0337642,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10579158719",
+    "bank_name": "Paramjeet Saha",
+    "lat": 28.4652256,
+    "lon": 77.1349085,
+    "city": "Gurugram",
+    "operator": "Paramjeet Saha",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10593541925",
+    "bank_name": "Axis Bank",
+    "lat": 28.4196716,
+    "lon": 77.0381956,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10593615558",
+    "bank_name": "State Bank of India",
+    "lat": 28.4182107,
+    "lon": 77.0383143,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10750293472",
+    "bank_name": "RBL Bank",
+    "lat": 28.5308944,
+    "lon": 77.1492335,
+    "city": "Gurugram",
+    "operator": "RBL Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10750309798",
+    "bank_name": "IndusInd Bank",
+    "lat": 28.5312418,
+    "lon": 77.1494722,
+    "city": "Gurugram",
+    "operator": "IndusInd Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10750314717",
+    "bank_name": "Punjab National Bank",
+    "lat": 28.5314895,
+    "lon": 77.1495621,
+    "city": "Gurugram",
+    "operator": "Punjab National Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10816636701",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4761034,
+    "lon": 77.0933183,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10876296335",
+    "bank_name": "Axis Bank",
+    "lat": 28.424833,
+    "lon": 77.0683946,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10893280438",
+    "bank_name": "Central Bank of India",
+    "lat": 28.3932863,
+    "lon": 77.0468816,
+    "city": "Gurugram",
+    "operator": "Central Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10911354429",
+    "bank_name": "State Bank Of India",
+    "lat": 28.4588986,
+    "lon": 77.0729024,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10924011401",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4248283,
+    "lon": 77.0686678,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10924013202",
+    "bank_name": "IndusInd Bank",
+    "lat": 28.4247901,
+    "lon": 77.0685991,
+    "city": "Gurugram",
+    "operator": "IndusInd Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10951960291",
+    "bank_name": "Axis Bank",
+    "lat": 28.3951881,
+    "lon": 77.0314328,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10951960304",
+    "bank_name": "State Bank of India",
+    "lat": 28.3950557,
+    "lon": 77.0314336,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_10951988905",
+    "bank_name": "IndusInd Bank",
+    "lat": 28.3951406,
+    "lon": 77.0314348,
+    "city": "Gurugram",
+    "operator": "IndusInd Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11037384815",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4435036,
+    "lon": 77.100718,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11037384816",
+    "bank_name": "AU Small Finance Bank",
+    "lat": 28.4436497,
+    "lon": 77.1006983,
+    "city": "Gurugram",
+    "operator": "AU Small Finance Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11037504489",
+    "bank_name": "Axis Bank",
+    "lat": 28.4670456,
+    "lon": 77.0823676,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11037529618",
+    "bank_name": "Kotak Mahindra Bank",
+    "lat": 28.4670342,
+    "lon": 77.0822756,
+    "city": "Gurugram",
+    "operator": "Kotak Mahindra Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11273906543",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4133091,
+    "lon": 77.0552358,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11273915350",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4130415,
+    "lon": 77.0552529,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11273940037",
+    "bank_name": "HDFC atm",
+    "lat": 28.4130678,
+    "lon": 77.0552487,
+    "city": "Gurugram",
+    "operator": "HDFC atm",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11273947397",
+    "bank_name": "State Bank of India",
+    "lat": 28.412674,
+    "lon": 77.0554298,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11273948156",
+    "bank_name": "IDFC First Bank",
+    "lat": 28.413235,
+    "lon": 77.0552296,
+    "city": "Gurugram",
+    "operator": "IDFC First Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11273950020",
+    "bank_name": "SBI ATM",
+    "lat": 28.4127054,
+    "lon": 77.0553589,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11273951303",
+    "bank_name": "Yes Bank ATM",
+    "lat": 28.4128435,
+    "lon": 77.0552363,
+    "city": "Gurugram",
+    "operator": "Yes Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11273952091",
+    "bank_name": "Axis Bank",
+    "lat": 28.4133871,
+    "lon": 77.0552499,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11273953827",
+    "bank_name": "Kotak mahendra bank",
+    "lat": 28.4134421,
+    "lon": 77.0552506,
+    "city": "Gurugram",
+    "operator": "Kotak mahendra bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11332955343",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4399379,
+    "lon": 77.1021336,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11634093111",
+    "bank_name": "IndusInd Bank",
+    "lat": 28.4118993,
+    "lon": 77.048653,
+    "city": "Gurugram",
+    "operator": "IndusInd Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11688160164",
+    "bank_name": "Corporation Bank",
+    "lat": 28.5148093,
+    "lon": 77.1061225,
+    "city": "Gurugram",
+    "operator": "Corporation Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11688160165",
+    "bank_name": "ICICI Bank",
+    "lat": 28.5145607,
+    "lon": 77.1066454,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11688160172",
+    "bank_name": "Axis Bank ATM",
+    "lat": 28.5160429,
+    "lon": 77.1078043,
+    "city": "Gurugram",
+    "operator": "Axis Bank ATM",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11688160175",
+    "bank_name": "Indian Bank",
+    "lat": 28.5145665,
+    "lon": 77.1071958,
+    "city": "Gurugram",
+    "operator": "Indian Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11882034360",
+    "bank_name": "HDFC Bank",
+    "lat": 28.5420264,
+    "lon": 77.1292668,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11929097589",
+    "bank_name": "Punjab National Bank",
+    "lat": 28.4512951,
+    "lon": 77.0818181,
+    "city": "Gurugram",
+    "operator": "Punjab National Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11929097593",
+    "bank_name": "Bank of Baroda",
+    "lat": 28.4507793,
+    "lon": 77.0817127,
+    "city": "Gurugram",
+    "operator": "Bank of Baroda",
+    "network": "Bank of Baroda"
+  },
+  {
+    "atm_id": "ATM_11929097594",
+    "bank_name": "Axis Bank",
+    "lat": 28.4511443,
+    "lon": 77.0819161,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "Axis Bank"
+  },
+  {
+    "atm_id": "ATM_11929097595",
+    "bank_name": "Punjab National Bank",
+    "lat": 28.4512715,
+    "lon": 77.0818709,
+    "city": "Gurugram",
+    "operator": "Punjab National Bank",
+    "network": "Punjab National Bank"
+  },
+  {
+    "atm_id": "ATM_11929097596",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4512629,
+    "lon": 77.0817406,
+    "city": "Gurugram",
+    "operator": "HDFC Bank Limited",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11929097597",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4510217,
+    "lon": 77.0815839,
+    "city": "Gurugram",
+    "operator": "ICICI Bank Limited",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11929097598",
+    "bank_name": "Kotak Mahindra Bank",
+    "lat": 28.4509926,
+    "lon": 77.0815598,
+    "city": "Gurugram",
+    "operator": "Kotak Mahindra Bank Limited",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11929097600",
+    "bank_name": "Ujjivan Small Finance Bank",
+    "lat": 28.4511774,
+    "lon": 77.0817022,
+    "city": "Gurugram",
+    "operator": "Ujjivan Small Finance Bank Limited",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11929097623",
+    "bank_name": "Bank of Baroda",
+    "lat": 28.4508302,
+    "lon": 77.0817448,
+    "city": "Gurugram",
+    "operator": "Bank of Baroda",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11929097624",
+    "bank_name": "Axis Bank",
+    "lat": 28.4510998,
+    "lon": 77.0819589,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11929097641",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4510648,
+    "lon": 77.0816064,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "ICICI Bank"
+  },
+  {
+    "atm_id": "ATM_11930060341",
+    "bank_name": "Axis Bank",
+    "lat": 28.478679,
+    "lon": 77.0713317,
+    "city": "Gurugram",
+    "operator": "Axis Bank Limited",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_11930060342",
+    "bank_name": "RBL Bank",
+    "lat": 28.4785697,
+    "lon": 77.0712094,
+    "city": "Gurugram",
+    "operator": "RBL Bank Limited",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_12091557061",
+    "bank_name": "State Bank of India",
+    "lat": 28.4592127,
+    "lon": 77.0727632,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_12091616657",
+    "bank_name": "AU Small Finance Bank",
+    "lat": 28.4604825,
+    "lon": 77.0780658,
+    "city": "Gurugram",
+    "operator": "AU Small Finance Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_12091626142",
+    "bank_name": "Axis Bank Limited",
+    "lat": 28.4604124,
+    "lon": 77.079346,
+    "city": "Gurugram",
+    "operator": "Axis Bank Limited",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_12810731410",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4491018,
+    "lon": 77.0565068,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_12810731411",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4491127,
+    "lon": 77.0565186,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13073917050",
+    "bank_name": "ICICI Bank",
+    "lat": 28.424827,
+    "lon": 77.0685548,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13175452498",
+    "bank_name": "HDFC Bank",
+    "lat": 28.4760788,
+    "lon": 77.093261,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13175452499",
+    "bank_name": "ICICI Bank",
+    "lat": 28.4762195,
+    "lon": 77.0932834,
+    "city": "Gurugram",
+    "operator": "ICICI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13243334786",
+    "bank_name": "SBI",
+    "lat": 28.4803025,
+    "lon": 77.0927936,
+    "city": "Gurugram",
+    "operator": "SBI",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13246051184",
+    "bank_name": "Kotak Mahindra Bank",
+    "lat": 28.4934379,
+    "lon": 77.092174,
+    "city": "Gurugram",
+    "operator": "Kotak Mahindra Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13246708704",
+    "bank_name": "Kotak Mahindra Bank",
+    "lat": 28.4596871,
+    "lon": 77.0954516,
+    "city": "Gurugram",
+    "operator": "Kotak Mahindra Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13246708705",
+    "bank_name": "IDBI Bank",
+    "lat": 28.4596244,
+    "lon": 77.0954523,
+    "city": "Gurugram",
+    "operator": "IDBI Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13478718002",
+    "bank_name": "HDFC bank",
+    "lat": 28.3611128,
+    "lon": 77.0644755,
+    "city": "Gurugram",
+    "operator": "HDFC bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13478718101",
+    "bank_name": "HDFC Bank",
+    "lat": 28.3610935,
+    "lon": 77.0643955,
+    "city": "Gurugram",
+    "operator": "HDFC Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13584134282",
+    "bank_name": "Bank of Maharashtra",
+    "lat": 28.4248305,
+    "lon": 77.0684768,
+    "city": "Gurugram",
+    "operator": "Bank of Maharashtra",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13857630983",
+    "bank_name": "Union Bank of India",
+    "lat": 28.3594065,
+    "lon": 77.0787236,
+    "city": "Gurugram",
+    "operator": "Union Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13857630984",
+    "bank_name": "Union Bank of India",
+    "lat": 28.3593617,
+    "lon": 77.0787236,
+    "city": "Gurugram",
+    "operator": "Union Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13857630985",
+    "bank_name": "Axis Bank",
+    "lat": 28.3610641,
+    "lon": 77.0777419,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13857630990",
+    "bank_name": "State Bank of India",
+    "lat": 28.3611107,
+    "lon": 77.0642236,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13857630991",
+    "bank_name": "State Bank of India",
+    "lat": 28.3611083,
+    "lon": 77.0642933,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13952309701",
+    "bank_name": "Yes Bank",
+    "lat": 28.4973199,
+    "lon": 77.0858344,
+    "city": "Gurugram",
+    "operator": "Yes Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13957311823",
+    "bank_name": "Central Bank of India",
+    "lat": 28.5304288,
+    "lon": 77.1497547,
+    "city": "Gurugram",
+    "operator": "Central Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13974268616",
+    "bank_name": "Bandhan Bank",
+    "lat": 28.4180652,
+    "lon": 77.0559133,
+    "city": "Gurugram",
+    "operator": "Bandhan Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13974268620",
+    "bank_name": "Utkarsh Small Finance Bank",
+    "lat": 28.4177248,
+    "lon": 77.0562341,
+    "city": "Gurugram",
+    "operator": "Utkarsh Small Finance Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13996916120",
+    "bank_name": "Yes Bank",
+    "lat": 28.4271309,
+    "lon": 77.058415,
+    "city": "Gurugram",
+    "operator": "Yes Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13996916123",
+    "bank_name": "Axis Bank",
+    "lat": 28.4269757,
+    "lon": 77.0582473,
+    "city": "Gurugram",
+    "operator": "Axis Bank",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_13996916126",
+    "bank_name": "State Bank of India",
+    "lat": 28.4268461,
+    "lon": 77.0584252,
+    "city": "Gurugram",
+    "operator": "State Bank of India",
+    "network": "NFS/RuPay"
+  },
+  {
+    "atm_id": "ATM_14039654502",
+    "bank_name": "Unknown Bank ATM",
+    "lat": 28.5469923,
+    "lon": 77.1262743,
+    "city": "Gurugram",
+    "operator": "Unknown Bank ATM",
+    "network": "NFS/RuPay"
+  }
+]

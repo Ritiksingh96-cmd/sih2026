@@ -1,0 +1,2066 @@
+[
+  {
+    "complaint_id": "NCRP-2026-100000",
+    "timestamp": "2026-08-21 17:02:15",
+    "crime_category": "Digital Arrest / Police Impersonation Scam",
+    "stolen_amount_inr": 59665,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX1173",
+        "upi_handle": "user867@okhdfcbank",
+        "transfer_amount": 74581.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX2660",
+        "upi_handle": "user244@okhdfcbank",
+        "transfer_amount": 33147.22
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11929097641",
+    "suspect_atm_name": "ICICI Bank",
+    "suspect_atm_lat": 28.4510648,
+    "suspect_atm_lon": 77.0816064,
+    "prediction_confidence": 0.82,
+    "estimated_withdrawal_window_mins": 20,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100001",
+    "timestamp": "2026-08-21 15:44:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 799517,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX9983",
+        "upi_handle": "user602@okhdfcbank",
+        "transfer_amount": 999396.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "SBI",
+        "account_mask": "XXXXXX1970",
+        "upi_handle": "user346@ybl",
+        "transfer_amount": 444176.11
+      },
+      {
+        "hop_level": 3,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX2613",
+        "upi_handle": "user463@ybl",
+        "transfer_amount": 285541.79
+      }
+    ],
+    "suspect_atm_predicted": "ATM_1556459151",
+    "suspect_atm_name": "Citibank",
+    "suspect_atm_lat": 28.5045702,
+    "suspect_atm_lon": 77.0971354,
+    "prediction_confidence": 0.8,
+    "estimated_withdrawal_window_mins": 30,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100002",
+    "timestamp": "2026-08-21 18:21:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 57583,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX4402",
+        "upi_handle": "user858@paytm",
+        "transfer_amount": 71978.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "SBI",
+        "account_mask": "XXXXXX2382",
+        "upi_handle": "user515@paytm",
+        "transfer_amount": 31990.56
+      },
+      {
+        "hop_level": 3,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX2360",
+        "upi_handle": "user874@okaxis",
+        "transfer_amount": 20565.36
+      }
+    ],
+    "suspect_atm_predicted": "ATM_10924013202",
+    "suspect_atm_name": "IndusInd Bank",
+    "suspect_atm_lat": 28.4247901,
+    "suspect_atm_lon": 77.0685991,
+    "prediction_confidence": 0.8,
+    "estimated_withdrawal_window_mins": 20,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100003",
+    "timestamp": "2026-08-21 16:56:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 60004,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX5103",
+        "upi_handle": "user427@paytm",
+        "transfer_amount": 75005.0
+      },
+      {
+        "hop_level": 2,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX6305",
+        "upi_handle": "user690@paytm",
+        "transfer_amount": 33335.56
+      },
+      {
+        "hop_level": 3,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX1543",
+        "upi_handle": "user679@ybl",
+        "transfer_amount": 21430.0
+      }
+    ],
+    "suspect_atm_predicted": "ATM_4101294192",
+    "suspect_atm_name": "HDFC Bank",
+    "suspect_atm_lat": 28.4020622,
+    "suspect_atm_lon": 77.050289,
+    "prediction_confidence": 0.86,
+    "estimated_withdrawal_window_mins": 35,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100004",
+    "timestamp": "2026-08-21 18:17:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 793518,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX3089",
+        "upi_handle": "user244@okhdfcbank",
+        "transfer_amount": 991897.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX9597",
+        "upi_handle": "user563@okhdfcbank",
+        "transfer_amount": 440843.33
+      },
+      {
+        "hop_level": 3,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX5775",
+        "upi_handle": "user632@paytm",
+        "transfer_amount": 283399.29
+      }
+    ],
+    "suspect_atm_predicted": "ATM_565507015",
+    "suspect_atm_name": "Unknown Bank ATM",
+    "suspect_atm_lat": 28.4387396,
+    "suspect_atm_lon": 77.0052866,
+    "prediction_confidence": 0.79,
+    "estimated_withdrawal_window_mins": 44,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100005",
+    "timestamp": "2026-08-21 17:05:15",
+    "crime_category": "Instant Loan Extortion Scam",
+    "stolen_amount_inr": 34206,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX7344",
+        "upi_handle": "user914@okhdfcbank",
+        "transfer_amount": 42757.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX1403",
+        "upi_handle": "user431@okhdfcbank",
+        "transfer_amount": 19003.33
+      }
+    ],
+    "suspect_atm_predicted": "ATM_1372597046",
+    "suspect_atm_name": "RBL Bank",
+    "suspect_atm_lat": 28.4625378,
+    "suspect_atm_lon": 77.0869209,
+    "prediction_confidence": 0.92,
+    "estimated_withdrawal_window_mins": 15,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100006",
+    "timestamp": "2026-08-21 16:09:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 429918,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX3917",
+        "upi_handle": "user690@ybl",
+        "transfer_amount": 537397.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX3835",
+        "upi_handle": "user921@okaxis",
+        "transfer_amount": 238843.33
+      },
+      {
+        "hop_level": 3,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX6958",
+        "upi_handle": "user186@okhdfcbank",
+        "transfer_amount": 153542.14
+      },
+      {
+        "hop_level": 4,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX8487",
+        "upi_handle": "user676@okaxis",
+        "transfer_amount": 113136.32
+      }
+    ],
+    "suspect_atm_predicted": "ATM_5220810370",
+    "suspect_atm_name": "Kotak Mahindra Bank",
+    "suspect_atm_lat": 28.433819,
+    "suspect_atm_lon": 77.1052328,
+    "prediction_confidence": 0.85,
+    "estimated_withdrawal_window_mins": 42,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100007",
+    "timestamp": "2026-08-21 18:11:15",
+    "crime_category": "Electricity Bill / KYC Update Phishing",
+    "stolen_amount_inr": 38054,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "SBI",
+        "account_mask": "XXXXXX5760",
+        "upi_handle": "user479@okhdfcbank",
+        "transfer_amount": 47567.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX5416",
+        "upi_handle": "user809@ybl",
+        "transfer_amount": 21141.11
+      }
+    ],
+    "suspect_atm_predicted": "ATM_7131328036",
+    "suspect_atm_name": "Axis Bank",
+    "suspect_atm_lat": 28.4650221,
+    "suspect_atm_lon": 77.0336048,
+    "prediction_confidence": 0.79,
+    "estimated_withdrawal_window_mins": 26,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100008",
+    "timestamp": "2026-08-21 17:06:15",
+    "crime_category": "Instant Loan Extortion Scam",
+    "stolen_amount_inr": 58630,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX7509",
+        "upi_handle": "user194@okhdfcbank",
+        "transfer_amount": 73287.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX6694",
+        "upi_handle": "user812@okhdfcbank",
+        "transfer_amount": 32572.22
+      }
+    ],
+    "suspect_atm_predicted": "ATM_10593615558",
+    "suspect_atm_name": "State Bank of India",
+    "suspect_atm_lat": 28.4182107,
+    "suspect_atm_lon": 77.0383143,
+    "prediction_confidence": 0.8,
+    "estimated_withdrawal_window_mins": 33,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100009",
+    "timestamp": "2026-08-21 16:44:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 52443,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX4855",
+        "upi_handle": "user253@paytm",
+        "transfer_amount": 65553.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX7832",
+        "upi_handle": "user210@okaxis",
+        "transfer_amount": 29135.0
+      },
+      {
+        "hop_level": 3,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX1145",
+        "upi_handle": "user727@paytm",
+        "transfer_amount": 18729.64
+      },
+      {
+        "hop_level": 4,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX9728",
+        "upi_handle": "user292@ybl",
+        "transfer_amount": 13800.79
+      }
+    ],
+    "suspect_atm_predicted": "ATM_6435602485",
+    "suspect_atm_name": "Central Bank of India",
+    "suspect_atm_lat": 28.4919048,
+    "suspect_atm_lon": 77.0937804,
+    "prediction_confidence": 0.89,
+    "estimated_withdrawal_window_mins": 40,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100010",
+    "timestamp": "2026-08-21 18:10:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 161130,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX2513",
+        "upi_handle": "user659@paytm",
+        "transfer_amount": 201412.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "SBI",
+        "account_mask": "XXXXXX6258",
+        "upi_handle": "user629@okhdfcbank",
+        "transfer_amount": 89516.67
+      },
+      {
+        "hop_level": 3,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX6540",
+        "upi_handle": "user543@ybl",
+        "transfer_amount": 57546.43
+      }
+    ],
+    "suspect_atm_predicted": "ATM_482663991",
+    "suspect_atm_name": "Citibank",
+    "suspect_atm_lat": 28.4937082,
+    "suspect_atm_lon": 77.0930212,
+    "prediction_confidence": 0.9,
+    "estimated_withdrawal_window_mins": 45,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100011",
+    "timestamp": "2026-08-21 15:58:15",
+    "crime_category": "Electricity Bill / KYC Update Phishing",
+    "stolen_amount_inr": 54650,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX6472",
+        "upi_handle": "user451@ybl",
+        "transfer_amount": 68312.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX1323",
+        "upi_handle": "user192@okaxis",
+        "transfer_amount": 30361.11
+      },
+      {
+        "hop_level": 3,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX7809",
+        "upi_handle": "user262@okhdfcbank",
+        "transfer_amount": 19517.86
+      }
+    ],
+    "suspect_atm_predicted": "ATM_10911354429",
+    "suspect_atm_name": "State Bank Of India",
+    "suspect_atm_lat": 28.4588986,
+    "suspect_atm_lon": 77.0729024,
+    "prediction_confidence": 0.93,
+    "estimated_withdrawal_window_mins": 42,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100012",
+    "timestamp": "2026-08-21 16:54:15",
+    "crime_category": "Digital Arrest / Police Impersonation Scam",
+    "stolen_amount_inr": 1490104,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX9977",
+        "upi_handle": "user704@ybl",
+        "transfer_amount": 1862630.0
+      },
+      {
+        "hop_level": 2,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX4334",
+        "upi_handle": "user925@okhdfcbank",
+        "transfer_amount": 827835.56
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11273906543",
+    "suspect_atm_name": "ICICI Bank",
+    "suspect_atm_lat": 28.4133091,
+    "suspect_atm_lon": 77.0552358,
+    "prediction_confidence": 0.91,
+    "estimated_withdrawal_window_mins": 30,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100013",
+    "timestamp": "2026-08-21 15:37:15",
+    "crime_category": "Instant Loan Extortion Scam",
+    "stolen_amount_inr": 49465,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX1130",
+        "upi_handle": "user586@paytm",
+        "transfer_amount": 61831.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX7844",
+        "upi_handle": "user847@ybl",
+        "transfer_amount": 27480.56
+      }
+    ],
+    "suspect_atm_predicted": "ATM_9244849729",
+    "suspect_atm_name": "Karur Vysay Bank",
+    "suspect_atm_lat": 28.4782422,
+    "suspect_atm_lon": 77.0468748,
+    "prediction_confidence": 0.87,
+    "estimated_withdrawal_window_mins": 25,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100014",
+    "timestamp": "2026-08-21 16:37:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 478073,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "SBI",
+        "account_mask": "XXXXXX9596",
+        "upi_handle": "user689@ybl",
+        "transfer_amount": 597591.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX6741",
+        "upi_handle": "user763@okhdfcbank",
+        "transfer_amount": 265596.11
+      },
+      {
+        "hop_level": 3,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX5101",
+        "upi_handle": "user696@ybl",
+        "transfer_amount": 170740.36
+      }
+    ],
+    "suspect_atm_predicted": "ATM_482663996",
+    "suspect_atm_name": "Kotak Mahindra Bank",
+    "suspect_atm_lat": 28.493598,
+    "suspect_atm_lon": 77.0929044,
+    "prediction_confidence": 0.91,
+    "estimated_withdrawal_window_mins": 36,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100015",
+    "timestamp": "2026-08-21 18:10:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 94564,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "SBI",
+        "account_mask": "XXXXXX8813",
+        "upi_handle": "user785@ybl",
+        "transfer_amount": 118205.0
+      },
+      {
+        "hop_level": 2,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX4777",
+        "upi_handle": "user535@paytm",
+        "transfer_amount": 52535.56
+      },
+      {
+        "hop_level": 3,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX2340",
+        "upi_handle": "user297@paytm",
+        "transfer_amount": 33772.86
+      },
+      {
+        "hop_level": 4,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX9021",
+        "upi_handle": "user179@paytm",
+        "transfer_amount": 24885.26
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11688160175",
+    "suspect_atm_name": "Indian Bank",
+    "suspect_atm_lat": 28.5145665,
+    "suspect_atm_lon": 77.1071958,
+    "prediction_confidence": 0.94,
+    "estimated_withdrawal_window_mins": 23,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100016",
+    "timestamp": "2026-08-21 18:18:15",
+    "crime_category": "Electricity Bill / KYC Update Phishing",
+    "stolen_amount_inr": 9051,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX2236",
+        "upi_handle": "user969@okaxis",
+        "transfer_amount": 11313.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX3594",
+        "upi_handle": "user508@okhdfcbank",
+        "transfer_amount": 5028.33
+      }
+    ],
+    "suspect_atm_predicted": "ATM_10924013202",
+    "suspect_atm_name": "IndusInd Bank",
+    "suspect_atm_lat": 28.4247901,
+    "suspect_atm_lon": 77.0685991,
+    "prediction_confidence": 0.94,
+    "estimated_withdrawal_window_mins": 43,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100017",
+    "timestamp": "2026-08-21 16:18:15",
+    "crime_category": "Digital Arrest / Police Impersonation Scam",
+    "stolen_amount_inr": 1387950,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX3890",
+        "upi_handle": "user291@okhdfcbank",
+        "transfer_amount": 1734937.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "SBI",
+        "account_mask": "XXXXXX2873",
+        "upi_handle": "user428@paytm",
+        "transfer_amount": 771083.33
+      },
+      {
+        "hop_level": 3,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX7829",
+        "upi_handle": "user629@ybl",
+        "transfer_amount": 495696.43
+      },
+      {
+        "hop_level": 4,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX9512",
+        "upi_handle": "user412@paytm",
+        "transfer_amount": 365250.0
+      }
+    ],
+    "suspect_atm_predicted": "ATM_1556459151",
+    "suspect_atm_name": "Citibank",
+    "suspect_atm_lat": 28.5045702,
+    "suspect_atm_lon": 77.0971354,
+    "prediction_confidence": 0.9,
+    "estimated_withdrawal_window_mins": 33,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100018",
+    "timestamp": "2026-08-21 16:46:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 112664,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "SBI",
+        "account_mask": "XXXXXX8749",
+        "upi_handle": "user481@paytm",
+        "transfer_amount": 140830.0
+      },
+      {
+        "hop_level": 2,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX9616",
+        "upi_handle": "user820@ybl",
+        "transfer_amount": 62591.11
+      },
+      {
+        "hop_level": 3,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX5541",
+        "upi_handle": "user571@okaxis",
+        "transfer_amount": 40237.14
+      }
+    ],
+    "suspect_atm_predicted": "ATM_6093122260",
+    "suspect_atm_name": "ICICI Bank",
+    "suspect_atm_lat": 28.5429566,
+    "suspect_atm_lon": 77.1286516,
+    "prediction_confidence": 0.95,
+    "estimated_withdrawal_window_mins": 45,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100019",
+    "timestamp": "2026-08-21 15:55:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 177823,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX3337",
+        "upi_handle": "user984@okaxis",
+        "transfer_amount": 222278.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX6848",
+        "upi_handle": "user283@okaxis",
+        "transfer_amount": 98790.56
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11688160164",
+    "suspect_atm_name": "Corporation Bank",
+    "suspect_atm_lat": 28.5148093,
+    "suspect_atm_lon": 77.1061225,
+    "prediction_confidence": 0.87,
+    "estimated_withdrawal_window_mins": 38,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100020",
+    "timestamp": "2026-08-21 17:14:15",
+    "crime_category": "Digital Arrest / Police Impersonation Scam",
+    "stolen_amount_inr": 429134,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX3004",
+        "upi_handle": "user483@ybl",
+        "transfer_amount": 536417.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX1455",
+        "upi_handle": "user790@okhdfcbank",
+        "transfer_amount": 238407.78
+      },
+      {
+        "hop_level": 3,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX1116",
+        "upi_handle": "user306@paytm",
+        "transfer_amount": 153262.14
+      }
+    ],
+    "suspect_atm_predicted": "ATM_10750293472",
+    "suspect_atm_name": "RBL Bank",
+    "suspect_atm_lat": 28.5308944,
+    "suspect_atm_lon": 77.1492335,
+    "prediction_confidence": 0.84,
+    "estimated_withdrawal_window_mins": 27,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100021",
+    "timestamp": "2026-08-21 17:54:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 27375,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX8644",
+        "upi_handle": "user689@okhdfcbank",
+        "transfer_amount": 34218.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "SBI",
+        "account_mask": "XXXXXX5852",
+        "upi_handle": "user889@ybl",
+        "transfer_amount": 15208.33
+      },
+      {
+        "hop_level": 3,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX2744",
+        "upi_handle": "user925@paytm",
+        "transfer_amount": 9776.79
+      },
+      {
+        "hop_level": 4,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX3325",
+        "upi_handle": "user512@paytm",
+        "transfer_amount": 7203.95
+      }
+    ],
+    "suspect_atm_predicted": "ATM_13974268620",
+    "suspect_atm_name": "Utkarsh Small Finance Bank",
+    "suspect_atm_lat": 28.4177248,
+    "suspect_atm_lon": 77.0562341,
+    "prediction_confidence": 0.86,
+    "estimated_withdrawal_window_mins": 28,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100022",
+    "timestamp": "2026-08-21 15:36:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 511244,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "SBI",
+        "account_mask": "XXXXXX8372",
+        "upi_handle": "user307@paytm",
+        "transfer_amount": 639055.0
+      },
+      {
+        "hop_level": 2,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX3823",
+        "upi_handle": "user447@ybl",
+        "transfer_amount": 284024.44
+      },
+      {
+        "hop_level": 3,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX2108",
+        "upi_handle": "user642@paytm",
+        "transfer_amount": 182587.14
+      },
+      {
+        "hop_level": 4,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX9967",
+        "upi_handle": "user512@ybl",
+        "transfer_amount": 134537.89
+      }
+    ],
+    "suspect_atm_predicted": "ATM_271336389",
+    "suspect_atm_name": "Lord Krishna Bank",
+    "suspect_atm_lat": 28.4795112,
+    "suspect_atm_lon": 77.0831985,
+    "prediction_confidence": 0.88,
+    "estimated_withdrawal_window_mins": 41,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100023",
+    "timestamp": "2026-08-21 16:50:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 196041,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX2413",
+        "upi_handle": "user129@ybl",
+        "transfer_amount": 245051.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX3052",
+        "upi_handle": "user498@okaxis",
+        "transfer_amount": 108911.67
+      },
+      {
+        "hop_level": 3,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX9915",
+        "upi_handle": "user818@okaxis",
+        "transfer_amount": 70014.64
+      }
+    ],
+    "suspect_atm_predicted": "ATM_1390058506",
+    "suspect_atm_name": "ICICI",
+    "suspect_atm_lat": 28.4568866,
+    "suspect_atm_lon": 77.0633617,
+    "prediction_confidence": 0.89,
+    "estimated_withdrawal_window_mins": 37,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100024",
+    "timestamp": "2026-08-21 16:44:15",
+    "crime_category": "Digital Arrest / Police Impersonation Scam",
+    "stolen_amount_inr": 1002499,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX7862",
+        "upi_handle": "user344@ybl",
+        "transfer_amount": 1253123.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX9092",
+        "upi_handle": "user230@paytm",
+        "transfer_amount": 556943.89
+      }
+    ],
+    "suspect_atm_predicted": "ATM_13073917050",
+    "suspect_atm_name": "ICICI Bank",
+    "suspect_atm_lat": 28.424827,
+    "suspect_atm_lon": 77.0685548,
+    "prediction_confidence": 0.82,
+    "estimated_withdrawal_window_mins": 24,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100025",
+    "timestamp": "2026-08-21 16:41:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 48349,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "SBI",
+        "account_mask": "XXXXXX9802",
+        "upi_handle": "user527@okaxis",
+        "transfer_amount": 60436.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX7368",
+        "upi_handle": "user924@paytm",
+        "transfer_amount": 26860.56
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11037529618",
+    "suspect_atm_name": "Kotak Mahindra Bank",
+    "suspect_atm_lat": 28.4670342,
+    "suspect_atm_lon": 77.0822756,
+    "prediction_confidence": 0.88,
+    "estimated_withdrawal_window_mins": 32,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100026",
+    "timestamp": "2026-08-21 18:03:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 29538,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX6754",
+        "upi_handle": "user688@paytm",
+        "transfer_amount": 36922.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX1626",
+        "upi_handle": "user908@okhdfcbank",
+        "transfer_amount": 16410.0
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11688160175",
+    "suspect_atm_name": "Indian Bank",
+    "suspect_atm_lat": 28.5145665,
+    "suspect_atm_lon": 77.1071958,
+    "prediction_confidence": 0.93,
+    "estimated_withdrawal_window_mins": 28,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100027",
+    "timestamp": "2026-08-21 17:53:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 110702,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX4862",
+        "upi_handle": "user106@okhdfcbank",
+        "transfer_amount": 138377.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX9078",
+        "upi_handle": "user849@paytm",
+        "transfer_amount": 61501.11
+      },
+      {
+        "hop_level": 3,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX8288",
+        "upi_handle": "user135@paytm",
+        "transfer_amount": 39536.43
+      }
+    ],
+    "suspect_atm_predicted": "ATM_4357795875",
+    "suspect_atm_name": "Axis Bank",
+    "suspect_atm_lat": 28.4489464,
+    "suspect_atm_lon": 77.0570273,
+    "prediction_confidence": 0.86,
+    "estimated_withdrawal_window_mins": 41,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100028",
+    "timestamp": "2026-08-21 18:21:15",
+    "crime_category": "Digital Arrest / Police Impersonation Scam",
+    "stolen_amount_inr": 760402,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX6643",
+        "upi_handle": "user667@ybl",
+        "transfer_amount": 950502.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX7872",
+        "upi_handle": "user944@ybl",
+        "transfer_amount": 422445.56
+      },
+      {
+        "hop_level": 3,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX1795",
+        "upi_handle": "user982@okhdfcbank",
+        "transfer_amount": 271572.14
+      }
+    ],
+    "suspect_atm_predicted": "ATM_1390058506",
+    "suspect_atm_name": "ICICI",
+    "suspect_atm_lat": 28.4568866,
+    "suspect_atm_lon": 77.0633617,
+    "prediction_confidence": 0.89,
+    "estimated_withdrawal_window_mins": 43,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100029",
+    "timestamp": "2026-08-21 16:41:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 44170,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX4262",
+        "upi_handle": "user619@okaxis",
+        "transfer_amount": 55212.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX7937",
+        "upi_handle": "user749@okhdfcbank",
+        "transfer_amount": 24538.89
+      },
+      {
+        "hop_level": 3,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX9521",
+        "upi_handle": "user833@okaxis",
+        "transfer_amount": 15775.0
+      },
+      {
+        "hop_level": 4,
+        "bank": "SBI",
+        "account_mask": "XXXXXX9631",
+        "upi_handle": "user319@okhdfcbank",
+        "transfer_amount": 11623.68
+      }
+    ],
+    "suspect_atm_predicted": "ATM_4101294192",
+    "suspect_atm_name": "HDFC Bank",
+    "suspect_atm_lat": 28.4020622,
+    "suspect_atm_lon": 77.050289,
+    "prediction_confidence": 0.92,
+    "estimated_withdrawal_window_mins": 22,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100030",
+    "timestamp": "2026-08-21 16:20:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 526609,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX3395",
+        "upi_handle": "user136@ybl",
+        "transfer_amount": 658261.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX3779",
+        "upi_handle": "user871@paytm",
+        "transfer_amount": 292560.56
+      },
+      {
+        "hop_level": 3,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX6916",
+        "upi_handle": "user557@okhdfcbank",
+        "transfer_amount": 188074.64
+      }
+    ],
+    "suspect_atm_predicted": "ATM_1372597046",
+    "suspect_atm_name": "RBL Bank",
+    "suspect_atm_lat": 28.4625378,
+    "suspect_atm_lon": 77.0869209,
+    "prediction_confidence": 0.88,
+    "estimated_withdrawal_window_mins": 24,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100031",
+    "timestamp": "2026-08-21 16:49:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 279859,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "SBI",
+        "account_mask": "XXXXXX4730",
+        "upi_handle": "user565@ybl",
+        "transfer_amount": 349823.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX8989",
+        "upi_handle": "user761@paytm",
+        "transfer_amount": 155477.22
+      },
+      {
+        "hop_level": 3,
+        "bank": "SBI",
+        "account_mask": "XXXXXX9330",
+        "upi_handle": "user156@okaxis",
+        "transfer_amount": 99949.64
+      },
+      {
+        "hop_level": 4,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX7225",
+        "upi_handle": "user734@ybl",
+        "transfer_amount": 73647.11
+      }
+    ],
+    "suspect_atm_predicted": "ATM_4357795876",
+    "suspect_atm_name": "State Bank of India",
+    "suspect_atm_lat": 28.449216,
+    "suspect_atm_lon": 77.0566378,
+    "prediction_confidence": 0.96,
+    "estimated_withdrawal_window_mins": 26,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100032",
+    "timestamp": "2026-08-21 18:19:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 265256,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX3238",
+        "upi_handle": "user214@okaxis",
+        "transfer_amount": 331570.0
+      },
+      {
+        "hop_level": 2,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX2193",
+        "upi_handle": "user316@okhdfcbank",
+        "transfer_amount": 147364.44
+      },
+      {
+        "hop_level": 3,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX5818",
+        "upi_handle": "user667@ybl",
+        "transfer_amount": 94734.29
+      },
+      {
+        "hop_level": 4,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX1502",
+        "upi_handle": "user101@paytm",
+        "transfer_amount": 69804.21
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11634093111",
+    "suspect_atm_name": "IndusInd Bank",
+    "suspect_atm_lat": 28.4118993,
+    "suspect_atm_lon": 77.048653,
+    "prediction_confidence": 0.84,
+    "estimated_withdrawal_window_mins": 38,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100033",
+    "timestamp": "2026-08-21 16:15:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 543357,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX8529",
+        "upi_handle": "user942@okaxis",
+        "transfer_amount": 679196.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX3411",
+        "upi_handle": "user847@okaxis",
+        "transfer_amount": 301865.0
+      },
+      {
+        "hop_level": 3,
+        "bank": "SBI",
+        "account_mask": "XXXXXX9491",
+        "upi_handle": "user637@okaxis",
+        "transfer_amount": 194056.07
+      }
+    ],
+    "suspect_atm_predicted": "ATM_297255248",
+    "suspect_atm_name": "HDFC Bank",
+    "suspect_atm_lat": 28.4590161,
+    "suspect_atm_lon": 77.0763889,
+    "prediction_confidence": 0.88,
+    "estimated_withdrawal_window_mins": 39,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100034",
+    "timestamp": "2026-08-21 18:24:15",
+    "crime_category": "Instant Loan Extortion Scam",
+    "stolen_amount_inr": 106601,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX5104",
+        "upi_handle": "user992@okhdfcbank",
+        "transfer_amount": 133251.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX9155",
+        "upi_handle": "user571@okaxis",
+        "transfer_amount": 59222.78
+      }
+    ],
+    "suspect_atm_predicted": "ATM_2450211342",
+    "suspect_atm_name": "ICICI Bank",
+    "suspect_atm_lat": 28.4745865,
+    "suspect_atm_lon": 77.070711,
+    "prediction_confidence": 0.95,
+    "estimated_withdrawal_window_mins": 25,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100035",
+    "timestamp": "2026-08-21 17:38:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 261556,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX9100",
+        "upi_handle": "user178@ybl",
+        "transfer_amount": 326945.0
+      },
+      {
+        "hop_level": 2,
+        "bank": "SBI",
+        "account_mask": "XXXXXX4916",
+        "upi_handle": "user403@okhdfcbank",
+        "transfer_amount": 145308.89
+      },
+      {
+        "hop_level": 3,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX7510",
+        "upi_handle": "user636@paytm",
+        "transfer_amount": 93412.86
+      }
+    ],
+    "suspect_atm_predicted": "ATM_5220810370",
+    "suspect_atm_name": "Kotak Mahindra Bank",
+    "suspect_atm_lat": 28.433819,
+    "suspect_atm_lon": 77.1052328,
+    "prediction_confidence": 0.9,
+    "estimated_withdrawal_window_mins": 32,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100036",
+    "timestamp": "2026-08-21 16:53:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 751913,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "SBI",
+        "account_mask": "XXXXXX4235",
+        "upi_handle": "user272@paytm",
+        "transfer_amount": 939891.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX2265",
+        "upi_handle": "user803@okaxis",
+        "transfer_amount": 417729.44
+      },
+      {
+        "hop_level": 3,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX4546",
+        "upi_handle": "user359@okhdfcbank",
+        "transfer_amount": 268540.36
+      }
+    ],
+    "suspect_atm_predicted": "ATM_13957311823",
+    "suspect_atm_name": "Central Bank of India",
+    "suspect_atm_lat": 28.5304288,
+    "suspect_atm_lon": 77.1497547,
+    "prediction_confidence": 0.93,
+    "estimated_withdrawal_window_mins": 44,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100037",
+    "timestamp": "2026-08-21 17:06:15",
+    "crime_category": "Instant Loan Extortion Scam",
+    "stolen_amount_inr": 120097,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX7876",
+        "upi_handle": "user286@paytm",
+        "transfer_amount": 150121.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX5320",
+        "upi_handle": "user489@paytm",
+        "transfer_amount": 66720.56
+      },
+      {
+        "hop_level": 3,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX5953",
+        "upi_handle": "user675@okhdfcbank",
+        "transfer_amount": 42891.79
+      },
+      {
+        "hop_level": 4,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX4417",
+        "upi_handle": "user332@ybl",
+        "transfer_amount": 31604.47
+      }
+    ],
+    "suspect_atm_predicted": "ATM_13246708704",
+    "suspect_atm_name": "Kotak Mahindra Bank",
+    "suspect_atm_lat": 28.4596871,
+    "suspect_atm_lon": 77.0954516,
+    "prediction_confidence": 0.79,
+    "estimated_withdrawal_window_mins": 36,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100038",
+    "timestamp": "2026-08-21 17:32:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 513888,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX5678",
+        "upi_handle": "user166@paytm",
+        "transfer_amount": 642360.0
+      },
+      {
+        "hop_level": 2,
+        "bank": "SBI",
+        "account_mask": "XXXXXX2139",
+        "upi_handle": "user486@ybl",
+        "transfer_amount": 285493.33
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11929097597",
+    "suspect_atm_name": "ICICI Bank",
+    "suspect_atm_lat": 28.4510217,
+    "suspect_atm_lon": 77.0815839,
+    "prediction_confidence": 0.82,
+    "estimated_withdrawal_window_mins": 15,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100039",
+    "timestamp": "2026-08-21 17:04:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 65222,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX8290",
+        "upi_handle": "user750@ybl",
+        "transfer_amount": 81527.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX9415",
+        "upi_handle": "user443@okaxis",
+        "transfer_amount": 36234.44
+      },
+      {
+        "hop_level": 3,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX2345",
+        "upi_handle": "user134@ybl",
+        "transfer_amount": 23293.57
+      },
+      {
+        "hop_level": 4,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX1070",
+        "upi_handle": "user730@okaxis",
+        "transfer_amount": 17163.68
+      }
+    ],
+    "suspect_atm_predicted": "ATM_1372597046",
+    "suspect_atm_name": "RBL Bank",
+    "suspect_atm_lat": 28.4625378,
+    "suspect_atm_lon": 77.0869209,
+    "prediction_confidence": 0.88,
+    "estimated_withdrawal_window_mins": 24,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100040",
+    "timestamp": "2026-08-21 17:49:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 157271,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX9207",
+        "upi_handle": "user948@paytm",
+        "transfer_amount": 196588.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX1259",
+        "upi_handle": "user779@ybl",
+        "transfer_amount": 87372.78
+      },
+      {
+        "hop_level": 3,
+        "bank": "SBI",
+        "account_mask": "XXXXXX5815",
+        "upi_handle": "user527@paytm",
+        "transfer_amount": 56168.21
+      },
+      {
+        "hop_level": 4,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX6943",
+        "upi_handle": "user643@okaxis",
+        "transfer_amount": 41387.11
+      }
+    ],
+    "suspect_atm_predicted": "ATM_4847265402",
+    "suspect_atm_name": "State Bank of India",
+    "suspect_atm_lat": 28.4671681,
+    "suspect_atm_lon": 77.018953,
+    "prediction_confidence": 0.88,
+    "estimated_withdrawal_window_mins": 36,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100041",
+    "timestamp": "2026-08-21 17:42:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 223491,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX2425",
+        "upi_handle": "user178@ybl",
+        "transfer_amount": 279363.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX4071",
+        "upi_handle": "user199@okhdfcbank",
+        "transfer_amount": 124161.67
+      },
+      {
+        "hop_level": 3,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX5845",
+        "upi_handle": "user820@okhdfcbank",
+        "transfer_amount": 79818.21
+      },
+      {
+        "hop_level": 4,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX2387",
+        "upi_handle": "user790@okhdfcbank",
+        "transfer_amount": 58813.42
+      }
+    ],
+    "suspect_atm_predicted": "ATM_9948372686",
+    "suspect_atm_name": "ICICI Bank",
+    "suspect_atm_lat": 28.4685492,
+    "suspect_atm_lon": 77.0337642,
+    "prediction_confidence": 0.82,
+    "estimated_withdrawal_window_mins": 32,
+    "status": "PENDING_PATROL_CONFIRMATION"
+  },
+  {
+    "complaint_id": "NCRP-2026-100042",
+    "timestamp": "2026-08-21 15:53:15",
+    "crime_category": "Digital Arrest / Police Impersonation Scam",
+    "stolen_amount_inr": 934557,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX8984",
+        "upi_handle": "user561@paytm",
+        "transfer_amount": 1168196.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX7203",
+        "upi_handle": "user637@paytm",
+        "transfer_amount": 519198.33
+      },
+      {
+        "hop_level": 3,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX3794",
+        "upi_handle": "user556@okaxis",
+        "transfer_amount": 333770.36
+      }
+    ],
+    "suspect_atm_predicted": "ATM_12810731410",
+    "suspect_atm_name": "ICICI Bank",
+    "suspect_atm_lat": 28.4491018,
+    "suspect_atm_lon": 77.0565068,
+    "prediction_confidence": 0.95,
+    "estimated_withdrawal_window_mins": 30,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100043",
+    "timestamp": "2026-08-21 18:24:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 56684,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX7914",
+        "upi_handle": "user629@okaxis",
+        "transfer_amount": 70855.0
+      },
+      {
+        "hop_level": 2,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX3490",
+        "upi_handle": "user424@paytm",
+        "transfer_amount": 31491.11
+      },
+      {
+        "hop_level": 3,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX5474",
+        "upi_handle": "user286@okaxis",
+        "transfer_amount": 20244.29
+      }
+    ],
+    "suspect_atm_predicted": "ATM_1389062000",
+    "suspect_atm_name": "HDFC Bank",
+    "suspect_atm_lat": 28.417248,
+    "suspect_atm_lon": 77.050616,
+    "prediction_confidence": 0.92,
+    "estimated_withdrawal_window_mins": 38,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100044",
+    "timestamp": "2026-08-21 16:00:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 349523,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX6219",
+        "upi_handle": "user112@okhdfcbank",
+        "transfer_amount": 436903.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX3809",
+        "upi_handle": "user471@paytm",
+        "transfer_amount": 194179.44
+      },
+      {
+        "hop_level": 3,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX6962",
+        "upi_handle": "user423@paytm",
+        "transfer_amount": 124829.64
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11882034360",
+    "suspect_atm_name": "HDFC Bank",
+    "suspect_atm_lat": 28.5420264,
+    "suspect_atm_lon": 77.1292668,
+    "prediction_confidence": 0.84,
+    "estimated_withdrawal_window_mins": 19,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100045",
+    "timestamp": "2026-08-21 15:52:15",
+    "crime_category": "Telegram Investment & Task Scam",
+    "stolen_amount_inr": 261807,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 2,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX4092",
+        "upi_handle": "user565@ybl",
+        "transfer_amount": 327258.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX6361",
+        "upi_handle": "user229@ybl",
+        "transfer_amount": 145448.33
+      }
+    ],
+    "suspect_atm_predicted": "ATM_10876296335",
+    "suspect_atm_name": "Axis Bank",
+    "suspect_atm_lat": 28.424833,
+    "suspect_atm_lon": 77.0683946,
+    "prediction_confidence": 0.93,
+    "estimated_withdrawal_window_mins": 17,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100046",
+    "timestamp": "2026-08-21 18:20:15",
+    "crime_category": "Sextortion / Video Call Blackmail",
+    "stolen_amount_inr": 73463,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Axis Bank",
+        "account_mask": "XXXXXX3262",
+        "upi_handle": "user261@okaxis",
+        "transfer_amount": 91828.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX9710",
+        "upi_handle": "user513@okaxis",
+        "transfer_amount": 40812.78
+      },
+      {
+        "hop_level": 3,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX6597",
+        "upi_handle": "user921@okhdfcbank",
+        "transfer_amount": 26236.79
+      },
+      {
+        "hop_level": 4,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX1369",
+        "upi_handle": "user880@paytm",
+        "transfer_amount": 19332.37
+      }
+    ],
+    "suspect_atm_predicted": "ATM_477905077",
+    "suspect_atm_name": "Unknown Bank ATM",
+    "suspect_atm_lat": 28.3895183,
+    "suspect_atm_lon": 77.0503769,
+    "prediction_confidence": 0.82,
+    "estimated_withdrawal_window_mins": 29,
+    "status": "MICRO_HOLD_ACTIVE"
+  },
+  {
+    "complaint_id": "NCRP-2026-100047",
+    "timestamp": "2026-08-21 17:33:15",
+    "crime_category": "Digital Arrest / Police Impersonation Scam",
+    "stolen_amount_inr": 1127775,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX3932",
+        "upi_handle": "user965@ybl",
+        "transfer_amount": 1409718.75
+      },
+      {
+        "hop_level": 2,
+        "bank": "HDFC Bank",
+        "account_mask": "XXXXXX9768",
+        "upi_handle": "user278@okhdfcbank",
+        "transfer_amount": 626541.67
+      },
+      {
+        "hop_level": 3,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX6483",
+        "upi_handle": "user494@okhdfcbank",
+        "transfer_amount": 402776.79
+      },
+      {
+        "hop_level": 4,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX4298",
+        "upi_handle": "user329@paytm",
+        "transfer_amount": 296782.89
+      }
+    ],
+    "suspect_atm_predicted": "ATM_11930060341",
+    "suspect_atm_name": "Axis Bank",
+    "suspect_atm_lat": 28.478679,
+    "suspect_atm_lon": 77.0713317,
+    "prediction_confidence": 0.78,
+    "estimated_withdrawal_window_mins": 35,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100048",
+    "timestamp": "2026-08-21 16:10:15",
+    "crime_category": "Instant Loan Extortion Scam",
+    "stolen_amount_inr": 121297,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 4,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Punjab National Bank",
+        "account_mask": "XXXXXX9661",
+        "upi_handle": "user925@okaxis",
+        "transfer_amount": 151621.25
+      },
+      {
+        "hop_level": 2,
+        "bank": "ICICI Bank",
+        "account_mask": "XXXXXX7854",
+        "upi_handle": "user265@okhdfcbank",
+        "transfer_amount": 67387.22
+      },
+      {
+        "hop_level": 3,
+        "bank": "Bank of Baroda",
+        "account_mask": "XXXXXX4783",
+        "upi_handle": "user828@okaxis",
+        "transfer_amount": 43320.36
+      },
+      {
+        "hop_level": 4,
+        "bank": "SBI",
+        "account_mask": "XXXXXX9403",
+        "upi_handle": "user615@paytm",
+        "transfer_amount": 31920.26
+      }
+    ],
+    "suspect_atm_predicted": "ATM_482663990",
+    "suspect_atm_name": "ABN Amro Bank",
+    "suspect_atm_lat": 28.4941065,
+    "suspect_atm_lon": 77.093327,
+    "prediction_confidence": 0.85,
+    "estimated_withdrawal_window_mins": 41,
+    "status": "INTERCEPTION_DISPATCHED"
+  },
+  {
+    "complaint_id": "NCRP-2026-100049",
+    "timestamp": "2026-08-21 16:48:15",
+    "crime_category": "Electricity Bill / KYC Update Phishing",
+    "stolen_amount_inr": 68074,
+    "victim_location": {
+      "state": "Haryana",
+      "district": "Gurugram"
+    },
+    "mule_hops_count": 3,
+    "mule_trail": [
+      {
+        "hop_level": 1,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX3026",
+        "upi_handle": "user863@paytm",
+        "transfer_amount": 85092.5
+      },
+      {
+        "hop_level": 2,
+        "bank": "SBI",
+        "account_mask": "XXXXXX2868",
+        "upi_handle": "user984@okaxis",
+        "transfer_amount": 37818.89
+      },
+      {
+        "hop_level": 3,
+        "bank": "Kotak Mahindra Bank",
+        "account_mask": "XXXXXX8219",
+        "upi_handle": "user574@okaxis",
+        "transfer_amount": 24312.14
+      }
+    ],
+    "suspect_atm_predicted": "ATM_5220810365",
+    "suspect_atm_name": "ICICI Bank",
+    "suspect_atm_lat": 28.4346767,
+    "suspect_atm_lon": 77.1064101,
+    "prediction_confidence": 0.93,
+    "estimated_withdrawal_window_mins": 42,
+    "status": "INTERCEPTION_DISPATCHED"
+  }
+]

@@ -1,0 +1,122 @@
+
+==================== Cybersecurity & Law Enforcement (MHA / I4C / AICTE) ====================
+
+[PS ID 26184] Development of a Predictive Analytics Framework for Cybercrime Complaints to Forecast Likely Cash Withdrawal Locations in Advance, Enabling Generation of Actionable Intelligence for Timely and Proactive Cybercrime Intervention.
+Org: Ministry of Home Affairs | Category: Software | Theme: Blockchain & Cybersecurity
+Desc snippet: &#8226; Background The National Cybercrime Reporting Portal is the centralized Portal, which is serving the whole country. Currently, the Portal facilitates citizens in filing complaints, LEAs act on complaints, Banking/Financial Institutions for their actions along with reports/graphs being pulled on daily basis. Presently, the Portal is receiving...
+
+
+[PS ID 26188] Al-Based Fake Identity & Document Screening System
+Org: Ministry of Home Affairs | Category: Software | Theme: Miscellaneous
+Desc snippet: &#8226; Background Common challenges faced at border checkpoints:<br> &#8226; Fake passports and visas<br> &#8226; Altered photographs<br> &#8226; Modified dates of birth<br> &#8226; Tampered visa stamps<br> &#8226; Identity impersonation<br> &#8226; Multiple identities used by the same person Expired or blacklisted travel documents<br> &#8226; Hig...
+
+
+[PS ID 26189] AI-Powered Criminal Network Analysis System
+Org: Ministry of Home Affairs | Category: Software | Theme: Blockchain & Cybersecurity
+Desc snippet: &#8226; Background Modern criminal activities are increasingly organized and interconnected. Criminals often operate through networks involving associates, intermediaries, financial channels, communication links,locations, and events. Law enforcement agencies collect large volumes of data from sources such as:<br> &#8226; FIRs and police reports<br...
+
+
+[PS ID 26106] AI-Powered Email Threat Detection, GeoLocation and Forensic Intelligence Platform
+Org: All India Council for Technical Education (AICTE) | Category: Software | Theme: Blockchain & Cybersecurity
+Desc snippet: &#8226; Background Email continues to be one of the most widely used communication channels in government, education, banking,and enterprise ecosystems. However, it also remains one of the most exploited attack vectors for phishing,impersonation, business email compromise, financial fraud, credential theft, and malware delivery. Threat actors incre...
+
+
+[PS ID 26104] AI-Powered Real-Time Detection and Prevention of Voice Cloning Impersonation Attacks
+Org: All India Council for Technical Education (AICTE) | Category: Software | Theme: Miscellaneous
+Desc snippet: &#8226; Background Recent advancements in generative AI and neural speech synthesis have made high-fidelity voice cloning possible from only a few seconds of recorded audio. Threat actors are exploiting these capabilities to impersonate CXOs,government officials, and trusted individuals in order to initiate fraudulent financial transactions, manipu...
+
+
+[PS ID 26182] Automated Attribution of Unknown Cryptocurrency Wallets to Nearest Virtual Asset Service Providers (VASPs) through Blockchain Intelligence APIs
+Org: Ministry of Home Affairs | Category: Software | Theme: Blockchain & Cybersecurity
+Desc snippet: &#8226; Background The rapid adoption of Virtual Digital Assets (VDAs) and decentralized blockchain ecosystems has significantly increased the complexity of cybercrime investigations globally. Law Enforcement Agencies (LEAs) frequently encounter cryptocurrency wallet addresses linked to cyber frauds, ransomware, investment scams, darknet activities...
+
+
+[PS ID 26183] Real-Time Identification of Fraud-Linked Cryptocurrency Exchanges from Victim-Reported Suspect Wallet Addresses through Automated Blockchain Analytics
+Org: Ministry of Home Affairs | Category: Software | Theme: Blockchain & Cybersecurity
+Desc snippet: &#8226; Background Cyber fraud victims increasingly report suspect cryptocurrency wallet addresses used by fraudsters for collection of funds in cases involving:<br> &#8226; investment scams,<br> &#8226; task-based frauds,<br> &#8226; sextortion,<br> &#8226; ransomware,<br> &#8226; phishing,<br> &#8226; darknet transactions,<br> &#8226; and organiz...
+
+
+[PS ID 26190] Secure Digital Document Management System for Legal and Investigation Documents
+Org: Ministry of Home Affairs | Category: Software | Theme: Miscellaneous
+Desc snippet: &#8226; Background Law enforcement agencies, courts, legal departments, and investigative organizations handle vast amounts of sensitive documents throughout the lifecycle of a case. These documents may include:<br> &#8226; FIRs and police reports<br> &#8226; Investigation records<br> &#8226; Witness statements<br> &#8226; Charge sheets<br> &#8226;...
+
+
+==================== Smart Governance, Finance & Public Accountability (MoSPI / MoPNG) ====================
+
+[PS ID 26102] Development of an AI-powered system to detect anomalies, fraud, and inefficiencies in MPLAD Scheme implementation regd.
+Org: MoSPI | Category: Software | Theme: Miscellaneous
+Desc snippet: &#8226; Background The Members of Parliament Local Area Development Scheme (MPLADS) is a Central Sector Scheme under which Hon'ble Members of Parliament recommend developmental works for creation of durable community assets and provision of basic civic amenities. The Scheme involves large-scale fund utilization and execution of thousands of works a...
+
+
+[PS ID 26100] AI-Powered Integrated Bid Compliance Verification Platform for GeM Procurement
+Org: Ministry of Petroleum & Natural Gas | Category: Software | Theme: Smart Automation
+Desc snippet: &#8226; Background Government procurement through the Government e-Marketplace (GeM) involves verification of multiple statutory, regulatory and eligibility requirements of bidders.<br><br> Procurement officers are required to examine and validate documents and information related to Udyam/MSME registration, GST registration and return filing, PAN ...
+
+
+[PS ID 26056] Development of a Real-time Airfare Price Index for India through Automated Web Scraping of Airline and Online Travel Aggregator Portals for Augmentation of the Consumer Price Index (CPI).
+Org: MoSPI | Category: Software | Theme: Travel & Tourism
+Desc snippet: &#8226; Background The Consumer Price Index (CPI) released by the National Statistical Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), is the primary measure of retail inflation in India and is used by the Reserve Bank of India (RBI) for setting monetary policy under the flexible inflation-targeting framework. The current...
+
+
+[PS ID 26099] AI-Driven Standardization and Harmonization of Material Codes Across CPSEs
+Org: Ministry of Petroleum & Natural Gas | Category: Software | Theme: Smart Automation
+Desc snippet: &#8226; Background Central Public Sector Enterprises (CPSEs) operating in sectors such as Oil &amp; Gas, Power, Steel, Mining and Heavy Engineering procure and maintain a large number of similar or functionally equivalent materials. However, the same material may be assigned different material codes, descriptions, specifications, units of measureme...
+
+
+[PS ID 26103] Use case on web-based integrated project-monitoring platform
+Org: MoSPI | Category: Software | Theme: Smart Automation
+Desc snippet: &#8226; Background The Infrastructure &amp; Project Monitoring Division (IPMD), Ministry of Statistics and Programme Implementation (MoSPI) monitors the Central Sector Infrastructure Projects costing ?150 crore and above, across all the infrastructural Ministries/ Departments. The project monitoring was undertaken through the Online Computerised Mo...
+
+
+==================== Geospatial, Disaster Resilience & Drone/Vision (NDRF / BEL / Space) ====================
+
+[PS ID 26191] Intelligent Identification of Hazard-Based Red Zones, Carrying Capacity Assessment, and Immediate Relocation Needs for Vulnerable Habitations
+Org: Ministry of Home Affairs | Category: Software | Theme: Disaster Management
+Desc snippet: &#8226; Background Indiaâ€™s disaster-prone regions face recurring hazards such as landslides,floods, coastal erosion, and cloudbursts. Vulnerable habitations often remain in unsafe zones, leading to repeated loss of lives and property.Current relocation efforts are largely reactive, initiated after disasters strike, rather than proactively planned...
+
+
+[PS ID 26192] Flash Flood Prediction System for Hilly Regions using Multi-Source Data Theme
+Org: Ministry of Home Affairs | Category: Software | Theme: Disaster Management
+Desc snippet: &#8226; Background Hilly states in India are highly vulnerable to landslides and flash floods,which often occur with very short warning times. These sudden events result in significant loss of lives and property, and current early warning mechanisms are inadequate for hyper-local prediction and timely evacuation.<br> &#8226; Description The propose...
+
+
+[PS ID 26127] City-Wide AI Engine for Multi-Camera ANPR Trajectory Tracking and Urban Traffic Analytics
+Org: Bharat Electronics Limited | Category: Software | Theme: Transportation & Logistics
+Desc snippet: &#8226; Background Modern urban centers deploy vast networks of CCTV and Automatic Number Plate Recognition(ANPR) cameras to manage traffic, enforce traffic laws, and maintain public security. However,most existing systems process these feeds in isolated silos, performing basic license plate detection without effectively linking data across space a...
+
+
+[PS ID 26126] Vision Based Autonomous Navigation for Unmanned Ground Vehicle for Outdoor environment
+Org: Bharat Electronics Limited | Category: Software | Theme: Robotics and Drones
+Desc snippet: &#8226; Background Outdoor Unmanned Ground Vehicles (UGVs) face unpredictable terrain, changing light, and unreliable GPS signals. To achieve true autonomy in applications like search-and-rescue,agriculture, or delivery, UGVs must rely on onboard computer vision. Visual perception provides a cost-effective, data-rich way for vehicles to understand ...
+
+
+[PS ID 26123] Edge-AI Based Distributed Fleet Coordination for Autonomous Mobile Robots (AMRs) in Smart Warehouses
+Org: Bharat Electronics Limited | Category: Software | Theme: Robotics and Drones
+Desc snippet: &#8226; Background Modern smart warehouses rely on fleets of Autonomous Mobile Robots (AMRs) to move goods efficiently. As fleet sizes grow, relying entirely on a centralized cloud server for path planning causes high network latency, Wi-Fi dead-zone vulnerabilities, and single-point-of-failure risks.To ensure continuous operation, modern robotics ...
+
+
+==================== Supply Chain, Industry & Transportation (Railways / Steel / Coal) ====================
+
+[PS ID 26027] Al-Powered Automatic Block Planning to Maximize Asset Availability for Train Operations on Indian Railways
+Org: Ministry of Railways | Category: Software | Theme: Transportation & Logistics
+Desc snippet: Background: Railway maintenance for fixed infrastructure of Engineering, Traction Distribution, and Signal &amp; Telecommunication departments is currently planned independently. Each department requests maintenance blocks/disconnections via the BDMS system. This planning process is decentralized and manual. This often leads to inefficient block ut...
+
+
+[PS ID 26028] Dynamic Forecast of Expected Time of Arrival (ETA) for Coaching Trains
+Org: Ministry of Railways | Category: Software | Theme: Disaster Management
+Desc snippet: Background: Accurate forecasting of the Expected Time of Arrival (ETA) for coaching trains is vital for improving passenger satisfaction and operational efficiency in Indian Railways. Currently, ETA is often estimated using static schedules, current delays and in-built recovery times, which may not reflect real-time ground realities such as speed r...
+
+
+[PS ID 26006] Development of an Intelligent Freight Forecasting Model for Optimized Vessel Chartering and Bulk Cargo Procurement from overseas to East Coast of India
+Org: Ministry of Steel | Category: Software | Theme: Transportation & Logistics
+Desc snippet: <b>Background:</b><br><br> The current approach to vessel chartering for bulk cargo procurement to India's East Coast ports often involves daily market exploration, leading to reactive decision-making and likely missed opportunities for cost savings and efficiency. The highly volatile nature of global freight markets, coupled with varying supply an...
+
+
+[PS ID 26021] Honey Chain: A block chain-based system for honey traceability and smart beekeeping management.
+Org: Ministry of MSME | Category: Software | Theme: Smart Automation
+Desc snippet: <b>Background:</b><br><br> KVICâ€™s Honey Mission supports rural beekeepers with bee boxes and extraction toolkits for livelihood promotion, but they still face challenges like counterfeit honey, low consumer trust, weak market linkages, and lack of traceability and advanced hive management support.<br><br> Hence, there is a need for an integrated ...
+
+
+[PS ID 26024] AI-Based Smart Governance and Compliance Monitoring System for Coal Mines
+Org: Ministry of Coal | Category: Software | Theme: Smart Automation
+Desc snippet: <b>Background:</b><br><br> The Indian coal mining sector involves large-scale operations spread across multiple subsidiaries, mine sites, contractors, regulatory bodies, and field offices. Governance-related activities such as statutory compliance monitoring, inspection tracking, safety observations, production reporting, environmental monitoring, ...

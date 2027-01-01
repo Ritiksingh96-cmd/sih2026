@@ -1,0 +1,714 @@
+ID: None | Theme: Disaster Management | Org: Ministry of Development of North Eastern Region (MDoNER)
+Title: AI-Based early warning and landslide Risk Monitoring System in NER
+Desc snippet: <b>Background:</b><br><br> The North Eastern Region (NER) frequently faces landslides, flash floods, road blockages, and slope failures due to heavy rainfall, fragile terrain, and unplanned hill cutting. These incidents often disrupt connectivity, damage infrastructure, delay emergency response, and...
+--------------------------------------------------------------------------------
+ID: 26002 | Theme: Smart Automation | Org: Ministry of Development of North Eastern Region (MDoNER)
+Title: Al-Based Smart Logistics and Accessibility Intelligence Platform for North Eastern Region (NER)
+Desc snippet: <b>Background:</b><br><br> The North Eastern Region (NER) faces major logistics and accessibility challenges due to difficult terrain, extreme weather conditions, limited transport connectivity, and frequent road disruptions caused by landslides, floods, and infrastructure gaps. Transportation of es...
+--------------------------------------------------------------------------------
+ID: 26003 | Theme: Space Technology | Org: Ministry of Development of North Eastern Region (MDoNER)
+Title: AI-Based Cognitive Gaming and Memory Assistance Platform for Elderly Dementia Patients in North Eastern Region (NER)
+Desc snippet: <b>Background:</b><br><br> The North Eastern Region (NER) is witnessing a gradual rise in age-related cognitive disorders such as dementia and memory loss among the elderly population. Many families in remote and rural areas face challenges in accessing specialized neurological care, cognitive thera...
+--------------------------------------------------------------------------------
+ID: 26006 | Theme: Transportation & Logistics | Org: Ministry of Steel
+Title: Development of an Intelligent Freight Forecasting Model for Optimized Vessel Chartering and Bulk Cargo Procurement from overseas to East Coast of India
+Desc snippet: <b>Background:</b><br><br> The current approach to vessel chartering for bulk cargo procurement to India's East Coast ports often involves daily market exploration, leading to reactive decision-making and likely missed opportunities for cost savings and efficiency. The highly volatile nature of glob...
+--------------------------------------------------------------------------------
+ID: 26009 | Theme: Smart Automation | Org: Ministry of Steel
+Title: Using AI/ML and Space Technology to Identify Manganese Reserves and Overcome Production Shortfalls.
+Desc snippet: Background: MOIL Limited is the largest producer of Manganese Ore in India. To meet future demand, it is important to accurately identify available reserves and avoid production shortfalls. At present, reserve estimation and production planning are mainly based on manual surveys, drilling results, a...
+--------------------------------------------------------------------------------
+ID: 26011 | Theme: Space Technology | Org: Ministry of Rural Development
+Title: 3D ULPIN Generation and vertical Property Mapping SYstem
+Desc snippet: <b>Background:</b><br><br> With rapid urbanization and vertical growth of cities, conventional 2D land record Systems are becoming inadequate for managing modern urban properties.Existing land administration systems are primarily designed to identify surface-level land parcels and are unable to uniq...
+--------------------------------------------------------------------------------
+ID: 26012 | Theme: Robotics and Drones | Org: Ministry of Rural Development
+Title: AI-Based Automated Urban Parcel Mapping and Cadastral Feature Extraction System using Drone lmagery
+Desc snippet: <b>Background:</b><br><br> Accurate and up-to-date urban land records are essential for effective land governance, urban planning, taxation, infrastructure development, and delivery of citizen-centric services. At present, preparation of cadastral maps and delineation of urban parcel boundaries is l...
+--------------------------------------------------------------------------------
+ID: 26013 | Theme: Disaster Management | Org: Ministry of Rural Development
+Title: Automated lntegration and lntelligent Harmonization of Multi-source Geospatial Data for urban Land Record Management.
+Desc snippet: Background: Urban land administration and cadastral management involve integration of multiple spatial and non-spatial datasets generated from various departments,agencies,and survey mechanisms. Under modern land governance programmes such as the NAKSHA Programme, large volumes of geospatial data ar...
+--------------------------------------------------------------------------------
+ID: 26014 | Theme: Robotics and Drones | Org: Ministry of Rural Development
+Title: An lntegrated GIS-based Digital Public lnfrastructure for Land Governance
+Desc snippet: <b>Background:</b><br><br> Land governance in lndia involves multiple institutions maintaining land-related information in fragmented and disconnected systems. Core datasets such as cadastral maps, Record of Rights (RoR), registration records, land use information, Master Plan, Building Permission, ...
+--------------------------------------------------------------------------------
+ID: 26015 | Theme: Disaster Management | Org: Ministry of Rural Development
+Title: Application of Geospatial Techniques for visualization and analysis to interpret Geo-Coded lmages to enhance watershed Development Outcomes.
+Desc snippet: <b>Background:</b><br><br> Watershed development plays a vital role in sustainable management of land, water, and natural resources, particularly in rural and semi-arid regions of lndia. Effective watershed planning and monitoring require accurate spatial information on land use, drainage patterns, ...
+--------------------------------------------------------------------------------
+ID: 26016 | Theme: Miscellaneous | Org: Ministry of Rural Development
+Title: Real-Time National Land Acquisition & Management System for End-to-End Digital Monitoring and Decision Support
+Desc snippet: <b>Background:</b><br><br> Land acquisition is a critical component of infrastructure development and public welfare projects in India. It facilitates the implementation of highways, railways, industrial corridors, irrigation projects, urban development, renewable energy initiatives, and other strat...
+--------------------------------------------------------------------------------
+ID: 26017 | Theme: Agriculture, FoodTech & Rural Development | Org: Ministry of Rural Development
+Title: Predictive Analytics System for Early Detection of Land Acquisition Delays
+Desc snippet: <b>Background:</b><br><br> Land acquisition is one of the most critical and time-sensitive phases of infrastructure development. Delays in acquiring land significantly impact the execution of national and state-level projects. The causes of land acquisition delays are multifaceted, including prolong...
+--------------------------------------------------------------------------------
+ID: 26018 | Theme: MedTech / BioTech / HealthTech | Org: Ministry of Rural Development
+Title: Intelligent Land Record Digitization and Validation System
+Desc snippet: <b>Background:</b><br><br> Land records form the backbone of land administration, property ownership, taxation, land acquisition, dispute resolution, and infrastructure planning. Across India, a significant portion of historical land records continues to exist in the form of handwritten registers, s...
+--------------------------------------------------------------------------------
+ID: 26019 | Theme: Blockchain & Cybersecurity | Org: Ministry of Rural Development
+Title: National Digital Platform for Research, Policy Innovation, and Evidence-Based Land Governance
+Desc snippet: <b>Background:</b><br><br> Land is a finite and strategic resource that underpins economic development, environmental sustainability, food security, urban expansion, and social equity. Effective land governance is therefore critical to achieving sustainable development goals and supporting India's r...
+--------------------------------------------------------------------------------
+ID: 26021 | Theme: Smart Automation | Org: Ministry of MSME
+Title: Honey Chain: A block chain-based system for honey traceability and smart beekeeping management.
+Desc snippet: <b>Background:</b><br><br> KVICâ€™s Honey Mission supports rural beekeepers with bee boxes and extraction toolkits for livelihood promotion, but they still face challenges like counterfeit honey, low consumer trust, weak market linkages, and lack of traceability and advanced hive management support....
+--------------------------------------------------------------------------------
+ID: 26023 | Theme: Miscellaneous | Org: Ministry of Coal
+Title: AI-Powered Geological, Mining and other Reporting Solution for CMPDI/CIL subsidiaries
+Desc snippet: <b>Background:</b><br><br> CMPDI/CIL subsidiaries play a key role in providing geological and mining information to the Ministry of Coal and responding to parliamentary and high-priority administrative inquiries. These reports require compilation of data from scanned PDFs, digital documents, spreads...
+--------------------------------------------------------------------------------
+ID: 26024 | Theme: Smart Automation | Org: Ministry of Coal
+Title: AI-Based Smart Governance and Compliance Monitoring System for Coal Mines
+Desc snippet: <b>Background:</b><br><br> The Indian coal mining sector involves large-scale operations spread across multiple subsidiaries, mine sites, contractors, regulatory bodies, and field offices. Governance-related activities such as statutory compliance monitoring, inspection tracking, safety observations...
+--------------------------------------------------------------------------------
+ID: 26027 | Theme: Transportation & Logistics | Org: Ministry of Railways
+Title: Al-Powered Automatic Block Planning to Maximize Asset Availability for Train Operations on Indian Railways
+Desc snippet: Background: Railway maintenance for fixed infrastructure of Engineering, Traction Distribution, and Signal &amp; Telecommunication departments is currently planned independently. Each department requests maintenance blocks/disconnections via the BDMS system. This planning process is decentralized an...
+--------------------------------------------------------------------------------
+ID: 26028 | Theme: Disaster Management | Org: Ministry of Railways
+Title: Dynamic Forecast of Expected Time of Arrival (ETA) for Coaching Trains
+Desc snippet: Background: Accurate forecasting of the Expected Time of Arrival (ETA) for coaching trains is vital for improving passenger satisfaction and operational efficiency in Indian Railways. Currently, ETA is often estimated using static schedules, current delays and in-built recovery times, which may not ...
+--------------------------------------------------------------------------------
+ID: 26031 | Theme: Fitness & Sports | Org: Ministry of Consumer Affairs, Food & Public Distribution
+Title: Quality assessment and grading of onions are often subjective and vary across procurement centers, resulting in disputes and inconsistencies.
+Desc snippet: Expected Solution: Develop an AI-based mobile application that:<br><br> &#8226; Uses image processing to assess onion quality.<br> &#8226; Identifies damaged, rotten, sprouted, or undersized onions.<br> &#8226; Estimates Grade A and URS percentages.<br> &#8226; Generates a digital quality report ins...
+--------------------------------------------------------------------------------
+ID: 26032 | Theme: Heritage & Culture | Org: Ministry of Consumer Affairs, Food & Public Distribution
+Title: Farmers often face long waiting times, lack of information regarding procurement schedules, and uncertainty about procurement status.
+Desc snippet: Expected Solution: Develop a platform that:<br><br> &#8226; Enables farmer registration and slot booking.<br> &#8226; Provides real-time queue management.<br> &#8226; Sends SMS/app notifications.<br> &#8226; Tracks procurement and payment status.<br> &#8226; Reduces congestion and waiting time at pr...
+--------------------------------------------------------------------------------
+ID: 26033 | Theme: MedTech / BioTech / HealthTech | Org: Ministry of Consumer Affairs, Food & Public Distribution
+Title: Multiple intermediaries reduce farmers earnings and increase consumer prices.
+Desc snippet: Expected Solution: Create a digital marketplace that:<br><br> &#8226; Connects farmers/FPOs directly with consumers and bulk buyers.<br> &#8226; Provides logistics support.<br> &#8226; Uses AI for demand forecasting and route optimization.<br><br> <b>Benefits:</b><br><br> &#8226; Better prices for f...
+--------------------------------------------------------------------------------
+ID: 26034 | Theme: Agriculture, FoodTech & Rural Development | Org: Ministry of Consumer Affairs, Food & Public Distribution
+Title: Software System to check compliance of Packaged Commodities under Legal Metrology(Packaged Commodities) Rules, 2011 by scanning products, images and labels.
+Desc snippet: <b>Background:</b><br><br> Packaged commodities are widely sold through retail stores, supermarkets and e-commerce platforms across India. Under the Legal Metrology Act, 2009 and the Legal Metrology(Packaged Commodities) Rules, 2011, every packaged commodity is required to bear mandatory declaration...
+--------------------------------------------------------------------------------
+ID: 26035 | Theme: Smart Vehicles | Org: Ministry of Consumer Affairs, Food & Public Distribution
+Title: Development of a Software Program/Application for Generation of Test Reports for Non-Automatic Weighing Instruments (NAWI) as per OIML Recommendation R- 76
+Desc snippet: <b>Background:</b><br><br> Non-Automatic Weighing Instruments (NAWIs), such as electronic weighing scales, platform scales and weighbridges, are widely used in trade, commerce, healthcare, agriculture and industry where accurate measurement is essential for fair transactions and consumer protection....
+--------------------------------------------------------------------------------
+ID: 26036 | Theme: Transportation & Logistics | Org: Ministry of Consumer Affairs, Food & Public Distribution
+Title: Development of an Online Verification System for Weighing and Measuring Instruments
+Desc snippet: <b>Background:</b><br><br> Under the Legal Metrology Act, 2009 and the Legal Metrology (General) Rules, 2011, every weighing and measuring instrument used in transaction or protection is required to be periodically verified and stamped before being put into use. Verification activities are carried o...
+--------------------------------------------------------------------------------
+ID: 26037 | Theme: Robotics and Drones | Org: MathWorks
+Title: Adaptive Path Planning and Collision Avoidance for Autonomous Vehicles on Unstructured Indian Roads
+Desc snippet: <b>Background:</b><br><br> Most autonomous driving systems are developed for roads with clear lane markings, standard signage, predictable traffic flow, and controlled intersections. Indian roads are often very different. Vehicles of many types share the same space, including cars, buses, trucks, au...
+--------------------------------------------------------------------------------
+ID: 26038 | Theme: Clean & Green Technology | Org: MathWorks
+Title: Explainable AI for Diabetic Retinopathy Screening in Rural India
+Desc snippet: <b>Background:</b><br><br> India has over 77 million diabetic adults - the second highest globally. Diabetic Retinopathy (DR) affects ~18% of this population and is a leading cause of preventable blindness. Early screening can prevent90% of vision loss, but India has only ~1 ophthalmologist per 100,...
+--------------------------------------------------------------------------------
+ID: 26041 | Theme: Blockchain & Cybersecurity | Org: Governmcnt of Jharkhand
+Title: AR-Based Vocational Training Simulator for Industrial Safety in Jharkhand's Mining & Manufacturing Sector
+Desc snippet: <b>Background:</b><br><br> Jharkhand is lndia's leading mineral-producing state, with coal mines, steel plants, and mica processing units employing hundreds of thousands of workers many of them young tribal recruits with no prior industrial exposure. Classroom-based safety training using static manu...
+--------------------------------------------------------------------------------
+ID: 26042 | Theme: Smart Education | Org: Governmcnt of Jharkhand
+Title: Al-Powered Vernacular Pedagogy and Real-Time Translation Tool for Mother Tongue-Based Primary Education
+Desc snippet: <b>Background:</b><br><br> Jharkhand's PALASH Mother Tongue-Based Multilingual Education (MTB-MLE) programme has demonstrated measurable improvements in foundational literacy among tribal children. However,scaling the programme is severely bottlenecked by a shortage of teachers proficient in tribal ...
+--------------------------------------------------------------------------------
+ID: 26043 | Theme: Disaster Management | Org: Governmcnt of Jharkhand
+Title: A digital platform to crowdsource societal challenges and facilitate collaborative problem solving through universities and industry partnerships
+Desc snippet: <b>Background:</b><br><br> Communities across Jharkhand encounter numerous local challenges related to education,healthcare, agriculture, water management, sanitation, environment, rural livelihoods,accessibility, urban infrastructure, and public service delivery. While citizens are often the first ...
+--------------------------------------------------------------------------------
+ID: 26044 | Theme: Miscellaneous | Org: Ministry of Ayush
+Title: Portal for Academia - Industry collaboration for Skill Mapping, Internships and Placement
+Desc snippet: <b>Background:</b><br><br> A significant gap exists between the skills acquired in academic institutions and the competencies expected by industries. Students often struggle to identify the skills required for their desired career paths, while industries face challenges in finding candidates with th...
+--------------------------------------------------------------------------------
+ID: 26045 | Theme: Toys & Games | Org: Ministry of Ayush
+Title: IP-SAKTI Sahayak a multilingual, RAG-based (source-cited) AI assistant for Intellectual Property and regulatory guidance in Ayurveda, across national and international regimes.
+Desc snippet: <b>Background:</b><br><br> Ayurveda rests on a vast corpus of codified and community-held traditional knowledge (TK) and on therapeutics derived from plant, microbial and animal sources. Protecting and commercialising an Ayurvedic product means navigating several overlapping regimes at once: patents...
+--------------------------------------------------------------------------------
+ID: 26046 | Theme: Space Technology | Org: Ministry of Ayush
+Title: AIIA Clinical Trials Dashboard - a real-time, cloud-based, GCP-compliant Clinical Trial Management System (CTMS) for Ayurveda research, with CDISC/FHIR-interoperable data, role-based KPIs, and integrated ethics, regulatory (CTRI / NDCT Rules 2019) and pharmacovigilance tracking.
+Desc snippet: <b>Background:</b><br><br> The All India Institute of Ayurveda (AIIA) conducts and coordinates a growing portfolio of clinical research in Ayurveda â€” interventional and observational studies, multi-centre trials â€” and, as the host of the National Pharmacovigilance Coordination Centre (NPvCC) for...
+--------------------------------------------------------------------------------
+ID: 26047 | Theme: Smart Automation | Org: Ministry of Ayush
+Title: Patient Case-Taking Software
+Desc snippet: <b>Background:</b><br><br> 1.1 The Clinical History-Taking Bottleneck in Indian Hospitals History taking â€” the structured elicitation of a patient's presenting complaints, history of present illness, past medical and surgical history, drug and allergy history, family and personal history, and a re...
+--------------------------------------------------------------------------------
+ID: 26051 | Theme: Agriculture, FoodTech & Rural Development | Org: DRDO
+Title: Software Based Model Development for Design of Area Specific Shelter for Thermal Comfort Maintenance.
+Desc snippet: &#8226; Background:<br><br> The ambient atmospheric condition affects the temperature inside the shelter and makes thermal management necessary for maintenance of temperature in the comfortable range. The existing shelters for any region are generally not designed as per the requirements of a partic...
+--------------------------------------------------------------------------------
+ID: 26053 | Theme: Transportation & Logistics | Org: DRDO
+Title: Adaptive Variable Resolution 2.5D Lidar Mapping for Dynamic Environment Perception
+Desc snippet: &#8226; Background:<br><br> Autonomous navigation depends on the ability of a vehicle to perceive its surroundings with high precision. While 3D Lidar point clouds provide rich spatial data, processing millions of points in real-time creates immense computational bottlenecks and memory latency. Conv...
+--------------------------------------------------------------------------------
+ID: 26054 | Theme: Robotics and Drones | Org: DRDO
+Title: AI-Enabled Real-Time Digital Twin System for Health Monitoring, Fault Prediction and Mission Reliability Enhancement of Aero Piston Engines used in MALE UAVs.
+Desc snippet: &#8226; Background:<br><br> Medium Altitude Long Endurance (MALE) UAV are increasingly being deployed for Long-duration intelligence, surveillance, reconnaissance (ISR).<br><br> Communication relay maritime surveillance and strategic defence missions Reliability and availability of propulsion system...
+--------------------------------------------------------------------------------
+ID: 26055 | Theme: Clean & Green Technology | Org: DRDO
+Title: Smart Scan strategy for Electronic Warfare
+Desc snippet: Development of Smart Scan Strategy for Electronic Warfare in the absence of prior reliable intelligence of emitters and their operating characteristics.<br><br> &#8226; Background Detection of hostile communication or radar signals starts with search / scan of a wide frequency spectrum which covers ...
+--------------------------------------------------------------------------------
+ID: 26056 | Theme: Travel & Tourism | Org: MoSPI
+Title: Development of a Real-time Airfare Price Index for India through Automated Web Scraping of Airline and Online Travel Aggregator Portals for Augmentation of the Consumer Price Index (CPI).
+Desc snippet: &#8226; Background The Consumer Price Index (CPI) released by the National Statistical Office (NSO), Ministry of Statistics and Programme Implementation (MoSPI), is the primary measure of retail inflation in India and is used by the Reserve Bank of India (RBI) for setting monetary policy under the f...
+--------------------------------------------------------------------------------
+ID: 26057 | Theme: Renewable / Sustainable Energy | Org: Ministry of Earth Sciences (MoES)
+Title: AI-Powered Automated Underwater Marine Debris and Anomaly Detection System using Side-Scan Sonar Imagery
+Desc snippet: &#8226; Background The accumulation of anthropogenic (man-made) debris in marine ecosystems poses a critical threat to global biodiversity. Among the most destructive types of pollution are â€˜ghost netsâ€™â€”abandoned, lost, or discarded fishing gear. These nets continuously trap and kill marine li...
+--------------------------------------------------------------------------------
+ID: 26059 | Theme: Smart Education | Org: Ministry of Earth Sciences (MoES)
+Title: AI-Enabled Antarctic Sea-Ice, Iceberg Trajectory, and Navigation Decision Support System
+Desc snippet: Develop an AI/ML-enabled decision support platform capable of forecasting Antarctic sea-ice concentration, predicting iceberg trajectories, and identifying safe and fuel-efficient navigation routes for research vessels using satellite,oceanographic and meteorological datasets. -->
+ Develop an AI/ML-...
+--------------------------------------------------------------------------------
+ID: 26060 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: Digital Platform for efficient remote management of Indian Antarctic Research Stations
+Desc snippet: Develop a Digital Twin framework for Maitri and Bharati stations integrating infrastructure, energy, logistics and environmental monitoring for efficient remote management. -->
+ Develop a Digital Twin framework for Maitri and Bharati stations integrating infrastructure, energy, logistics and environ...
+--------------------------------------------------------------------------------
+ID: 26061 | Theme: Miscellaneous | Org: Ministry of Earth Sciences (MoES)
+Title: AI-Driven Smart Energy Management System for Polar Research Stations
+Desc snippet: Develop an intelligent energy-management system using AI for load forecasting, renewable energy integration and fuel optimization under extreme polar conditions. -->
+ Develop an intelligent energy-management system using AI for load forecasting, renewable energy integration and fuel optimization und...
+--------------------------------------------------------------------------------
+ID: 26062 | Theme: Toys & Games | Org: Ministry of Earth Sciences (MoES)
+Title: Integrated Polar Expedition Logistics and Asset Management System
+Desc snippet: Develop a centralized digital platform for expedition planning, cargo tracking, inventory management, personnel movement and emergency response. -->
+ Develop a centralized digital platform for expedition planning, cargo tracking, inventory management, personnel movement and emergency response....
+--------------------------------------------------------------------------------
+ID: 26063 | Theme: Space Technology | Org: Ministry of Earth Sciences (MoES)
+Title: Integrated Polar Science Outreach, Knowledge Repository and Media Dissemination Portal
+Desc snippet: Develop a comprehensive outreach portal that archives expedition reports, scientific datasets, publications, photographs, videos and institutional activities while generating content for websites and social media. -->
+ Develop a comprehensive outreach portal that archives expedition reports, scienti...
+--------------------------------------------------------------------------------
+ID: 26066 | Theme: Space Technology | Org: Ministry of Earth Sciences (MoES)
+Title: OceanEmbed - Satellite Embedding-Based Deep Learning Framework for Reconstruction of Subsurface Ocean Temperature from Surface Satellite Observations.
+Desc snippet: &#8226; Background Subsurface ocean temperature is a fundamental variable for understanding ocean circulation,upper-ocean heat content, stratification, climate variability, air-sea interaction and marine ecosystems. Accurate representation of the vertical ocean temperature is essential for applicati...
+--------------------------------------------------------------------------------
+ID: 26067 | Theme: Smart Automation | Org: Ministry of Earth Sciences (MoES)
+Title: Develop a web-based interactive 3D visualization platform that integrates numerical ocean model outputs and in-situ observations.
+Desc snippet: &#8226; Background India's vast Exclusive Economic Zone (EEZ) and coastline demand continuous, high-resolution monitoring of ocean state variables. INCOIS routinely generates and archives large volumes of ocean model outputs - including three-dimensional fields of temperature, salinity, current vect...
+--------------------------------------------------------------------------------
+ID: 26068 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: WeatherGPT: Conversational AI for Weather Forecasting, Alerts, and Climate Information
+Desc snippet: &#8226; Background Weather information is often distributed through multiple portals, bulletins, satellite products, and forecast systems, making it difficult for common users, researchers, disaster managers, and government agencies to quickly obtain actionable insights.<br><br> There is a need for ...
+--------------------------------------------------------------------------------
+ID: 26069 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: National Weather Big Data Analytics Platform
+Desc snippet: Design and develop a scalable National Weather Big Data Analytics Platform capable of collecting and processing real-time weather-related information for India from multiple internet-based sources including social media platforms, public datasets, websites, APIs, and citizen reports. The platform sh...
+--------------------------------------------------------------------------------
+ID: 26070 | Theme: Smart Education | Org: Ministry of Earth Sciences (MoES)
+Title: To develop an Artificial Intelligence (AI) / Machine Learning (ML) based system for identification, classification, and prediction of different tropical cyclone patterns using multi-source satellite data.
+Desc snippet: To develop an Artificial Intelligence (AI) / Machine Learning (ML) based system for identification, classification, and prediction of different tropical cyclone patterns using multi-source satellite data. -->
+ To develop an Artificial Intelligence (AI) / Machine Learning (ML) based system for identi...
+--------------------------------------------------------------------------------
+ID: 26071 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: AI/ML-Based Integrated heavy rainfall Early Warning and Inundation Prediction System using Satellite, Radar, observational Weather and numerical weather prediction model data.
+Desc snippet: AI/ML-Based Integrated heavy rainfall Early Warning and Inundation Prediction System using Satellite, Radar, observational Weather and numerical weather prediction model data. -->
+ AI/ML-Based Integrated heavy rainfall Early Warning and Inundation Prediction System using Satellite, Radar, observatio...
+--------------------------------------------------------------------------------
+ID: 26072 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: AIML based Nowcasting of thunderstorm and lightning using atmospheric observation including multiple radars, satellite, lightning and model data.
+Desc snippet: AIML based Nowcasting of thunderstorm and lightning using atmospheric observation including multiple radars, satellite, lightning and model data. -->
+ AIML based Nowcasting of thunderstorm and lightning using atmospheric observation including multiple radars, satellite, lightning and model data....
+--------------------------------------------------------------------------------
+ID: 26073 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: AI/ML-Based Intelligent Anomaly Detection for Automatic Weather Stations (AWS)
+Desc snippet: &#8226; Title SkyGuard AI: Intelligent Real-Time Anomaly Detection System for Temperature, Pressure, and Humidity Sensors in Automatic Weather Stations<br> &#8226; Background Automatic Weather Stations (AWS) are critical components of modern meteorological observation networks. These stations contin...
+--------------------------------------------------------------------------------
+ID: 26074 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: Downscaling of weather forecast from Block level to Panchayat level: Inferring high-resolution plots/ data/ information from low-resolution plot /data /information /variables for agro-meteorological advisory services.
+Desc snippet: Downscaling of weather forecast from Block level to Panchayat level: Inferring high-resolution plots/ data/ information from low-resolution plot /data /information /variables for agro-meteorological advisory services. -->
+ Downscaling of weather forecast from Block level to Panchayat level: Inferrin...
+--------------------------------------------------------------------------------
+ID: 26075 | Theme: Smart Education | Org: Ministry of Earth Sciences (MoES)
+Title: Participants are invited to design and develop **CAPACITY CONNECT A Digital Capacity Building and Learning Management Portal** to support organizational training, competency development, and knowledge sharing through a centralized web-based platform.
+Desc snippet: The solution should include secure signup and login functionality with three user roles: Trainee, Trainer, and Admin. Trainees should be able to create professional profiles with qualifications, work experience, interests, skills, and certificates, enroll in courses, access learning resources, attem...
+--------------------------------------------------------------------------------
+ID: 26076 | Theme: Miscellaneous | Org: Ministry of Earth Sciences (MoES)
+Title: Development of personalized homepage for 'Mausam' mobile application:
+Desc snippet: &#8226; Health-conscious users Highlight Air Quality Index (AQI), pollen count, UV index, and humidity levels to help users manage allergies, asthma, or skin sensitivity.<br> &#8226; Outdoor fitness enthusiasts Show sunrise/sunset times, 'best running hours,' wind speed, and heat alerts to optimize ...
+--------------------------------------------------------------------------------
+ID: 26077 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: AI-Driven Hyper-Local Early Warning System for Severe Weather Nowcasting
+Desc snippet: &#8226; Problem Statement India is highly vulnerable to rapidly intensifying, localized extreme weather events such as cloudbursts, severe thunderstorms, and flash floods. Traditional physics-based Numerical Weather Prediction (NWP) models often suffer from computational latency and struggle to capt...
+--------------------------------------------------------------------------------
+ID: 26078 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: AI-Driven Spatio-Temporal Tracking of Extreme Weather Anomalies in Medium-Range Forecasts
+Desc snippet: &#8226; Problem Statement Identifying and tracking the exact geographic footprints of extreme weather anomalies (such as severe cyclones, heat domes, or cold waves) within massive global Numerical Weather Prediction (NWP) outputs is computationally intensive and heavily reliant on manual interpretat...
+--------------------------------------------------------------------------------
+ID: 26079 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: AI-Based Forecast Bust Detection for Medium-Range Weather Forecasts
+Desc snippet: &#8226; Problem Statement Medium-range weather forecasts sometimes show large errors during rapidly evolving systems such as monsoon depressions, heavy rainfall events, western disturbances, cyclones, heat waves and break/active monsoon phases. Such forecast failures, or 'forecast busts', can affect...
+--------------------------------------------------------------------------------
+ID: 26080 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: Regime-Aware AI Post-Processing of Monsoon Rainfall Forecasts
+Desc snippet: &#8226; Problem Statement Rainfall forecast errors over India vary with weather regimes such as active monsoon, break monsoon, monsoon lows/depressions, orographic rainfall, coastal rainfall and western disturbances. A single bias-correction method may not work equally well in all situations.The cha...
+--------------------------------------------------------------------------------
+ID: 26081 | Theme: Miscellaneous | Org: Ministry of Earth Sciences (MoES)
+Title: Hybrid AINWP Multi-Model Forecast Blending System
+Desc snippet: &#8226; Problem Statement Different forecasting systems perform differently depending on region, season, lead time and weather situation. Physical NWP models, ensemble forecasts and AI/ML weather models may each have strengths under different conditions. Therefore, there is a need for an intelligent...
+--------------------------------------------------------------------------------
+ID: 26082 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: Air PollutionWeather Coupled Forecasting System (Delhi NCR Focus)
+Desc snippet: Traditional Air Quality Index (AQI) forecasting models typically treat meteorology and pollution dispersion as separate entities. However, in highly polluted urban landscapes like Delhi NCR, there is a critical, dynamic feedback loop between the weather and pollutants. During peak pollution seasons ...
+--------------------------------------------------------------------------------
+ID: 26083 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: Extreme Heatwave Early Warning and Human Thermal Stress Index
+Desc snippet: In recent years, the frequency, duration, and intensity of heatwaves across India have escalated sharply due to climate change. However, traditional meteorological warnings rely almost exclusively on ambient dry-bulb temperature thresholds. This creates a critical vulnerability:standard forecasts ig...
+--------------------------------------------------------------------------------
+ID: 26084 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: Convective scale nowcasting for Thunderstorms, Hail & Cloudbursts (06 hr)
+Desc snippet: Convective storms, such as severe thunderstorms, hail, downburst winds, and cloudbursts are among Indiaâ€™s deadliest natural hazards, especially during the pre-monsoon and monsoon seasons.Despite advancements in Numerical Weather Prediction (NWP) models, traditional systems often fail to accurately...
+--------------------------------------------------------------------------------
+ID: 26085 | Theme: Disaster Management | Org: Ministry of Earth Sciences (MoES)
+Title: Urban Flood Nowcasting System (Drainage and Rainfall Coupling)
+Desc snippet: Urban flooding in major Indian metros like Mumbai, Delhi, and Chennai has become an annual crisis. Traditional Numerical Weather Prediction (NWP) models fall short because knowing how much rain will fall does not automatically translate into knowing where the streets will flood.Urban flooding is a h...
+--------------------------------------------------------------------------------
+ID: 26086 | Theme: Miscellaneous | Org: Ministry of Earth Sciences (MoES)
+Title: Hyperlocal Monsoon Onset & Break Prediction System (Block/Village Scale)
+Desc snippet: The Indian Summer Monsoon dictates the economic livelihood of millions of farmers, particularly during the Kharif sowing season. While macro-scale monsoon forecasts across large meteorological subdivisions have improved, Indian agriculture remains highly vulnerable to the unpredictable nature of int...
+--------------------------------------------------------------------------------
+ID: 26089 | Theme: Smart Automation | Org: Ministry of Cooperation
+Title: Cooperative Gig Services Platform for Household & Community Services
+Desc snippet: &#8226; Background Labour Cooperative Federations and Labour Cooperative Societies possess a large pool of skilled workers such as electricians, plumbers, carpenters, painters, domestic helpers, caregivers, drivers, gardeners,cleaners, and technicians. However, they lack a structured digital platfor...
+--------------------------------------------------------------------------------
+ID: 26090 | Theme: Miscellaneous | Org: Ministry of Social Justice and Empowerment (MoSJE)
+Title: AI-Driven Market Linkage and Smart Cataloging Mobile Application for Marginalized Artisans
+Desc snippet: &#8226; Background The government actively supports the socio-economic upliftment of marginalized communities,particularly micro-entrepreneurs, artisans, and weavers. Financial assistance is provided to establish small-scale manufacturing and handicraft units. To help these beneficiaries sell their ...
+--------------------------------------------------------------------------------
+ID: 26091 | Theme: Miscellaneous | Org: Ministry of Social Justice and Empowerment (MoSJE)
+Title: AI-Driven Hyper-Local Business Advisory and Financial Structuring Assistant for Rural Micro-Entrepreneurs
+Desc snippet: &#8226; Background The government actively promotes the economic empowerment of marginalized communities by providing concessional credit for income-generating activities. Under various schemes,beneficiaries are required to contribute a small margin money fractionâ€”typically 10% of the total projec...
+--------------------------------------------------------------------------------
+ID: 26092 | Theme: Miscellaneous | Org: Ministry of Social Justice and Empowerment (MoSJE)
+Title: AI-Driven Scheme Matching for Marginalized Entrepreneurs
+Desc snippet: &#8226; Background To promote the socio-economic empowerment of the Scheduled Caste (SC) population, the government provides concessional financial assistance and educational loans. Beneficiaries with an annual family income of up to ?5.00 Lakhs are eligible for various tailored financial products c...
+--------------------------------------------------------------------------------
+ID: 26093 | Theme: Smart Automation | Org: Ministry of Social Justice and Empowerment (MoSJE)
+Title: AI-Based Real-Time Stress and Trauma Assessment Module for Victims/Complainants Accessing NHAA (14566) and Integrated Portal
+Desc snippet: &#8226; Background Victims and complainants belonging to Scheduled Castes and Scheduled Tribes who approach the National Helpline Against Atrocities (14566), Integrated Portal, chatbot, mobile application, IVRS, or other digital platforms often experience severe emotional distress arising from caste...
+--------------------------------------------------------------------------------
+ID: 26094 | Theme: MedTech / BioTech / HealthTech | Org: Ministry of Social Justice and Empowerment (MoSJE)
+Title: AI-Powered Dynamic Mental Health Monitoring and Distress Prediction System for Victims of Atrocities
+Desc snippet: &#8226; Background Victims of atrocities frequently experience prolonged psychological distress after complaint registration due to threats, intimidation, repeated court appearances, delays in investigation and trial, social ostracism, economic hardship, and rehabilitation challenges.Existing mechan...
+--------------------------------------------------------------------------------
+ID: 26095 | Theme: Miscellaneous | Org: Ministry of Social Justice and Empowerment (MoSJE)
+Title: Smart Real-Time Monitoring & Inspection Mobile App
+Desc snippet: &#8226; Problem Statement Develop a centralized mobile application for real-time monitoring, surprise inspections, CCTV surveillance integration, and random inspection assignment for projects/institutes/NGOs running under DoSJE schemes.<br> &#8226; Key Features<br> &#8226; Live CCTV feed integration...
+--------------------------------------------------------------------------------
+ID: 26097 | Theme: Smart Education | Org: Ministry of Social Justice and Empowerment (MoSJE)
+Title: AI-Driven voice Assistant for livelihood Mapping and NSQF-Aligned Skilling Recommendations for SC Communities under GIA component of PM-AJAY
+Desc snippet: &#8226; Background<br> &#8226; The Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY) aims to reduce poverty among Scheduled Caste (SC) communities through livelihood promotion, skill development, and enterprise support under its Grant-in-Aid (GIA) component. A major challenge in implementatio...
+--------------------------------------------------------------------------------
+ID: 26099 | Theme: Smart Automation | Org: Ministry of Petroleum & Natural Gas
+Title: AI-Driven Standardization and Harmonization of Material Codes Across CPSEs
+Desc snippet: &#8226; Background Central Public Sector Enterprises (CPSEs) operating in sectors such as Oil &amp; Gas, Power, Steel, Mining and Heavy Engineering procure and maintain a large number of similar or functionally equivalent materials. However, the same material may be assigned different material codes...
+--------------------------------------------------------------------------------
+ID: 26100 | Theme: Smart Automation | Org: Ministry of Petroleum & Natural Gas
+Title: AI-Powered Integrated Bid Compliance Verification Platform for GeM Procurement
+Desc snippet: &#8226; Background Government procurement through the Government e-Marketplace (GeM) involves verification of multiple statutory, regulatory and eligibility requirements of bidders.<br><br> Procurement officers are required to examine and validate documents and information related to Udyam/MSME regi...
+--------------------------------------------------------------------------------
+ID: 26101 | Theme: Smart Education | Org: MoSPI
+Title: Develop an AI enabled learning platform that identifies competency gaps, recommends personalized training through integration with the iGOT Karmayogi ecosystem, and capable of generating Quizzes and Multiple choice questions (MCQs) from uploaded learning materials to strengthen capacity building in India's Official Statistical System.
+Desc snippet: &#8226; Background India's statistical system is undergoing rapid technology advancement with increasing adoption of Artificial Intelligence (AI), Machine Learning (ML), Big Data Analytics, GIS, cloud computing, and modern statistical methodologies. Officials engaged in data collection, processing, ...
+--------------------------------------------------------------------------------
+ID: 26102 | Theme: Miscellaneous | Org: MoSPI
+Title: Development of an AI-powered system to detect anomalies, fraud, and inefficiencies in MPLAD Scheme implementation regd.
+Desc snippet: &#8226; Background The Members of Parliament Local Area Development Scheme (MPLADS) is a Central Sector Scheme under which Hon'ble Members of Parliament recommend developmental works for creation of durable community assets and provision of basic civic amenities. The Scheme involves large-scale fund...
+--------------------------------------------------------------------------------
+ID: 26103 | Theme: Smart Automation | Org: MoSPI
+Title: Use case on web-based integrated project-monitoring platform
+Desc snippet: &#8226; Background The Infrastructure &amp; Project Monitoring Division (IPMD), Ministry of Statistics and Programme Implementation (MoSPI) monitors the Central Sector Infrastructure Projects costing ?150 crore and above, across all the infrastructural Ministries/ Departments. The project monitoring...
+--------------------------------------------------------------------------------
+ID: 26104 | Theme: Miscellaneous | Org: All India Council for Technical Education (AICTE)
+Title: AI-Powered Real-Time Detection and Prevention of Voice Cloning Impersonation Attacks
+Desc snippet: &#8226; Background Recent advancements in generative AI and neural speech synthesis have made high-fidelity voice cloning possible from only a few seconds of recorded audio. Threat actors are exploiting these capabilities to impersonate CXOs,government officials, and trusted individuals in order to ...
+--------------------------------------------------------------------------------
+ID: 26105 | Theme: Blockchain & Cybersecurity | Org: All India Council for Technical Education (AICTE)
+Title: AI-Powered Continuous Cyber Risk Quantification and Investment Optimization Platform
+Desc snippet: &#8226; Background Enterprises and institutions invest heavily in cybersecurity tools, compliance programs, and risk management initiatives, yet cyber risk is still predominantly communicated using qualitative ratings such as 'Low','Medium', or 'High'.<br><br> These coarse categories fail to express...
+--------------------------------------------------------------------------------
+ID: 26106 | Theme: Blockchain & Cybersecurity | Org: All India Council for Technical Education (AICTE)
+Title: AI-Powered Email Threat Detection, GeoLocation and Forensic Intelligence Platform
+Desc snippet: &#8226; Background Email continues to be one of the most widely used communication channels in government, education, banking,and enterprise ecosystems. However, it also remains one of the most exploited attack vectors for phishing,impersonation, business email compromise, financial fraud, credentia...
+--------------------------------------------------------------------------------
+ID: 26107 | Theme: Smart Automation | Org: Ministry of Consumer Affairs, Food & Public Distribution
+Title: Al-powered Intelligent Assistant for Indian Standards and BIS Services for Industries and Consumers
+Desc snippet: &#8226; Background The Bureau of Indian Standards publishes thousands of Indian Standards and provides various services such as product certification, hallmarking, laboratory recognition, Standards Clubs, training, consumer affairs, and conformity assessment.<br> &#8226; At present, users often stru...
+--------------------------------------------------------------------------------
+ID: 26108 | Theme: Smart Automation | Org: Ministry of Consumer Affairs, Food & Public Distribution
+Title: AI-Powered Recommendation Engine for Identifying Applicable Indian Standards for Procurement Specifications
+Desc snippet: &#8226; Background Government departments, Public Sector Enterprises (PSES),procurement agencies, and private organizations procure a wide range of products and services through e-procurement portals. Procurement officials are often required to prepare technical specifications that reference the app...
+--------------------------------------------------------------------------------
+ID: 26111 | Theme: Agriculture, FoodTech & Rural Development | Org: Ministry of Fisheries, Animal Husbandry & Dairying
+Title: Smart Al-Enabled Rapid Feed and Silage Quality Testing System for Dairy Farmers
+Desc snippet: &#8226; Background Animal nutrition directly affects milk production, animal health, reproductive performance, and dairy profitability. Dairy farmers often face challenges due to poor-quality cattle feed,adulterated feed ingredients, fungal contamination, toxin presence, and low-quality silage.Conve...
+--------------------------------------------------------------------------------
+ID: 26114 | Theme: Smart Automation | Org: Autodesk
+Title: Smart City Site Planning using Autodesk Forma Site Design
+Desc snippet: &#8226; Description<br> &#8226; Students are tasked with designing a Smart City using Forma Site Design for effective site design for adding details to the buildings in the site.<br> &#8226; The Site area selected must have minimum 1 km square area<br> &#8226; The goal is to design and develop a sit...
+--------------------------------------------------------------------------------
+ID: 26115 | Theme: MedTech / BioTech / HealthTech | Org: Autodesk
+Title: Design and Develop a Smart Mobile Medical-Waste Collection and Segregation System
+Desc snippet: &#8226; Description Healthcare facilities generate large volumes of biomedical waste that require safe, compliant, and efficient handling. Manual collection and segregation increase the risk of contamination, operational inefficiencies, and regulatory challenges.<br><br> Design and develop an AI-pow...
+--------------------------------------------------------------------------------
+ID: 26116 | Theme: Smart Education | Org: Autodesk
+Title: Urban Mixed-Use Design Challenge-Design a centrally located mixed-use building in Autodesk Revit with commercial spaces (Ground + 1st floor) and residential units (up to 8 floors). 1 Level of Basement (Car Parking + EV Charging), Total (B+G+9)(Note: Plot size and all required dimensions may be assumed by students (in mm units).
+Desc snippet: &#8226; Description<br> &#8226; Facade-Driven Architectural Expression-Develop an innovative facade system that enhances architectural aesthetics, responds to climate (light, heat, ventilation), and blends with the surrounding urban context.<br> &#8226; Breathable &amp; Nature-Integrated Design-Inco...
+--------------------------------------------------------------------------------
+ID: 26117 | Theme: Smart Automation | Org: Mangalore Refinery and Petrochemicals Limited (MRPL)
+Title: Sovereign On-Premise Agentic AI Workbench using Open-Weight Multimodal LLMs for Confidential Industrial Work
+Desc snippet: &#8226; Background Refineries, PSUs, defence-linked manufacturing units and government offices generate a lot of routine but sensitive knowledge work. Approval notes, board presentations, engineering calculations, code for internal tools, review of scanned drawings and inspection reports. None of th...
+--------------------------------------------------------------------------------
+ID: 26119 | Theme: Miscellaneous | Org: Mangalore Refinery and Petrochemicals Limited (MRPL)
+Title: Indigenous GPU-Accelerated Optimization Solver (Sovereign Alternative to Express / CEPLEX)
+Desc snippet: &#8226; Background Almost every optimization problem in India's refining, petrochemical, power, logistics, manufacturing and planning sectors ultimately depends on a handful of foreign mathematical optimization solvers such as IBM ILOG CPLEX, Gurobi and FICO Xpress. These engines sit behind refinery...
+--------------------------------------------------------------------------------
+ID: 26120 | Theme: Smart Automation | Org: Oil India Limited
+Title: Digital Twin for Well-to-Surface Optimization of Cyclic Steam Stimulation (CSS) and Sucker Rod Pump (SRP) Operations for Heavy Oil Wells of Baghewala Field.
+Desc snippet: &#8226; Background Baghewala Field in Rajasthan produces heavy crude oil (17â€“19Â° API) from the Jodhpur Sandstone reservoir. The reservoir is characterized by High crude viscosity, High asphaltene content, Low reservoir pressure, Low reservoir temperature (46â€“48Â°C) and Poor oil mobility under p...
+--------------------------------------------------------------------------------
+ID: 26121 | Theme: Smart Automation | Org: Oil India Limited
+Title: eRTMAC-NWIS (Nearby Wells Intelligence System): An AI-Powered Offset Well Knowledge and Decision Support Platform for Drilling Operations
+Desc snippet: &#8226; Background Oil India Limited has a digital real-time monitoring system (eRTMAC) that provides real-time drilling data, mud logging information, and wellsite analytics across operational areas. However, drilling decisions, particularly in geologically complex formations, require not only real...
+--------------------------------------------------------------------------------
+ID: 26122 | Theme: Smart Automation | Org: Oil India Limited
+Title: Intelligent Data Capture & Schedule-Linking Layer for Infrastructure Project Management: Real-Time Actual Progress Tracking (Planning-to-Execution Bridge)
+Desc snippet: &#8226; Background Infrastructure project schedules cascade from macro milestones (L1) down to micro, executable activities (L5/L6),spanning multiple engineering disciplines - civil, piping, static/rotating equipment, electrical, instrumentation, HSE- each executing and reporting in parallel. While ...
+--------------------------------------------------------------------------------
+ID: 26123 | Theme: Robotics and Drones | Org: Bharat Electronics Limited
+Title: Edge-AI Based Distributed Fleet Coordination for Autonomous Mobile Robots (AMRs) in Smart Warehouses
+Desc snippet: &#8226; Background Modern smart warehouses rely on fleets of Autonomous Mobile Robots (AMRs) to move goods efficiently. As fleet sizes grow, relying entirely on a centralized cloud server for path planning causes high network latency, Wi-Fi dead-zone vulnerabilities, and single-point-of-failure risk...
+--------------------------------------------------------------------------------
+ID: 26124 | Theme: Fitness & Sports | Org: Bharat Electronics Limited
+Title: AI-Powered Mobile Urban Intelligence Platform Using Public Transport Fleet
+Desc snippet: &#8226; Background Urban public transport buses traverse almost every major road in a city every day. Modern buses are increasingly equipped with multiple cameras covering the front, rear, sides, and passenger cabin. However, these cameras are primarily used for recording incidents and are not lever...
+--------------------------------------------------------------------------------
+ID: 26125 | Theme: Blockchain & Cybersecurity | Org: Bharat Electronics Limited
+Title: Blockchain-Based Secure Platform for Identity,Access Control, and Digital Asset Management
+Desc snippet: &#8226; Background Organizations today rely heavily on centralized identity and access management systems, which create significant security and operational risks. These systems are vulnerable to cyber attacks, identity theft, unauthorized access, and single points of failure. Additionally, digital ...
+--------------------------------------------------------------------------------
+ID: 26126 | Theme: Robotics and Drones | Org: Bharat Electronics Limited
+Title: Vision Based Autonomous Navigation for Unmanned Ground Vehicle for Outdoor environment
+Desc snippet: &#8226; Background Outdoor Unmanned Ground Vehicles (UGVs) face unpredictable terrain, changing light, and unreliable GPS signals. To achieve true autonomy in applications like search-and-rescue,agriculture, or delivery, UGVs must rely on onboard computer vision. Visual perception provides a cost-ef...
+--------------------------------------------------------------------------------
+ID: 26127 | Theme: Transportation & Logistics | Org: Bharat Electronics Limited
+Title: City-Wide AI Engine for Multi-Camera ANPR Trajectory Tracking and Urban Traffic Analytics
+Desc snippet: &#8226; Background Modern urban centers deploy vast networks of CCTV and Automatic Number Plate Recognition(ANPR) cameras to manage traffic, enforce traffic laws, and maintain public security. However,most existing systems process these feeds in isolated silos, performing basic license plate detecti...
+--------------------------------------------------------------------------------
+ID: 26128 | Theme: Agriculture, FoodTech & Rural Development | Org: Government Of Maharashtra
+Title: Efficient systems for early detection,prevention,and management of livestock diseases and animal health issues
+Desc snippet: &#8226; Problem Description Livestock owners, field veterinarians,para-veterinary workers and government departments often lack a unified, realtime mechanism to identify emerging animal-health risks at the village, block and district levels. Disease symptoms may be reported late, diagnostic faciliti...
+--------------------------------------------------------------------------------
+ID: 26129 | Theme: Smart Automation | Org: Government Of Maharashtra
+Title: System integration and interoperability among government digital platforms,resulting in fragmented service delivery
+Desc snippet: &#8226; Problem Description Government departments operate multiple portals, mobile applications,registries, workflow systems and databases that have often been developed independently. Differences in data formats, identifiers, authentication methods, APIs, process definitions and ownership structur...
+--------------------------------------------------------------------------------
+ID: 26130 | Theme: Smart Automation | Org: Government Of Maharashtra
+Title: Efficiency in streamlining industrial approvals,compliance processes,and access to government support services
+Desc snippet: &#8226; Problem Description Entrepreneurs and industrial units may need to obtain multiple registrations,permissions, licences, no-objection certificates, inspections and renewals from different authorities. Requirements may vary by sector, location, project size and stage of operation. Applicants m...
+--------------------------------------------------------------------------------
+ID: 26131 | Theme: Agriculture, FoodTech & Rural Development | Org: Government Of Maharashtra
+Title: Early detection and management of crop diseases and pest infestations
+Desc snippet: &#8226; Problem Description Farmers often recognise crop diseases or pest infestations only after visible damage has spread. Extension staff may cover large areas, while laboratory diagnosis and expert advice may not be immediately available. Weather, crop stage, variety, soil condition and local pe...
+--------------------------------------------------------------------------------
+ID: 26132 | Theme: Agriculture, FoodTech & Rural Development | Org: Government Of Maharashtra
+Title: Strengthening market linkages and price discovery for farmers
+Desc snippet: &#8226; Problem Description Many farmers, especially smallholders and producer groups, have limited visibility of current and expected prices across nearby markets, processors,institutional buyers and digital trading channels. Information on quality specifications, demand, logistics,storage, payment...
+--------------------------------------------------------------------------------
+ID: 26133 | Theme: MedTech / BioTech / HealthTech | Org: Government Of Maharashtra
+Title: Accessibility and quality of public healthcare services,particularly in rural and underserved areas
+Desc snippet: &#8226; Problem Description Rural and underserved communities may face long travel distances,shortages of specialists, irregular diagnostics, fragmented medical records, delayed referrals and limited awareness of available services. Primary health facilities may have constrained staff and equipment,...
+--------------------------------------------------------------------------------
+ID: 26134 | Theme: Miscellaneous | Org: Government Of Maharashtra
+Title: Challenges in aligning skill development programs with industry requirements and emerging job market demands
+Desc snippet: &#8226; Problem Description Skill-development programmes may be designed using broad or historical occupation categories that do not fully reflect changing technologies, local industry demand, job roles, productivity standards and employer expectations.Course curricula, equipment, trainer capacity a...
+--------------------------------------------------------------------------------
+ID: 26135 | Theme: Smart Education | Org: Government Of Maharashtra
+Title: Difficulties in tracking employment outcomes,skill gaps, and the impact of skilling initiatives
+Desc snippet: &#8226; Problem Description Training systems frequently capture enrolment, attendance, assessment and certification, but reliable information on employment, self-employment, job retention, wage progression, relevance of training and longer-term livelihood outcomes may remain incomplete.Trainees may ...
+--------------------------------------------------------------------------------
+ID: 26136 | Theme: Smart Automation | Org: Government Of Maharashtra
+Title: Startup friendly public procurement mechanism that enables government departments to identify,pilot, procure,and scale innovative solutions from eligible startups
+Desc snippet: &#8226; Problem Description Government departments often face operational problems that could benefit from innovative startup solutions, but conventional procurement processes are generally designed for standardised goods and established vendors.<br><br> Departments may find it difficult to formulat...
+--------------------------------------------------------------------------------
+ID: 26137 | Theme: Fitness & Sports | Org: Egreen Quanta
+Title: Quantum-Inspired Intelligent Traffic Route Optimization in Transportation Systems Using Metaheuristic Optimization
+Desc snippet: Background Modern urban transportation networks face persistent challenges of traffic congestion, inefficient route planning, and high operational costs. Classical optimization techniques struggle with large-scale Vehicle Routing Problems (VRP) because of their NP-hard nature. While quantum computer...
+--------------------------------------------------------------------------------
+ID: 26138 | Theme: Smart Vehicles | Org: Egreen Quanta
+Title: Quantum-Inspired Fuel Consumption Prediction and Green Fleet Optimization
+Desc snippet: Background The maritime and logistics industries are under increasing pressure to reduce greenhouse gas emissions while maintaining operational efficiency and cost-effectiveness. Fuel consumption constitutes one of the largest operational expenses and environmental impacts of fleet operations. Tradi...
+--------------------------------------------------------------------------------
+ID: 26139 | Theme: MedTech / BioTech / HealthTech | Org: Egreen Quanta
+Title: Hybrid Quantum Machine Learning Platform for Early Disease Detection
+Desc snippet: Background Early and accurate detection of diseases significantly improves treatment outcomes and reduces healthcare costs. Classical machine learning models have achieved notable success in medical diagnosis; however, they often face limitations when dealing with high-dimensional, noisy, and comple...
+--------------------------------------------------------------------------------
+ID: 26140 | Theme: Smart Education | Org: Egreen Quanta
+Title: AI-Based Interactive Quantum Algorithm Learning Platform
+Desc snippet: Background Quantum computing is a transformative technology with significant impact across scientific and industrial domains. However, education in this field remains challenging due to the abstract nature of core concepts such as qubits, superposition, entanglement, and quantum algorithms.<br><br> ...
+--------------------------------------------------------------------------------
+ID: 26141 | Theme: Blockchain & Cybersecurity | Org: Egreen Quanta
+Title: Quantum-Inspired Cyber Threat Detection for Digital Signature Security
+Desc snippet: Background The rapid advancement of quantum computing poses a serious threat to classical public-key cryptographic systems such as RSA and Elliptic Curve Cryptography (ECC), which can be broken by algorithms like Shorâ€™s algorithm. This vulnerability endangers the security of critical digital infra...
+--------------------------------------------------------------------------------
+ID: 26142 | Theme: Smart Education | Org: National Technical Research Organisation (NTRO)
+Title: Deep Learning Based Super Resolution Mapping (SRM) from Medium Resolution Satellite Imageries
+Desc snippet: &#8226; Background Medium-resolution satellite imagery, typically ranging from 10 to 30 meters, is widely used in change detection, agriculture, land-cover mapping, disaster monitoring, and urban planning because it offers broad coverage and frequent revisit time. However, the spatial detail is ofte...
+--------------------------------------------------------------------------------
+ID: 26143 | Theme: Space Technology | Org: National Technical Research Organisation (NTRO)
+Title: Leveraging satellite imagery to determine Oil spills at sea along with AIS data correlations to identify vessel responsible for the spill.
+Desc snippet: &#8226; Background Marine oil spills inflict great damage on marine ecosystems and several times remains un-attributable to the vessel causing such spills. Leveraging satellite imagery along with AIS data will enable detection of oil spills and vessel responsible for the same.<br> &#8226; Descriptio...
+--------------------------------------------------------------------------------
+ID: 26145 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: AI-Based Detection of Cyber Threats in Unidirectional IP Traffic
+Desc snippet: &#8226; Background Critical-infrastructure operators observe their gateway and peering links using passive mirroring or hardware data diodes that copy traffic into a monitoring enclave in one direction only. The enclave can see everything crossing the link, but it has no physical or protocol-level p...
+--------------------------------------------------------------------------------
+ID: 26146 | Theme: Transportation & Logistics | Org: National Technical Research Organisation (NTRO)
+Title: AI-Powered Monitoring & Analysis of Bitcoin Transaction Traffic
+Desc snippet: &#8226; Background Bitcoin's pseudonymous, peer-to-peer design lets criminal actors move, layer, and cash out illicit funds â€” ransomware payments, darknet-market proceeds, extortion, and laundering â€” while evading traditional financial surveillance.<br><br> The objective of problem statement is ...
+--------------------------------------------------------------------------------
+ID: 26147 | Theme: Miscellaneous | Org: National Technical Research Organisation (NTRO)
+Title: Automated model for analysis of .IQ and .wav files along with signal parameter extraction
+Desc snippet: &#8226; Background The raw data for analysis of signal collected off the air typically range from few Khz to Ghz bands. The analysis is being carried out manually to identify the signal parameters and the resultant data is then utilised for processing signals in the designated sensors. This data is ...
+--------------------------------------------------------------------------------
+ID: 26148 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: Creation of scripts/functions with new programming language to commence Computer & Network forensic analysis without triggering security solutions
+Desc snippet: &#8226; Background Modern antivirus solutions restrict proprietary software from executing or creating custom scripts designed to analyze the system for deep forensic system analysis. They rely heavily on behavioral heuristics, static signature matching, common compiler outputs (like standard MSVC o...
+--------------------------------------------------------------------------------
+ID: 26149 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: Design and Development of an Integrated Secure Data Erasure and Advanced File Recovery Tool for Digital Forensics and Data Sanitization
+Desc snippet: &#8226; Background With the rapid growth of digital storage technologies, organizations, government agencies, law enforcement units, enterprises, and individual users face two major challenges: securely destroying sensitive data to prevent unauthorized recovery and recovering deleted digital evidenc...
+--------------------------------------------------------------------------------
+ID: 26150 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: Development of a Multi-Vendor DVR/NVR Forensic Analysis Tool for Standardized Acquisition, Recovery, and Analysis of Surveillance Evidence.
+Desc snippet: &#8226; Background Digital/Network Video Recorders (DVR/NVRs) are widely used for surveillance in government agencies, law enforcement, critical infrastructure, businesses, and residential environments. Major DVR/NVR manufacturers such as Dahua Technology, CP Plus, Honeywell Security, TP-Link, Godre...
+--------------------------------------------------------------------------------
+ID: 26151 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: Dark web threat actor de-anonymization
+Desc snippet: &#8226; Background The dark web has become a preferred operating space for threat actors in the modern age, mainly because it lets them hide their identity behind Tor hidden services, which makes attribution of threat actors operating on darkweb the main challenge for any investigation. Such threat ...
+--------------------------------------------------------------------------------
+ID: 26152 | Theme: Miscellaneous | Org: National Technical Research Organisation (NTRO)
+Title: Social Media Analytics
+Desc snippet: &#8226; Background Social media platforms are complex ecosystems driven by human emotion, diverse demographics, and interconnected networks. To truly understand an online community, it is required look beneath the surface. This requires understanding how followers feel (Sentiment Analysis), who thos...
+--------------------------------------------------------------------------------
+ID: 26153 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: AI based Network Attack Forecasting from Network Traffic Data
+Desc snippet: &#8226; Background This challenge seeks AI systems capable of learning network behaviour, anticipating attacker progression and supporting proactive cyber defence using the emerging concept of World Models. Design and develop a software prototype that learns the evolving state of a computer network ...
+--------------------------------------------------------------------------------
+ID: 26154 | Theme: Smart Automation | Org: National Technical Research Organisation (NTRO)
+Title: Gen AI Platform for Automated Content Transformation
+Desc snippet: &#8226; Background Organisations frequently need to convert information available in different forms such as news articles, reports, advisories, threat intelligence, policy documents, research papers, announcements, incident reports or free-form prompts into specific communication artefacts suitable...
+--------------------------------------------------------------------------------
+ID: 26155 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: AI-Driven Multi-Vendor Network Security Compliance Auditor
+Desc snippet: &#8226; Background Modern enterprise networks are inherently heterogeneous, consisting of a vast array of hardware from diverse vendors. Organizations are mandated to align these devices with rigorous security frameworks, including CIS Benchmarks, NIST SP 800-53, DISA STIGs, and ISO/IEC 27001.<br><b...
+--------------------------------------------------------------------------------
+ID: 26156 | Theme: Miscellaneous | Org: National Technical Research Organisation (NTRO)
+Title: Universal Log Pre-processing Framework
+Desc snippet: &#8226; Background Modern enterprises generate massive volumes of logs from a wide range of sources, including network devices, servers, operating systems, applications, databases, cloud services, containers, endpoint security tools, identity and access management systems, IoT devices, and other har...
+--------------------------------------------------------------------------------
+ID: 26157 | Theme: Miscellaneous | Org: National Technical Research Organisation (NTRO)
+Title: Supervisory Analytics Tool for SOC Assessment (SAT-SA)
+Desc snippet: <b>Background:</b><br><br> The National Critical Information Infrastructure Protection Centre (NCIIPC) assesses the cyber resilience of Critical Sector Entities (CSEs).<br><br> As part of these assessments, NCIIPC performs manual reviews of samples of security alerts and case-management records gene...
+--------------------------------------------------------------------------------
+ID: 26158 | Theme: Robotics and Drones | Org: National Technical Research Organisation (NTRO)
+Title: Single-Pass Drone Video to Accurate 3D Model Generation System
+Desc snippet: &#8226; Background:<br><br> Generation of accurate 3D models of buildings, infrastructure, terrain, and objects typically requires multiple drone passes, extensive image overlap, specialized flight planning, and significant post-processing time. In operational scenarios such as disaster response, su...
+--------------------------------------------------------------------------------
+ID: 26159 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: SecureMailScope: AI-Assisted Cryptographic Security Posture Assessment for Secure Email Communications
+Desc snippet: &#8226; Background Electronic mail remains one of the most critical communication services for governments, enterprises, financial institutions, and academic organizations. Despite the widespread adoption of Transport Layer Security (TLS), many SMTP, IMAP, and POP3 deployments continue to suffer fro...
+--------------------------------------------------------------------------------
+ID: 26160 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: AI-Powered IPsec VPN Protocol Analyzer and Security Assessment Framework
+Desc snippet: &#8226; Background Virtual Private Networks (VPNs) are fundamental to secure communication over untrusted networks. Among the available VPN technologies, IPsec is widely adopted across enterprise, government, military, and cloud infrastructures because of its ability to provide confidentiality, inte...
+--------------------------------------------------------------------------------
+ID: 26161 | Theme: Disaster Management | Org: National Technical Research Organisation (NTRO)
+Title: Dam Break Inundation Modelling Using Hydrodynamic Modelling of any River
+Desc snippet: &#8226; Background In India, due to natural disaster various natural dam / lake formations were observed which can be a major reason of flash flood in the lower catchment, for example, natural lake formed over the Rishi Ganga river of Uttarakhand in Feb 2021, Wapriyang river in Nov 2021, Phuktal riv...
+--------------------------------------------------------------------------------
+ID: 26162 | Theme: Miscellaneous | Org: National Technical Research Organisation (NTRO)
+Title: AI-Based Detection and Classification of Industrial Fires and Persistent Thermal Sources Using NASA FIRMS, OSM & Satellite Data
+Desc snippet: &#8226; Background Industrial facilities generate thermal signatures that can be observed from space, but current satellite-based monitoring systems like NASA FIRMS cannot distinguish between different types of thermal anomalies. To address this, there is a challenge to develop an AI-enabled geospat...
+--------------------------------------------------------------------------------
+ID: 26163 | Theme: Miscellaneous | Org: National Technical Research Organisation (NTRO)
+Title: Security Assessment of the World Monitor application
+Desc snippet: &#8226; Background The world Monitor application is a Web/ Mobile platform that provides users with real-time monitoring, analytics, and reporting features. The application handles user authentication, data visualization, API communication, and role-based access controls.<br><br> As a security analy...
+--------------------------------------------------------------------------------
+ID: 26164 | Theme: Blockchain & Cybersecurity | Org: National Technical Research Organisation (NTRO)
+Title: Enterprise Cryptographic Discovery & Analysis Tool (ECDAT)
+Desc snippet: &#8226; Background Transitioning to Post Quantum Cryptography based solutions requires preparedness, risk assessment and financial and operational investment. Towards this, discovery and inventory of Cryptographic Artefacts is the critical first step, that will enable the transition.<br> &#8226; Des...
+--------------------------------------------------------------------------------
+ID: 26165 | Theme: Miscellaneous | Org: Oil India Limited
+Title: AI/NLP Engine to Detect Serious Injury & Fatality (SIF) Precursors in OIL's Unsafe-Act/Unsafe-Condition and Near-Miss Reports
+Desc snippet: &#8226; Background OIL collects large volumes of UA/UC observations, near-miss and incident reports through its HSSE platform but these are triaged manually after certain time intervals such as monthly, quarterly etc.However, Global best practice (DEKRA Martin &amp; Black 2015; EEI SIF Precursor mod...
+--------------------------------------------------------------------------------
+ID: 26166 | Theme: Space Technology | Org: Indian Space Research Organisation(ISRO)
+Title: Multi-modal, Sun angle and scale invariant image correspondence using Chandrayaan-2 optical images (OHRC, TMC and IIRS)
+Desc snippet: Background Image Registration is the process of aligning two or more images of the same scene taken at different times, from different viewpoints, or by different sensors into a common coordinate system.<br><br> <b>It has two main components:</b><br><br> &#8226; Source Image (Moving): The image that...
+--------------------------------------------------------------------------------
+ID: 26167 | Theme: Space Technology | Org: Indian Space Research Organisation(ISRO)
+Title: SatQuery AI - An Interactive Vision-Language Assistant for Multimodal Remote Sensing Image Analysis through Text Queries
+Desc snippet: Background Remote-sensing imagery is widely used for agricultural monitoring, disaster management, urban planning, forest monitoring, water-resource assessment, infrastructure mapping, and environmental analysis. However, most existing remote-sensing AI solutions are developed as isolated applicatio...
+--------------------------------------------------------------------------------
+ID: 26168 | Theme: Miscellaneous | Org: Indian Space Research Organisation(ISRO)
+Title: AI-ML based Intelligent Dead Reckoning system for seamless navigation
+Desc snippet: Background Vehicle logistics, ride-hailing services, quick commerce and emergency responders heavily rely on smartphone-based navigation apps (like Google Maps or MapmyIndia) powered by GNSS (GPS/Galileo/NavIC etc). However, when a vehicle enters a long underground tunnel/ underpass, a multi-level p...
+--------------------------------------------------------------------------------
+ID: 26169 | Theme: Miscellaneous | Org: Indian Space Research Organisation(ISRO)
+Title: Development of an AI-Based Virtual Camera Tracking System for Coarse Alignment of Mobile Free Space Optical Communication (FSOC) Terminals
+Desc snippet: Background Free Space Optical Communication (FSOC) offers unprecedented advantages for next-generation mobile networks, including gigabit-to-terabit data rates, license-free spectrum operation, high immunity to electromagnetic interference, etc. However, deploying FSOC links between mobile platforms...
+--------------------------------------------------------------------------------
+ID: 26170 | Theme: Smart Automation | Org: Indian Space Research Organisation(ISRO)
+Title: AI-Driven Anomaly Detection in Component Burn-In & Screening
+Desc snippet: Background In high-reliability sectors (like space) electronic components undergo rigorous environmental stress screening (ESS), including Burn-In testing (operating components at elevated temperatures, e.g., 125Â°C for extended periods).<br><br> Traditional screening relies on static parametric pas...
+--------------------------------------------------------------------------------
+ID: 26171 | Theme: Miscellaneous | Org: Indian Space Research Organisation(ISRO)
+Title: On-device Visual Perception for Light-weight Browser Agents
+Desc snippet: Background AI agents are becoming omnipresent in the current era and can play an important role in our digital interactions. If an agentic AI pipeline has access to our visual context, screen states, they can assist users in complex workflows and automate many tasks. Most of the agentic AI pipelines...
+--------------------------------------------------------------------------------
+ID: 26173 | Theme: Miscellaneous | Org: Indian Space Research Organisation(ISRO)
+Title: iTantra -Indian Multilingual TTS & STT Aided Neural Transceiver Radio Access for low bitrate links
+Desc snippet: Background As vocal audio information is very data intensive making it difficult to transmit through low data rate links. In alert and distress based scenarios Transmitting Audio information is critical instead of written message as it will be more inclusive and will cater to everyone even if they a...
+--------------------------------------------------------------------------------
+ID: 26174 | Theme: Miscellaneous | Org: Indian Space Research Organisation(ISRO)
+Title: AI Human Activity Recognition for On-board BAS Experiments
+Desc snippet: Background As humanity aims for space missions such as BAS and lunar missions, real-time ground support becomes impossible due to communication delays. An AI-based HAR system acts as an on-board assistant that supports the execution of scientific experiments, ensuring the success of science beyond E...
+--------------------------------------------------------------------------------
+ID: 26175 | Theme: Miscellaneous | Org: Indian Space Research Organisation(ISRO)
+Title: DepthWizard - Single-View Height Estimation and 3D Flythrough
+Desc snippet: Background Accurate Digital Elevation Models (DEMs) and Digital Surface Models (DSMs) are fundamental to urban planning, disaster management, and military reconnaissance. Traditionally, elevation data is acquired through stereo-imaging pairs, LiDAR, or Interferometric Synthetic Aperture Radar (InSAR...
+--------------------------------------------------------------------------------
+ID: 26176 | Theme: Miscellaneous | Org: Indian Space Research Organisation(ISRO)
+Title: ORCA Marine EcOsystem Reasoning with Collaborative Agents
+Desc snippet: Background The marine ecosystem plays a vital role in supporting livelihoods, food security, biodiversity, maritime transportation, coastal resilience, and the blue economy. Every day, vast volumes of satellite Earth Observation and oceanographic data, including Sea Surface Temperature (SST), chloro...
+--------------------------------------------------------------------------------
+ID: 26182 | Theme: Blockchain & Cybersecurity | Org: Ministry of Home Affairs
+Title: Automated Attribution of Unknown Cryptocurrency Wallets to Nearest Virtual Asset Service Providers (VASPs) through Blockchain Intelligence APIs
+Desc snippet: &#8226; Background The rapid adoption of Virtual Digital Assets (VDAs) and decentralized blockchain ecosystems has significantly increased the complexity of cybercrime investigations globally. Law Enforcement Agencies (LEAs) frequently encounter cryptocurrency wallet addresses linked to cyber frauds...
+--------------------------------------------------------------------------------
+ID: 26183 | Theme: Blockchain & Cybersecurity | Org: Ministry of Home Affairs
+Title: Real-Time Identification of Fraud-Linked Cryptocurrency Exchanges from Victim-Reported Suspect Wallet Addresses through Automated Blockchain Analytics
+Desc snippet: &#8226; Background Cyber fraud victims increasingly report suspect cryptocurrency wallet addresses used by fraudsters for collection of funds in cases involving:<br> &#8226; investment scams,<br> &#8226; task-based frauds,<br> &#8226; sextortion,<br> &#8226; ransomware,<br> &#8226; phishing,<br> &#8...
+--------------------------------------------------------------------------------
+ID: 26184 | Theme: Blockchain & Cybersecurity | Org: Ministry of Home Affairs
+Title: Development of a Predictive Analytics Framework for Cybercrime Complaints to Forecast Likely Cash Withdrawal Locations in Advance, Enabling Generation of Actionable Intelligence for Timely and Proactive Cybercrime Intervention.
+Desc snippet: &#8226; Background The National Cybercrime Reporting Portal is the centralized Portal, which is serving the whole country. Currently, the Portal facilitates citizens in filing complaints, LEAs act on complaints, Banking/Financial Institutions for their actions along with reports/graphs being pulled ...
+--------------------------------------------------------------------------------
+ID: 26186 | Theme: MedTech / BioTech / HealthTech | Org: Ministry of Home Affairs
+Title: AI-Based Predictive Personnel Stress and Welfare Monitoring System for Uniformed Forces
+Desc snippet: &#8226; Background Personnel serving in Central Armed Police Forces (CAPFs), Armed Forces, and other uniformed services operate under physically demanding, psychologically stressful, and often hazardous conditions.Extended deployments, operational pressures, separation from families,irregular workin...
+--------------------------------------------------------------------------------
+ID: 26187 | Theme: Smart Automation | Org: Ministry of Home Affairs
+Title: AI-Based Intelligent Video Analytics Platform for Border Surveillance using existing CCTV Infrastructure.
+Desc snippet: &#8226; Background Border security forces deploy CCTV cameras at Border Out Posts(BOPs), check posts, border roads, and other strategic locations for surveillance and monitoring. However, conventional CCTV systems primarily provide video recording and live monitoring capabilities,requiring continuou...
+--------------------------------------------------------------------------------
+ID: 26188 | Theme: Miscellaneous | Org: Ministry of Home Affairs
+Title: Al-Based Fake Identity & Document Screening System
+Desc snippet: &#8226; Background Common challenges faced at border checkpoints:<br> &#8226; Fake passports and visas<br> &#8226; Altered photographs<br> &#8226; Modified dates of birth<br> &#8226; Tampered visa stamps<br> &#8226; Identity impersonation<br> &#8226; Multiple identities used by the same person Expir...
+--------------------------------------------------------------------------------
+ID: 26189 | Theme: Blockchain & Cybersecurity | Org: Ministry of Home Affairs
+Title: AI-Powered Criminal Network Analysis System
+Desc snippet: &#8226; Background Modern criminal activities are increasingly organized and interconnected. Criminals often operate through networks involving associates, intermediaries, financial channels, communication links,locations, and events. Law enforcement agencies collect large volumes of data from sourc...
+--------------------------------------------------------------------------------
+ID: 26190 | Theme: Miscellaneous | Org: Ministry of Home Affairs
+Title: Secure Digital Document Management System for Legal and Investigation Documents
+Desc snippet: &#8226; Background Law enforcement agencies, courts, legal departments, and investigative organizations handle vast amounts of sensitive documents throughout the lifecycle of a case. These documents may include:<br> &#8226; FIRs and police reports<br> &#8226; Investigation records<br> &#8226; Witnes...
+--------------------------------------------------------------------------------
+ID: 26191 | Theme: Disaster Management | Org: Ministry of Home Affairs
+Title: Intelligent Identification of Hazard-Based Red Zones, Carrying Capacity Assessment, and Immediate Relocation Needs for Vulnerable Habitations
+Desc snippet: &#8226; Background Indiaâ€™s disaster-prone regions face recurring hazards such as landslides,floods, coastal erosion, and cloudbursts. Vulnerable habitations often remain in unsafe zones, leading to repeated loss of lives and property.Current relocation efforts are largely reactive, initiated after...
+--------------------------------------------------------------------------------
+ID: 26192 | Theme: Disaster Management | Org: Ministry of Home Affairs
+Title: Flash Flood Prediction System for Hilly Regions using Multi-Source Data Theme
+Desc snippet: &#8226; Background Hilly states in India are highly vulnerable to landslides and flash floods,which often occur with very short warning times. These sudden events result in significant loss of lives and property, and current early warning mechanisms are inadequate for hyper-local prediction and time...
+--------------------------------------------------------------------------------
+ID: 26193 | Theme: Smart Resource Conservation | Org: AICTE
+Title: Student Innovation
+Desc snippet: Ideas focused on the intelligent use of resources for transforming and advancements of technology with combining the artificial intelligence to explore more various sources and get valuable insights. -->
+ Ideas focused on the intelligent use of resources for transforming and advancements of technolo...
+--------------------------------------------------------------------------------
+ID: 26194 | Theme: Fitness & Sports | Org: AICTE
+Title: Student Innovation
+Desc snippet: Ideas that can boost fitness activities and assist in keeping fit. -->
+ Ideas that can boost fitness activities and assist in keeping fit....
+--------------------------------------------------------------------------------
+ID: 26195 | Theme: Heritage & Culture | Org: AICTE
+Title: Student Innovation
+Desc snippet: Ideas that showcase the rich cultural heritage and traditions of India. -->
+ Ideas that showcase the rich cultural heritage and traditions of India....
+--------------------------------------------------------------------------------
+ID: 26196 | Theme: MedTech / BioTech / HealthTech | Org: AICTE
+Title: Student Innovation
+Desc snippet: Cutting-edge technology in these sectors continues to be in demand. Recent shifts in healthcare trends, growing populations also present an array of opportunities for innovation. -->
+ Cutting-edge technology in these sectors continues to be in demand. Recent shifts in healthcare trends, growing popu...
+--------------------------------------------------------------------------------
+ID: 26197 | Theme: Agriculture, FoodTech & Rural Development | Org: AICTE
+Title: Student Innovation
+Desc snippet: Developing solutions, keeping in mind the need to enhance the primary sector of India - Agriculture and to manage and process our agriculture produce. -->
+ Developing solutions, keeping in mind the need to enhance the primary sector of India - Agriculture and to manage and process our agriculture pr...
+--------------------------------------------------------------------------------
+ID: 26198 | Theme: Transportation & Logistics | Org: AICTE
+Title: Student Innovation
+Desc snippet: Creating intelligent devices to improve commutation sector. -->
+ Creating intelligent devices to improve commutation sector....
+--------------------------------------------------------------------------------
+ID: 26199 | Theme: Fitness & Sports | Org: AICTE
+Title: Student Innovation
+Desc snippet: Submit your ideas to address the growing pressures on the cityâ€™s resources, transport networks, and logistic infrastructure. -->
+ Submit your ideas to address the growing pressures on the cityâ€™s resources, transport networks, and logistic infrastructure....
+--------------------------------------------------------------------------------
+ID: 26200 | Theme: MedTech / BioTech / HealthTech | Org: AICTE
+Title: Student Innovation
+Desc snippet: There is a need to design drones and robots that can solve some of the pressing challenges of India such as handling medical emergencies, search and rescue operations, etc. -->
+ There is a need to design drones and robots that can solve some of the pressing challenges of India such as handling medic...
+--------------------------------------------------------------------------------
+ID: 26201 | Theme: Smart Resource Conservation | Org: AICTE
+Title: Student Innovation
+Desc snippet: Solutions could be in the form of waste segregation, disposal, and improve sanitization system. -->
+ Solutions could be in the form of waste segregation, disposal, and improve sanitization system....
+--------------------------------------------------------------------------------
+ID: 26202 | Theme: Travel & Tourism | Org: AICTE
+Title: Student Innovation
+Desc snippet: A solution/idea that can boost the current situation of the tourism industries including hotels, travel and others. -->
+ A solution/idea that can boost the current situation of the tourism industries including hotels, travel and others....
+--------------------------------------------------------------------------------
+ID: 26203 | Theme: Renewable / Sustainable Energy | Org: AICTE
+Title: Student Innovation
+Desc snippet: Innovative ideas that help manage and generate renewable /sustainable sources more efficiently. -->
+ Innovative ideas that help manage and generate renewable /sustainable sources more efficiently....
+--------------------------------------------------------------------------------
+ID: 26204 | Theme: Miscellaneous | Org: AICTE
+Title: Student Innovation
+Desc snippet: Provide ideas in a decentralized and distributed ledger technology used to store digital information that powers cryptocurrencies and NFTs and can radically change multiple sectors. -->
+ Provide ideas in a decentralized and distributed ledger technology used to store digital information that powers ...
+--------------------------------------------------------------------------------
+ID: 26205 | Theme: Smart Education | Org: AICTE
+Title: Student Innovation
+Desc snippet: Smart education, a concept that describes learning in digital age. It enables learners to learn more effectively, efficiently, flexibly and comfortably. -->
+ Smart education, a concept that describes learning in digital age. It enables learners to learn more effectively, efficiently, flexibly and co...
+--------------------------------------------------------------------------------
+ID: 26206 | Theme: Disaster Management | Org: AICTE
+Title: Student Innovation
+Desc snippet: Disaster management includes ideas related to risk mitigation, Planning and management before, after or during a disaster. -->
+ Disaster management includes ideas related to risk mitigation, Planning and management before, after or during a disaster....
+--------------------------------------------------------------------------------
+ID: 26207 | Theme: Travel & Tourism | Org: AICTE
+Title: Student Innovation
+Desc snippet: Technology ideas in tertiary sectors like Hospitality, Financial Services, Entertainment and Retail. -->
+ Technology ideas in tertiary sectors like Hospitality, Financial Services, Entertainment and Retail....
+--------------------------------------------------------------------------------
+ID: 26208 | Theme: Heritage & Culture | Org: AICTE
+Title: Student Innovation
+Desc snippet: Challenge your creative mind to conceptualize and develop unique toys and games based on our civilization, history, and culture etc. -->
+ Challenge your creative mind to conceptualize and develop unique toys and games based on our civilization, history, and culture etc....
+--------------------------------------------------------------------------------
+ID: 26209 | Theme: Space Technology | Org: AICTE
+Title: Student Innovation
+Desc snippet: Space technology refers to the application of engineering principles to the design, development, manufacture, and operation of devices and systems for space travel and exploration. -->
+ Space technology refers to the application of engineering principles to the design, development, manufacture, and ...
+--------------------------------------------------------------------------------

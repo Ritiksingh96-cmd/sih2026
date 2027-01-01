@@ -1,0 +1,161 @@
+@startuml DURGAM_System_Design_Suite
+
+skinparam backgroundColor #0d1117
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam roundCorner 8
+skinparam shadowing true
+
+skinparam class {
+    BackgroundColor #161b22
+    ArrowColor #58a6ff
+    BorderColor #30363d
+    FontColor #c9d1d9
+    HeaderBackgroundColor #21262d
+}
+
+skinparam sequence {
+    ActorBackgroundColor #238636
+    ActorBorderColor #2ea043
+    ActorFontColor #ffffff
+    ParticipantBackgroundColor #161b22
+    ParticipantBorderColor #58a6ff
+    ParticipantFontColor #58a6ff
+    LifeLineBorderColor #388bfd
+    ArrowColor #58a6ff
+    FontColor #c9d1d9
+}
+
+' ==========================================
+' 1. SEQUENCE DIAGRAM
+' ==========================================
+newpage Real-Time Interception Sequence Diagram
+
+autonumber
+actor "Citizen / Victim" as Victim #238636
+participant "NCRP 1930 Gateway" as NCRP #161b22
+participant "FastAPI Ingestion Engine" as Ingest #161b22
+participant "GNN Mule Graph Engine" as Graph #161b22
+participant "Spatiotemporal KDE AI" as AI #161b22
+participant "PostgreSQL + PostGIS" as DB #161b22
+participant "Polygon Smart Contract" as Web3 #8957e5
+participant "NPCI / Bank Micro-Hold" as Bank #da3633
+participant "Police PCR Van CAD" as Police #238636
+
+Victim -> NCRP: 1. Reports ₹15 Lakh Digital Arrest Scam
+NCRP -> Ingest: 2. POST /api/v1/complaints/ingest (Webhook)
+activate Ingest
+Ingest -> DB: 3. Store Sanitized Complaint & Mask PII
+Ingest -> Graph: 4. Trigger Multi-Hop Graph Traversal
+activate Graph
+Graph -> DB: 5. Query 3-7 Hop Layering Transactions
+Graph --> AI: 6. Yield Layered Mule Nodes & Velocity Vector
+deactivate Graph
+
+activate AI
+AI -> DB: 7. Query Candidate ATMs within Spatial Bandwidth
+AI -> AI: 8. Compute Spatiotemporal Probability P(ATM | Δt)
+AI --> Ingest: 9. Output Top 3 Predicted ATMs (Risk > 88%)
+deactivate AI
+
+par Sub-Second Parallel Execution (< 500ms)
+    Ingest -> Web3: 10. registerEvidence(SHA256, TopATM, Confidence)
+    Ingest -> Bank: 11. POST /api/v1/bank/micro-hold (30-Min Hold)
+    Ingest -> Police: 12. Push Geo-Fenced Alert (Telegram / ERSS 112)
+end
+deactivate Ingest
+
+Police -> Police: 13. 1-Tap Google Maps Navigation to Target ATM
+Police -> Ingest: 14. POST /api/v1/interceptions/update (SECURED)
+Ingest -> Web3: 15. updateInterceptionStatus(ComplaintID, SUCCESS)
+Web3 --> Police: 16. BSA Sec 63 Immutable Block Confirmed
+
+' ==========================================
+' 2. CLASS DIAGRAM
+' ==========================================
+newpage Domain Class Diagram
+
+class CitizenComplaint {
+    +String complaintId
+    +DateTime incidentTimestamp
+    +String crimeCategory
+    +Double debitedAmountINR
+    +String victimState
+    +String victimDistrict
+    +String initialMuleAccountMask
+    +String status
+    +ingestComplaint()
+    +sanitizePII()
+}
+
+class TransactionHop {
+    +String transactionId
+    +String fromAccountHash
+    +String toAccountHash
+    +Double amountINR
+    +DateTime transferTimestamp
+    +Int hopLevel
+    +Double timeDeltaMinutes
+    +computeHopVelocity()
+}
+
+class MuleAccount {
+    +String accountHash
+    +String bankIFSC
+    +String branchCity
+    +Boolean isBlacklisted
+    +Double riskScore
+    +verifyZkHash()
+    +applyMicroHold()
+}
+
+class AtmNode {
+    +String atmId
+    +String bankName
+    +Double latitude
+    +Double longitude
+    +String locationAddress
+    +Int historicalCashoutCount
+    +Boolean isOperational
+    +calculateDistance(lat, lon)
+}
+
+class SpatiotemporalPrediction {
+    +String predictionId
+    +String complaintId
+    +String topAtmId
+    +Double confidenceScore
+    +Int estimatedMinutesToCashout
+    +generateIsochroneBuffer()
+}
+
+class BlockchainEvidenceRecord {
+    +String complaintId
+    +String evidenceSha256
+    +BigInt blockTimestamp
+    +String predictedAtmId
+    +Int confidenceBps
+    +Address registeringOfficer
+    +Boolean isInterceptionSuccessful
+    +sealOnChain()
+    +verifyEvidenceIntegrity()
+}
+
+class PatrolUnit {
+    +String unitId
+    +String vehicleNumber
+    +Double currentLat
+    +Double currentLon
+    +String officerPhone
+    +String status
+    +dispatchToTarget()
+}
+
+CitizenComplaint "1" *-- "many" TransactionHop : traces
+TransactionHop "many" --> "1" MuleAccount : flows_to
+CitizenComplaint "1" --> "1" SpatiotemporalPrediction : computes
+SpatiotemporalPrediction "many" --> "1" AtmNode : targets
+CitizenComplaint "1" --> "1" BlockchainEvidenceRecord : notarized_by
+SpatiotemporalPrediction "1" --> "1" PatrolUnit : dispatches
+
+@enduml

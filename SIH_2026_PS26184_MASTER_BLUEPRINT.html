@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SIH_2026_PS26184_MASTER_BLUEPRINT</title>
+<style>
+    @page {
+        size: A4;
+        margin: 20mm 15mm 20mm 15mm;
+        @bottom-right {
+            content: counter(page);
+        }
+    }
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: #1a202c;
+        line-height: 1.6;
+        font-size: 11pt;
+        background: #ffffff;
+        padding: 10px;
+    }
+    h1 {
+        color: #0f172a;
+        font-size: 20pt;
+        border-bottom: 2px solid #2563eb;
+        padding-bottom: 8px;
+        margin-top: 24px;
+        page-break-before: auto;
+    }
+    h2 {
+        color: #1e3a8a;
+        font-size: 15pt;
+        border-bottom: 1px solid #e2e8f0;
+        padding-bottom: 5px;
+        margin-top: 20px;
+        page-break-after: avoid;
+    }
+    h3 {
+        color: #1e40af;
+        font-size: 12pt;
+        margin-top: 16px;
+        page-break-after: avoid;
+    }
+    h4 {
+        color: #3b82f6;
+        font-size: 11pt;
+        margin-top: 12px;
+    }
+    p {
+        margin: 6px 0;
+        text-align: justify;
+    }
+    blockquote {
+        background: #f1f5f9;
+        border-left: 4px solid #3b82f6;
+        padding: 10px 14px;
+        margin: 12px 0;
+        color: #334155;
+        font-style: italic;
+        border-radius: 0 6px 6px 0;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 14px 0;
+        font-size: 9.5pt;
+        page-break-inside: avoid;
+    }
+    th, td {
+        border: 1px solid #cbd5e1;
+        padding: 7px 10px;
+        text-align: left;
+    }
+    th {
+        background: #1e293b;
+        color: #ffffff;
+        font-weight: 600;
+    }
+    tr:nth-child(even) {
+        background: #f8fafc;
+    }
+    pre {
+        background: #0f172a;
+        color: #f8fafc;
+        padding: 12px;
+        border-radius: 6px;
+        overflow-x: auto;
+        font-family: "Consolas", "Courier New", monospace;
+        font-size: 9pt;
+        margin: 12px 0;
+        page-break-inside: avoid;
+    }
+    code {
+        background: #e2e8f0;
+        color: #0f172a;
+        padding: 2px 5px;
+        border-radius: 4px;
+        font-family: "Consolas", "Courier New", monospace;
+        font-size: 9pt;
+    }
+    pre code {
+        background: none;
+        color: #38bdf8;
+        padding: 0;
+    }
+    hr {
+        border: 0;
+        height: 1px;
+        background: #cbd5e1;
+        margin: 20px 0;
+    }
+    li {
+        margin: 4px 0;
+    }
+    strong {
+        color: #0f172a;
+    }
+    .badge {
+        display: inline-block;
+        padding: 3px 8px;
+        border-radius: 12px;
+        font-size: 8pt;
+        font-weight: bold;
+        background: #dbeafe;
+        color: #1e40af;
+    }
+</style>
+</head>
+<body>
+<h1>🛡️ PROJECT KAVACH-AI (I4C / MHA)</h1>
+<h2>Next-Gen Predictive Analytics &amp; Spatiotemporal Interception Platform for Proactive Cybercrime Cash-Out Intervention</h2>
+<br/>
+<blockquote>**Problem Statement ID:** `26184`</blockquote>
+<blockquote>**Ministry / Organization:** Ministry of Home Affairs (MHA) &amp; Indian Cyber Crime Coordination Centre (I4C), CIS Division</blockquote>
+<blockquote>**Target Impact:** Intercepting financial cyber-fraud cash withdrawals during the critical &quot;Golden Hour&quot; (15–45 minutes post-incident) across Indian ATM &amp; Bank networks.</blockquote>
+<br/>
+<hr/>
+<br/>
+<h2>1. Executive Summary &amp; Problem Context</h2>
+<br/>
+<p>The <strong>National Cybercrime Reporting Portal (NCRP / Helpline 1930)</strong> receives over <strong>8,000+ financial cybercrime complaints every single day</strong>. The current defense mechanism is primarily <strong>reactive</strong>:</p>
+<p>1. Victim files a complaint on NCRP / 1930.</p>
+<p>2. Law Enforcement Agencies (LEAs) verify the incident.</p>
+<p>3. Notices are sent to banks to freeze beneficiary accounts.</p>
+<br/>
+<h3>The Fatal Bottleneck: &quot;The Cash-Out Velocity&quot;</h3>
+<p>By the time manual verification happens (2 to 6 hours later):</p>
+<li>Fraudsters have already layered the stolen funds across <strong>3 to 7 mule accounts</strong> using instant UPI/IMPS hops.</li>
+<li>Mule runners on the ground immediately withdraw the stolen funds as physical cash at specific <strong>ATMs or CSP (Customer Service Points)</strong> in targeted geographical clusters (e.g., Mewat, Jamtara, Surat, Bharatpur, Bengaluru outskirts).</li>
+<li>Once converted to physical cash, recovery drops to <strong>&lt; 3%</strong>.</li>
+<br/>
+<h3>The Kavach-AI Proactive Solution:</h3>
+<p><strong>Kavach-AI</strong> transforms the workflow from <strong>reactive logging</strong> to <strong>proactive real-time prediction</strong>:</p>
+<p>Using the victim&#x27;s complaint metadata, transaction velocity, mule account history, and historical withdrawal spatial patterns, Kavach-AI predicts with <strong>&gt;88% confidence the top 3-5 ATM/CSP clusters</strong> where cash-out will be attempted within the next <strong>15–45 minutes</strong>, automatically triggering:</p>
+<p>1. <strong>Automated Bank Freeze Triggers</strong> via simulated Citizen Financial Cyber Fraud Reporting &amp; Management System (CFCFRMS) APIs.</p>
+<p>2. <strong>Dynamic Police Beat Patrol Interception Heatmaps</strong> for local police stations.</p>
+<p>3. <strong>Automated ATM Surveillance Alerts</strong> (sending high-priority push notifications to bank branch managers and nearby beat officers).</p>
+<br/>
+<hr/>
+<br/>
+<h2>2. Complete Recommended Tech Stack</h2>
+<br/>
+<table>
+<thead><tr><th>Layer</th><th>Recommended Technology</th><th>Rationale &amp; Advantage</th></tr></thead>
+<tbody>
+<tr><td>**Frontend UI / UX**</td><td>**React.js 18 + Vite + Tailwind CSS**</td><td>High-performance, low-latency UI with smooth 60fps animations.</td></tr>
+<tr><td>**GIS &amp; 3D Heatmaps**</td><td>**Mapbox GL JS + Deck.gl + Leaflet**</td><td>High-density geospatial rendering capable of visualizing 10,000+ ATM nodes, polygon risk zones, and live pulse animations.</td></tr>
+<tr><td>**Graph Visualization**</td><td>**Cytoscape.js / D3.js (Force-Directed)**</td><td>Real-time multi-hop money flow graphs from victim to mule rings.</td></tr>
+<tr><td>**Backend Framework**</td><td>**Python (FastAPI) + Uvicorn**</td><td>Asynchronous execution, native integration with PyTorch/Scikit-learn, automatic OpenAPI documentation.</td></tr>
+<tr><td>**Real-time Pipeline**</td><td>**WebSockets + Redis Pub/Sub**</td><td>Sub-50ms live stream of incoming cybercrime alerts and simulated bank transactions.</td></tr>
+<tr><td>**Database (Relational &amp; Spatial)**</td><td>**PostgreSQL + PostGIS Extension**</td><td>Native spatial queries (`ST_DWithin`, `ST_Contains`, `ST_Distance`) for ATM geofencing.</td></tr>
+<tr><td>**Graph Database**</td><td>**Neo4j / NetworkX (In-Memory)**</td><td>Mule account entity resolution, community detection (Louvain algorithm), and cycle detection.</td></tr>
+<tr><td>**AI / Machine Learning**</td><td>**PyTorch + PyTorch Geometric + Scikit-Learn + XGBoost**</td><td>Spatiotemporal Kernel Density Estimation (KDE), Graph Neural Networks (GNN), and Spatial Temporal Graph Convolutional Networks (ST-GCN).</td></tr>
+<tr><td>**Security &amp; Auth**</td><td>**JWT (JSON Web Tokens) + Role-Based Access Control (RBAC)**</td><td>Strict role segregation: *I4C National Command*, *State Nodal Officer*, *District Cyber Cell*, *Bank Nodal Officer*.</td></tr>
+<tr><td>**Reporting &amp; Export**</td><td>**ReportLab / WeasyPrint (Python)**</td><td>1-click generation of formal FIR-ready Forensic Intelligence Dossiers in PDF.</td></tr>
+</tbody></table>
+<br/>
+<hr/>
+<br/>
+<h2>3. High-Level System Architecture</h2>
+<br/>
+<pre><code class="language-mermaid">graph TD
+    subgraph Ingestion Layer
+        A[NCRP 1930 Complaint Stream] --&gt;|REST / WebSocket| B[FastAPI Gateway]
+        C[Synthetic Bank Transaction Stream] --&gt;|Webhook| B
+        D[OpenStreetMap / ATM Geo Data] --&gt;|PostGIS ETL| E[(PostgreSQL + PostGIS)]
+    end
+
+    subgraph Intelligence &amp; AI Core
+        B --&gt; F[Transaction Velocity &amp; Layering Analyzer]
+        F --&gt; G[Graph Entity Resolver - NetworkX / Neo4j]
+        G --&gt; H[Spatiotemporal ATM Prediction Engine]
+        H --&gt;|GNN + Spatial KDE| I[Probability Score &amp; Hotspot Generator]
+    end
+
+    subgraph Action &amp; Notification Engine
+        I --&gt; J[Golden-Hour Interception Dispatcher]
+        J --&gt;|Redis Pub/Sub| K[Real-Time Police Heatmap UI]
+        J --&gt;|Simulated API| L[Bank / ATM Auto-Freeze Trigger]
+        J --&gt;|SMS/Telegram Bot| M[Beat Officer Mobile Alerts]
+        J --&gt;|PDF Engine| N[Automated Evidence Dossier Generator]
+    end
+
+    subgraph Web Interfaces
+        K --&gt; O[I4C Central Command War Room]
+        K --&gt; P[District Cyber Cell Dashboard]
+        L --&gt; Q[Bank Nodal Officer Portal]
+    end</code></pre>
+<br/>
+<hr/>
+<br/>
+<h2>4. Deep-Dive: Core Deliverables &amp; Features</h2>
+<br/>
+<h3>Component A: Predictive Analytics &amp; Hotspot Engine</h3>
+<p>1. <strong>Spatiotemporal Hotspot Modeling (Spatial KDE + DBSCAN):</strong></p>
+<li>Correlates historical cash withdrawal locations with complaint timestamps, victim fraud category (e.g., APK scam, task scam, trading scam), and mule account bank branch.</li>
+<li>Calculates dynamic risk radii around ATM kiosks based on withdrawal velocity (e.g., 5 withdrawals within 20 minutes indicates an active mule runner).</li>
+<p>2. <strong>Mule Network Graph Clustering:</strong></p>
+<li>Detects shared device fingerprints, common phone numbers, and rapid circular fund routing using Graph Centrality and Louvain Community Detection.</li>
+<p>3. <strong>Time-to-Withdrawal Forecast (Survival Analysis / XGBoost):</strong></p>
+<li>Predicts the exact window ($T_{min}$ to $T_{max}$) before stolen funds hit an ATM based on the number of intermediate hops.</li>
+<br/>
+<hr/>
+<br/>
+<h3>Component B: GIS Risk Heatmap &amp; Police Command Dashboard</h3>
+<p>1. <strong>Interactive National &amp; City-Level Command Map:</strong></p>
+<li>Visualizes live complaints as dynamic pulsing nodes.</li>
+<li>Heatmap color gradients: <strong>Red (Critical Risk - Withdrawal predicted in &lt;15 mins)</strong>, <strong>Amber (High Risk - 15-45 mins)</strong>, <strong>Green (Low Risk)</strong>.</li>
+<p>2. <strong>Drill-Down Filter System:</strong></p>
+<li>Filter by State (e.g., Haryana, Jharkhand, Gujarat, Karnataka), Crime Category, Bank Entity (SBI, HDFC, ICICI, PNB), and Time Horizon.</li>
+<p>3. <strong>Atm Density &amp; Route Corridors:</strong></p>
+<li>Displays nearest high-capacity ATMs, CCTV coverage indicators, and escape routes along highways.</li>
+<br/>
+<hr/>
+<br/>
+<h3>Component C: Multi-Agency Law Enforcement &amp; Bank Interface</h3>
+<p>1. <strong>Role-Based Access Control (RBAC):</strong></p>
+<li><strong>I4C National Apex:</strong> National trends, interstate gang tracking, macro analytics.</li>
+<li><strong>District SP / Cyber Cell:</strong> Local jurisdiction view, beat patrol team dispatching, live unit tracking.</li>
+<li><strong>Bank Nodal Officers:</strong> One-click account/ATM cash dispense lock, transaction trace log.</li>
+<p>2. <strong>1-Click Forensic Dossier Generation:</strong></p>
+<li>Generates court-admissible PDF dossiers containing:</li>
+<li>Transaction flow chart</li>
+<li>Predicted ATM geocoordinates with Google Maps links</li>
+<li>Mule account owner KYC summary</li>
+<li>Chain of custody digital signature</li>
+<br/>
+<hr/>
+<br/>
+<h3>Component D: Proactive Alert &amp; Dispatch System</h3>
+<p>1. <strong>Automated Interception Dispatch:</strong></p>
+<li>When probability $&gt; 80\%$, the system triggers instant alerts to nearby police PCR vans / beat constables via Telegram Bot / Web Push.</li>
+<p>2. <strong>Automated Account / ATM Coordinated Hold:</strong></p>
+<li>Sends mock CFCFRMS API payloads to initiate temporary 30-minute holds on suspect beneficiary accounts before cash dispense is authorized.</li>
+<br/>
+<hr/>
+<br/>
+<h2>5. Dataset Strategy: How to Simulate Real Data for Hackathon Victory</h2>
+<br/>
+<p>Since real NCRP and Bank Core data is confidential, here is the <strong>winning strategy</strong> to simulate high-fidelity data that will impress MHA / I4C evaluators:</p>
+<br/>
+<h3>1. Synthetic NCRP Complaint Generator (`generate_ncrp_data.py`)</h3>
+<li>Simulates realistic Indian complaints based on actual MHA statistical patterns:</li>
+<li>Crime Categories: *FedEx/Digital Arrest Scam (25%)*, *Investment/Telegram Task Scam (35%)*, *Loan App Extortion (15%)*, *Sextortion (10%)*, *OTP/KYC Phishing (15%)*.</li>
+<li>Fields: <code>complaint_id</code>, <code>timestamp</code>, <code>victim_state</code>, <code>victim_upi</code>, <code>loss_amount</code>, <code>layer1_mule_account</code>, <code>layer2_mule_account</code>, <code>target_ifsc</code>, <code>assigned_cell</code>.</li>
+<br/>
+<h3>2. Real Indian ATM Geocoding Dataset (`fetch_indian_atms.py`)</h3>
+<li>Uses <strong>Overpass API (OpenStreetMap)</strong> to download real ATM &amp; Bank locations for major Indian metros and cybercrime hotspots:</li>
+<li>NCR (Delhi, Gurugram, Mewat, Faridabad)</li>
+<li>Jharkhand (Deoghar, Jamtara, Dhanbad)</li>
+<li>Gujarat (Surat, Ahmedabad)</li>
+<li>Maharashtra (Mumbai, Pune)</li>
+<li>Karnataka (Bengaluru, Mangaluru)</li>
+<br/>
+<h3>3. Live WebSocket Simulator (`live_streamer.py`)</h3>
+<li>Emulates a live 1930 feed emitting 1 new complaint every 3–5 seconds during the jury presentation so the entire dashboard animates in real time.</li>
+<br/>
+<hr/>
+<br/>
+<h2>6. 36-Hour Hackathon Implementation Roadmap</h2>
+<br/>
+<pre><code class="language-">Hour 00 - 06: Foundation &amp; Ingestion
+  ├── Setup FastAPI backend &amp; React/Tailwind frontend
+  ├── Generate synthetic NCRP dataset (50,000 records)
+  └── Fetch &amp; seed 5,000 real Indian ATM coordinates in PostGIS
+
+Hour 06 - 16: AI Engine &amp; Graph Pipeline
+  ├── Build Graph Network (NetworkX) for multi-hop mule detection
+  ├── Implement Spatiotemporal KDE &amp; ATM prediction scoring model
+  └── Create FastAPI REST endpoints &amp; WebSocket live stream
+
+Hour 16 - 26: Map &amp; Command Dashboard (The WOW Factor)
+  ├── Build Mapbox / Deck.gl interactive heatmap UI
+  ├── Integrate Cytoscape.js force-directed money laundering graph
+  └── Implement drill-down filters (Jurisdiction, Crime Type, Bank)
+
+Hour 26 - 32: Dispatch, Alerts &amp; PDF Reports
+  ├── Integrate Telegram/WhatsApp mock police dispatch bot
+  ├── Build 1-click Forensic Dossier PDF export (ReportLab)
+  └── Create Bank Nodal Officer account hold simulation
+
+Hour 32 - 36: Polish, Testing &amp; Jury Pitch Prep
+  ├── Rehearse live demo (simulating a live ₹5,00,000 scam in real-time)
+  └── Prepare high-impact PPT highlighting I4C alignment &amp; ROI</code></pre>
+<br/>
+<hr/>
+<br/>
+<h2>7. The Winning Jury Pitch Script (3 Minutes)</h2>
+<br/>
+<li><strong>Hook (0:00 - 0:45):</strong> *&quot;Respected Judges, India loses over ₹10,000 Crores annually to cyber fraud. Every day, 8,000 citizens call 1930. But today, our police are forced to react hours after the cash has already left the ATM. We built <strong>Kavach-AI</strong> to give our police the proactive upper hand.&quot;*</li>
+<li><strong>Live Action Demo (0:45 - 2:00):</strong> *&quot;Watch this live screen: A citizen in Delhi files a ₹2 Lakh digital arrest complaint. In 200 milliseconds, Kavach-AI maps the 4-hop mule ring, correlates it with ATM withdrawal patterns in Mewat, and flags these exact 3 ATMs on the map with an 89% probability. Simultaneously, an alert is dispatched to the nearest police beat patrol.&quot;*</li>
+<li><strong>Value &amp; Impact (2:00 - 3:00):</strong> *&quot;This increases recovery rates from &lt;3% to over 60%, cuts reaction time from 4 hours to 4 minutes, and empowers I4C and State LEAs with sovereign, proactive intelligence.&quot;*</li>
+<br/>
+</body>
+</html>
